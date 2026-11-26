@@ -54,3 +54,5 @@ NovelWorks はフォルダーを作り、その中に `project.json` ファイ�
 
 - **古い**バージョンの NovelWorks で作ったプロジェクトは、そのまま開けます。更新する前に、NovelWorks は元のファイルとまったく同じコピーを `backups` に保存し、「{ui.store.showCopy}」の付いたバーを表示します。保存するまで、ディスク上は何も変わりません。
 - **新しい**バージョンの NovelWorks で保存されたプロジェクトは開けません。先に NovelWorks を更新してください。
+
+メインファイルが見つからないか壊れている場合は、[バックアップからプロジェクトを復元する](/novelworks-docs/ja/getting-started/saving-and-undo/#開けないプロジェクトを復元する)を参照してください。

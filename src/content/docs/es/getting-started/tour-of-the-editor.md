@@ -15,9 +15,10 @@ De izquierda a derecha:
 - **La flecha atrás** vuelve a la [pantalla de proyectos](/novelworks-docs/es/getting-started/projects-screen/). Si tienes cambios sin guardar, pregunta antes si quieres guardarlos.
 - **El título del proyecto** (o «{tx.topBar.untitledProject}»). Haz clic para mostrar los ajustes del proyecto en el inspector (consulta [Ajustes del editor y del proyecto](/novelworks-docs/es/getting-started/editor-settings/)).
 - **El indicador de guardado**: {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} o {ui.topBar.saved}.
-- **Tres modos**:
+- **Cuatro modos**:
   - **{ui.topBar.story}**: escenas, momentos y personajes. Aquí es donde escribes.
   - **{ui.topBar.storyMap}**: todas las escenas de tu juego y cómo las unen las elecciones, las condiciones y los saltos.
+  - [{ui.topBar.world}](/novelworks-docs/es/writing/universe/): notas privadas sobre personajes, relaciones, lugares e ideas.
   - **{ui.topBar.gameUI}**: el aspecto de tu juego (pantalla de título, cuadro de diálogo, menús).
 - Las flechas **{ui.topBar.undo}** y **{ui.topBar.redo}**.
 - **{ui.topBar.save}**.

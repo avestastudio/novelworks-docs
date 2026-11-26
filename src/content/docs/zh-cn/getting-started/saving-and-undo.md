@@ -29,6 +29,10 @@ description: NovelWorks 如何保存你的作品、保留早期版本，并让�
 
 你当前的版本也会作为一个备份保留下来，而{ui.native.menu.undo}可以把它找回来。
 
+### 恢复无法打开的项目
+
+如果 `project.json` 丢失或损坏，请在项目界面打开项目文件夹。如果 NovelWorks 找到了可读取的备份，就会显示最新一份的日期。选择 **{ui.native.ipc.recoverProject}** 恢复备份并打开项目。如果 `project.json` 仍然存在，NovelWorks 会先在 `backups` 中保留一份副本。
+
 ## 撤销和重做
 
 **{ui.native.menu.edit} → {ui.native.menu.undo}**（**Cmd+Z** / **Ctrl+Z**）和{ui.native.menu.redo}（Mac 上是 **Shift+Cmd+Z**，Windows 上是 **Ctrl+Y** 或 **Ctrl+Shift+Z**）可以在你的更改中后退和前进。顶部栏也有同样的两个箭头。

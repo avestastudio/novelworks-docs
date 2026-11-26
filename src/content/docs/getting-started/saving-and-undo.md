@@ -29,6 +29,10 @@ Backups are earlier copies of `project.json`, kept in the `backups` folder insid
 
 Your current version is kept as a backup too, and **{ui.native.menu.undo}** brings it back.
 
+### Recover a project that will not open
+
+If `project.json` is missing or damaged, open the project folder from the projects screen. When NovelWorks finds a readable backup, it shows the date of the latest one. Choose **{ui.native.ipc.recoverProject}** to restore it and open the project. If `project.json` still exists, NovelWorks first keeps a copy of it in `backups`.
+
 ## Undo and redo
 
 **{ui.native.menu.edit} → {ui.native.menu.undo}** (**Cmd+Z** / **Ctrl+Z**) and **{ui.native.menu.redo}** (**Shift+Cmd+Z** on a Mac, **Ctrl+Y** or **Ctrl+Shift+Z** on Windows) go back and forward through your changes. The top bar has the same two arrows.

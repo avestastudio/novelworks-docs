@@ -54,3 +54,5 @@ Para copiar um projeto para outro computador, copie a pasta inteira. Depois voc�
 
 - Um projeto feito com uma versão **mais antiga** do NovelWorks abre normalmente. Antes de atualizá-lo, o NovelWorks salva uma cópia exata do original em `backups` e mostra uma barra com **{ui.store.showCopy}**. Nada muda no disco até você salvar.
 - Um projeto salvo por uma versão **mais nova** do NovelWorks não pode ser aberto. Atualize o NovelWorks primeiro.
+
+Se o arquivo principal estiver ausente ou danificado, veja [Recuperar um projeto a partir de um backup](/novelworks-docs/pt-br/getting-started/saving-and-undo/#recuperar-um-projeto-que-não-abre).

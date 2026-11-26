@@ -260,6 +260,19 @@
           ]
         },
         {
+          "slug": "writing/universe",
+          "title": "Universe",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
           "slug": "writing/characters",
           "title": "Characters and expressions",
           "status": "written",

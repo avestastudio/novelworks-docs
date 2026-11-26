@@ -32,7 +32,7 @@ NovelWorks crea, dentro de la carpeta que elegiste:
 
 Las imágenes, los vídeos y los sonidos se copian tal cual, sin cambiar su tamaño ni convertirlos. Todas las expresiones y avatares de un personaje se incluyen cuando el personaje aparece o habla. Las prendas del vestuario solo se incluyen si algún atuendo las lleva.
 
-Si ya existe una carpeta de exportación con el mismo nombre y es una exportación anterior, se reemplaza. Si es otra cosa, NovelWorks se niega y te pide elegir otra carpeta, así que nunca sobrescribe tus archivos.
+Cada exportación crea una carpeta y un ZIP nuevos. Si alguno de esos nombres ya está en uso, NovelWorks usa el siguiente número libre, por ejemplo `The-Rainy-Day-web-2`. Las carpetas y los ZIP existentes se conservan.
 
 ### Vídeos y sonidos
 
@@ -43,6 +43,8 @@ Si ya existe una carpeta de exportación con el mismo nombre y es una exportaci�
 ### Qué se quita
 
 Tus datos privados de escritura se vacían antes de exportar: las **notas** de los momentos, los **resúmenes** de las escenas y el **estado de escritura**, las posiciones de las escenas en el mapa de la historia y los nombres de las zonas de exploración. Tu historia, tus personajes y tus variables se conservan, claro, **en forma clara y legible** en `project.js`: cualquiera que abra los archivos puede leer todo tu texto y tus ramas.
+
+El [modo Universo](/novelworks-docs/es/writing/universe/) también queda fuera de la exportación.
 
 ## Ábrelo
 
@@ -64,7 +66,6 @@ Tus datos privados de escritura se vacían antes de exportar: las **notas** de l
 | NovelWorks no tiene permiso para guardar en esta carpeta. | Elige otra carpeta, como Documentos o Escritorio. |
 | El disco está lleno. | Libera espacio, o elige una carpeta en otro disco. |
 | Esta carpeta ya no existe. | Elige otra carpeta. |
-| Ya hay una carpeta llamada «…» y no es una exportación anterior. | Elige otra carpeta. |
 | Activa NovelWorks para exportar juegos. | Abre **{ui.native.role.help} → {ui.native.menu.activateNovelWorks}** |
 | La demo exporta juegos de hasta 5 escenas, y tu proyecto tiene N. | Solo en la demo. Borra escenas, o consigue la versión completa. |
 | Este proyecto supera lo que la demo puede exportar: … | Solo en la demo. Quita lo que indica el mensaje, o consigue la versión completa. |

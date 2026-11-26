@@ -15,9 +15,10 @@ From left to right:
 - **The back arrow** returns to the [projects screen](/novelworks-docs/getting-started/projects-screen/). If you have unsaved changes it asks whether to save them first.
 - **The project title** (or "{tx.topBar.untitledProject}"). Click it to show the project settings in the inspector (see [Editor and project settings](/novelworks-docs/getting-started/editor-settings/)).
 - **The save indicator**: {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} or {ui.topBar.saved}.
-- **Three modes**:
+- **Four modes**:
   - **{ui.topBar.story}**: scenes, moments and characters. This is where you write.
   - **{ui.topBar.storyMap}**: every scene of your game and how choices, conditions and jumps link them.
+  - [{ui.topBar.world}](/novelworks-docs/writing/universe/): private notes on characters, relationships, places and ideas.
   - **{ui.topBar.gameUI}**: how your game looks (title screen, dialogue box, menus).
 - **{ui.topBar.undo}** and **{ui.topBar.redo}** arrows.
 - **{ui.topBar.save}**.

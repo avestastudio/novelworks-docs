@@ -29,6 +29,10 @@ Les sauvegardes de secours sont des copies précédentes de `project.json`, rang
 
 Votre version actuelle est elle aussi gardée comme sauvegarde, et {ui.native.menu.undo} la ramène.
 
+### Récupérer un projet qui ne s’ouvre plus
+
+Si `project.json` est manquant ou endommagé, ouvrez le dossier du projet depuis l’écran des projets. Si NovelWorks trouve une sauvegarde lisible, il affiche la date de la plus récente. Choisissez **{ui.native.ipc.recoverProject}** pour la restaurer et ouvrir le projet. Si `project.json` existe encore, NovelWorks en garde d’abord une copie dans `backups`.
+
 ## Annuler et rétablir
 
 {ui.native.menu.edit} → {ui.native.menu.undo} (**Cmd+Z** / **Ctrl+Z**) et {ui.native.menu.redo} (**Maj+Cmd+Z** sur Mac, **Ctrl+Y** ou **Ctrl+Maj+Z** sur Windows) font reculer et avancer dans vos changements. La barre du haut a les deux mêmes flèches.

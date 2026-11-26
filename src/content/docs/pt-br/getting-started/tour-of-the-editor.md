@@ -15,9 +15,10 @@ Da esquerda para a direita:
 - **A seta de voltar** leva de volta à [tela de projetos](/novelworks-docs/pt-br/getting-started/projects-screen/). Se houver alterações não salvas, ela pergunta se você quer salvá-las antes.
 - **O título do projeto** (ou “{tx.topBar.untitledProject}”). Clique nele para mostrar as configurações do projeto no inspetor (veja [Configurações do editor e do projeto](/novelworks-docs/pt-br/getting-started/editor-settings/)).
 - **O indicador de salvamento**: {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} ou {ui.topBar.saved}.
-- **Três modos**:
+- **Quatro modos**:
   - **{ui.topBar.story}**: cenas, momentos e personagens. É aqui que você escreve.
   - **{ui.topBar.storyMap}**: todas as cenas do seu jogo e como escolhas, condições e saltos as ligam.
+  - [{ui.topBar.world}](/novelworks-docs/pt-br/writing/universe/): anotações privadas sobre personagens, relações, lugares e ideias.
   - **{ui.topBar.gameUI}**: a aparência do seu jogo (tela de título, caixa de diálogo, menus).
 - As setas **{ui.topBar.undo}** e **{ui.topBar.redo}**.
 - **{ui.topBar.save}**.

@@ -32,7 +32,7 @@ NovelWorks crée, dans le dossier que vous avez choisi :
 
 Les images, vidéos et sons sont copiés tels quels, sans redimensionnement ni conversion. Les expressions et les avatars d’un personnage sont tous inclus quand le personnage apparaît ou parle. Les pièces de la garde-robe ne sont incluses que si une tenue les porte.
 
-Si un dossier d’export du même nom existe déjà et qu’il s’agit d’un export précédent, il est remplacé. Si c’est autre chose, NovelWorks refuse et vous demande de choisir un autre dossier : il n’écrase donc jamais vos fichiers.
+Chaque export crée un nouveau dossier et un nouveau ZIP. Si l’un des deux noms est déjà pris, NovelWorks utilise le prochain numéro libre, par exemple `The-Rainy-Day-web-2`. Les dossiers et ZIP existants sont conservés.
 
 ### Vidéos et sons
 
@@ -43,6 +43,8 @@ Si un dossier d’export du même nom existe déjà et qu’il s’agit d’un e
 ### Ce qui est retiré
 
 Vos données d’écriture privées sont effacées avant l’export : les **notes** des moments, les **résumés** des scènes et le **statut d’écriture**, les positions des scènes sur la carte de l’histoire, et les noms des zones d’exploration. Votre histoire, vos personnages et vos variables sont bien sûr conservés, **sous une forme claire et lisible** dans `project.js` : toute personne qui ouvre les fichiers peut lire tout votre texte et vos embranchements.
+
+Le [mode Univers](/novelworks-docs/fr/writing/universe/) est également exclu de l’export.
 
 ## L’ouvrir
 
@@ -64,7 +66,6 @@ Vos données d’écriture privées sont effacées avant l’export : les **note
 | NovelWorks n’a pas le droit d’enregistrer dans ce dossier. | Choisissez un autre dossier, par exemple Documents ou Bureau. |
 | Le disque est plein. | Libérez de la place, ou choisissez un dossier sur un autre disque. |
 | Ce dossier n’existe plus. | Choisissez un autre dossier. |
-| Un dossier nommé « … » est déjà présent et ne provient pas d’un export précédent. | Choisissez un autre dossier. |
 | Activez NovelWorks pour exporter des jeux. | Ouvrez **{ui.native.role.help} → {ui.native.menu.activateNovelWorks}** |
 | La démo exporte des jeux de 5 scènes au plus, et votre projet en compte N. | Dans la démo seulement. Supprimez des scènes, ou procurez-vous la version complète. |
 | Ce projet dépasse ce que la démo peut exporter : … | Dans la démo seulement. Retirez ce que le message liste, ou procurez-vous la version complète. |

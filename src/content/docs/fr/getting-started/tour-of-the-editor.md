@@ -15,9 +15,10 @@ De gauche à droite :
 - **La flèche de retour** ramène à l’[écran des projets](/novelworks-docs/fr/getting-started/projects-screen/). Si vous avez des changements non enregistrés, elle demande d’abord s’il faut les enregistrer.
 - **Le titre du projet** (ou « {tx.topBar.untitledProject} »). Cliquez dessus pour afficher les réglages du projet dans l’inspecteur (voir [Réglages de l’éditeur et du projet](/novelworks-docs/fr/getting-started/editor-settings/)).
 - **L’indicateur d’enregistrement** : {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} ou {ui.topBar.saved}.
-- **Trois modes** :
+- **Quatre modes** :
   - {ui.topBar.story} : les scènes, les moments et les personnages. C’est ici que vous écrivez.
   - {ui.topBar.storyMap} : toutes les scènes de votre jeu et la façon dont les choix, les conditions et les sauts les relient.
+  - [{ui.topBar.world}](/novelworks-docs/fr/writing/universe/): vos notes privées sur les personnages, les relations, les lieux et les idées.
   - {ui.topBar.gameUI} : l’apparence de votre jeu (écran-titre, boîte de dialogue, menus).
 - Les flèches {ui.topBar.undo} et {ui.topBar.redo}.
 - {ui.topBar.save}.

@@ -487,3 +487,16 @@ Paths: A = apps/editor/src/renderer/src, C = A/components, S = packages/shared/s
 | reference/licenses-and-editions | Limits only stop adding; over-limit project cannot export | demoLimits.ts comment, exceedsDemoLimit; {tx}`demoLimit.body` | |
 | reference/licenses-and-editions | Steam edition needs no key | apps/editor/src/preload/edition.ts:35-36,46-47 | `usesLicense = edition === 'full'` |
 | reference/licenses-and-editions | Demo splash and corner logo | packages/runtime/player/main.ts:85,94-100 | `DEMO_SPLASH_TEXT`, `DEMO_CORNER_TEXT` |
+
+## Univers, récupération et exports successifs — 26 novembre 2026
+
+Les chemins ci-dessous partent de l’éditeur Steam (`VN-Editor-Steam`). La passe de validation Mac et Windows signalée par Lena est consignée dans [TODO.md](TODO.md).
+
+| Page | Affirmation | Preuve | État |
+|---|---|---|---|
+| writing/universe | Accès depuis la barre du haut, cinq onglets, données privées conservées dans le projet et exclues de l’export | `TopBar.tsx`, `WorldMode.tsx`, `world.ts` (`editWorld`), `packages/shared/src/export.ts` | code |
+| writing/universe | Fiches, scènes où un personnage apparaît ou parle, transformation d’une idée en personnage avec sa fiche et ses liens | `WorldMode.tsx`, `CharacterInspector.tsx`, `world.ts` (`makeIdeaReal`), `packages/shared/src/world.ts` | code |
+| writing/universe | Relations en trois temps, déplacement des portraits, variable utilisée comme rappel | `WorldRelations.tsx`, clés `world.stageStart`, `world.stageMiddle`, `world.stageEnd`, `world.justAReminder` | code |
+| writing/universe | Lieux liés à leurs décors et à leurs scènes, événements passés, résumés des scènes et création d’une scène depuis une carte d’idée | `WorldMode.tsx`, `WorldTimeline.tsx`, `WorldIdeas.tsx`, `world.ts` (`noteToScene`), `scenes.ts` (`createSceneAt`) | code |
+| getting-started/saving-and-undo | Ouverture d’un dossier dont le fichier projet ne peut pas être lu, proposition de la sauvegarde lisible la plus récente et conservation du fichier courant | `main/ipc.ts` (`openProjectFolder`), `main/backups.ts` (`latestReadableBackup`), `main/projectFiles.ts` | code et scénario validé par Lena |
+| publish/web-export | Nouvelle paire dossier et ZIP à chaque export, suffixe numérique si l’un des deux noms est pris | `main/webExport.ts` (`reserveOutput`), `main/webExport.test.ts` | code et scénario validé par Lena |

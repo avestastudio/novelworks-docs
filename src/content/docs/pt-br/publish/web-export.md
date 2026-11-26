@@ -32,7 +32,7 @@ O NovelWorks cria, dentro da pasta que você escolheu:
 
 As imagens, os vídeos e os sons são copiados como estão, sem redimensionar nem converter. As expressões e os avatares de um personagem são todos incluídos quando o personagem aparece ou fala. As peças do guarda-roupa só são incluídas se alguma roupa as usar.
 
-Se já existe uma pasta de exportação com o mesmo nome e ela é uma exportação anterior, ela é substituída. Se for outra coisa, o NovelWorks recusa e pede que você escolha outra pasta, para nunca sobrescrever seus arquivos.
+Cada exportação cria uma nova pasta e um novo ZIP. Se um dos nomes já estiver em uso, o NovelWorks usa o próximo número livre, por exemplo `The-Rainy-Day-web-2`. As pastas e os ZIPs existentes são preservados.
 
 ### Vídeos e sons
 
@@ -43,6 +43,8 @@ Se já existe uma pasta de exportação com o mesmo nome e ela é uma exportaç�
 ### O que é removido
 
 Seus dados de escrita privados são apagados antes da exportação: as **notas** dos momentos, os **resumos** e o **status de escrita** das cenas, as posições das cenas no mapa da história e os nomes das zonas de exploração. Sua história, seus personagens e suas variáveis são mantidos, claro, **em forma simples e legível** no `project.js`: qualquer pessoa que abra os arquivos pode ler todos os seus textos e ramificações.
+
+O [modo Universo](/novelworks-docs/pt-br/writing/universe/) também fica de fora da exportação.
 
 ## Abrir
 
@@ -64,7 +66,6 @@ Seus dados de escrita privados são apagados antes da exportação: as **notas**
 | O Novelworks não tem permissão para salvar nesta pasta. | Escolha outra pasta, como Documentos ou Mesa. |
 | O disco está cheio. | Libere espaço ou escolha uma pasta em outro disco. |
 | Esta pasta não existe mais. | Escolha outra pasta. |
-| Já existe uma pasta chamada “…” aí e ela não é uma exportação anterior. | Escolha outra pasta. |
 | Ative o NovelWorks para exportar jogos. | Abra **{ui.native.role.help} → {ui.native.menu.activateNovelWorks}** |
 | A demo exporta jogos de até 5 cenas, e o seu projeto tem N. | Só na demo. Exclua cenas ou adquira a versão completa. |
 | Este projeto ultrapassa o que a demo pode exportar: … | Só na demo. Remova o que a mensagem lista, ou obtenha a versão completa. |

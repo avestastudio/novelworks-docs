@@ -29,6 +29,10 @@ Las copias de seguridad son copias anteriores de `project.json`, guardadas en la
 
 Tu versión actual también se guarda como copia de seguridad, y **{ui.native.menu.undo}** la recupera.
 
+### Recuperar un proyecto que no se abre
+
+Si `project.json` falta o está dañado, abre la carpeta del proyecto desde la pantalla de proyectos. Si NovelWorks encuentra una copia de seguridad legible, muestra la fecha de la más reciente. Elige **{ui.native.ipc.recoverProject}** para restaurarla y abrir el proyecto. Si `project.json` aún existe, NovelWorks guarda primero una copia en `backups`.
+
 ## Deshacer y rehacer
 
 **{ui.native.menu.edit} → {ui.native.menu.undo}** (**Cmd+Z** / **Ctrl+Z**) y **{ui.native.menu.redo}** (**Mayús+Cmd+Z** en Mac, **Ctrl+Y** o **Ctrl+Mayús+Z** en Windows) van hacia atrás y hacia delante por tus cambios. La barra superior tiene las mismas dos flechas.

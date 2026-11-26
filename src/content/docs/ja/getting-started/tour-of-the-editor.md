@@ -15,9 +15,10 @@ description: NovelWorks のウインドウの各領域と、それぞれの操�
 - **戻る矢印**：[プロジェクト画面](/novelworks-docs/ja/getting-started/projects-screen/)に戻ります。未保存の変更があるときは、先に保存するかどうかを聞かれます。
 - プロジェクト名（または「{tx.topBar.untitledProject}」）。クリックすると、インスペクターにプロジェクトの設定が表示されます（[エディターとプロジェクトの設定](/novelworks-docs/ja/getting-started/editor-settings/)をご覧ください）。
 - **保存の表示**：{ui.topBar.unsavedChanges}、{ui.topBar.savedAuto}、{ui.topBar.saved} のいずれかです。
-- **3つのモード**：
+- **4つのモード**：
   - {ui.topBar.story}：シーン、カット、キャラクター。物語を書く場所です。
   - {ui.topBar.storyMap}：ゲームのすべてのシーンと、選択肢、条件、ジャンプがそれらをどうつないでいるか。
+  - [{ui.topBar.world}](/novelworks-docs/ja/writing/universe/)：キャラクター、人物関係、場所、アイデアをまとめる作者用のメモです。
   - {ui.topBar.gameUI}：ゲームの見た目（タイトル画面、ダイアログボックス、メニュー）。
 - 「{ui.topBar.undo}」と「{ui.topBar.redo}」の矢印。
 - 「{ui.topBar.save}」。

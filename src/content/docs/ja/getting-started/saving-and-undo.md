@@ -29,6 +29,10 @@ description: NovelWorks が作業をどう保存し、以前のバージョン�
 
 現在のバージョンもバックアップとして残るので、「{ui.native.menu.undo}」で元に戻せます。
 
+### 開けないプロジェクトを復元する
+
+`project.json` が見つからないか壊れている場合は、プロジェクト画面からプロジェクトフォルダーを開きます。読み込めるバックアップがあれば、NovelWorks が最新のバックアップの日付を表示します。**{ui.native.ipc.recoverProject}** を選ぶと、バックアップを復元してプロジェクトを開きます。`project.json` が残っている場合は、先に `backups` にコピーが保存されます。
+
 ## 取り消しとやり直し
 
 **{ui.native.menu.edit} → {ui.native.menu.undo}**（**Cmd+Z** / **Ctrl+Z**）と「{ui.native.menu.redo}」（Mac では **Shift+Cmd+Z**、Windows では **Ctrl+Y** または **Ctrl+Shift+Z**）で、変更を前後にたどれます。上部バーにも同じ2つの矢印があります。

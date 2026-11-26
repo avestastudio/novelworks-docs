@@ -54,3 +54,5 @@ Pour copier un projet sur un autre ordinateur, copiez le dossier entier. Vous po
 
 - Un projet créé avec une version **plus ancienne** de NovelWorks s’ouvre normalement. Avant de le mettre à niveau, NovelWorks enregistre une copie exacte de l’original dans `backups`, et affiche une barre avec {ui.store.showCopy}. Rien n’est modifié sur le disque tant que vous n’enregistrez pas.
 - Un projet enregistré par une version **plus récente** de NovelWorks ne peut pas être ouvert. Mettez d’abord NovelWorks à jour.
+
+Si le fichier principal manque ou est endommagé, consultez [Récupérer un projet depuis une sauvegarde](/novelworks-docs/fr/getting-started/saving-and-undo/#récupérer-un-projet-qui-ne-souvre-plus).

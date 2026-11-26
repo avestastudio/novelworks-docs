@@ -54,3 +54,5 @@ NovelWorks 会创建文件夹，里面有一个 `project.json` 文件和一个�
 
 - 用**旧**版本 NovelWorks 做的项目可以正常打开。升级之前，NovelWorks 会在 `backups` 里保存一份原件的完整副本，并显示一个带有{ui.store.showCopy}的提示条。在你保存之前，磁盘上不会有任何改动。
 - 用**更新**版本的 NovelWorks 保存的项目无法打开。请先更新 NovelWorks。
+
+如果项目主文件丢失或损坏，请参阅[从备份恢复项目](/novelworks-docs/zh-cn/getting-started/saving-and-undo/#恢复无法打开的项目)。

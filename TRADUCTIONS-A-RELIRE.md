@@ -47,3 +47,7 @@ Limite honnête : les relecteurs n'ont pas tout lu ligne à ligne (es ≈ 60 %, 
 - Pages mises à jour le 2026-11-07 dans les 6 langues par un agent (import, collage entre projets, inventaire) : non relues par un second agent.
 - Les captures d'écran et schémas sont en anglais pour toutes les langues (décision de l'utilisateur).
 - Les mots du Script dans les exemples de code ne sont pas traduits (l'éditeur comprend tous les mots) ; la page « Script syntax in 7 languages » donne chaque langue.
+
+## Lot du 26 novembre 2026
+
+La page Univers et les mises à jour des pages Visite de l’éditeur, Projets, Sauvegardes et Export web sont disponibles dans les sept langues du site. Les libellés de l’interface proviennent du catalogue de l’éditeur Steam. Les six traductions de ce lot restent à relire par des personnes natives.

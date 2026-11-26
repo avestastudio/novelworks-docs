@@ -32,7 +32,7 @@ NovelWorks creates, inside the folder you chose:
 
 Pictures, videos and sounds are copied as they are, with no resizing or conversion. A character's expressions and avatars are all included when the character appears or speaks. Wardrobe pieces are included only if an outfit wears them.
 
-If an export folder with the same name already exists and is an earlier export, it is replaced. If it is something else, NovelWorks refuses and asks you to pick another folder, so it never overwrites your files.
+Each export creates a new folder and ZIP. When either name is already taken, NovelWorks uses the next free number, for example `The-Rainy-Day-web-2`. Existing folders and ZIPs are kept.
 
 ### Videos and sounds
 
@@ -43,6 +43,8 @@ If an export folder with the same name already exists and is an earlier export, 
 ### What is removed
 
 Your private writing data is blanked before export: moment **notes**, scene **summaries** and **writing status**, the positions of scenes on the story map, and the names of exploration zones. Your story, characters and variables are of course kept, **in plain, readable form** in `project.js`: anyone who opens the files can read all your text and branches.
+
+The [Universe](/novelworks-docs/writing/universe/) is also left out of the export.
 
 ## Open it
 
@@ -64,7 +66,6 @@ Your private writing data is blanked before export: moment **notes**, scene **su
 | NovelWorks isn't allowed to save in this folder. | Pick another folder, such as Documents or Desktop. |
 | The disk is full. | Free some space, or pick a folder on another disk. |
 | This folder doesn't exist anymore. | Pick another folder. |
-| A folder named "…" is already there and isn't an earlier export. | Pick another folder. |
 | Activate NovelWorks to export games. | Open **{ui.native.role.help} → {ui.native.menu.activateNovelWorks}** |
 | The demo exports games of up to 5 scenes, and your project has N. | In the demo only. Delete scenes, or get the full version. |
 | This project goes beyond what the demo can export: … | In the demo only. Remove what the message lists, or get the full version. |

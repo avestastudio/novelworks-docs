@@ -54,3 +54,5 @@ To copy a project to another computer, copy the whole folder. You can then open 
 
 - A project made with an **older** version of NovelWorks opens normally. Before upgrading it, NovelWorks saves an exact copy of the original in `backups`, and shows a bar with **{ui.store.showCopy}**. Nothing is changed on disk until you save.
 - A project saved by a **newer** version of NovelWorks cannot be opened. Update NovelWorks first.
+
+If a project will not open because its main file is missing or damaged, see [Recovering a project from a backup](/novelworks-docs/getting-started/saving-and-undo/#recover-a-project-that-will-not-open).

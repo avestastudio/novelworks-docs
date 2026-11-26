@@ -29,6 +29,10 @@ Backups são cópias anteriores do `project.json`, guardadas na pasta `backups` 
 
 Sua versão atual também é guardada como backup, e **{ui.native.menu.undo}** a traz de volta.
 
+### Recuperar um projeto que não abre
+
+Se `project.json` estiver ausente ou danificado, abra a pasta do projeto pela tela de projetos. Se o NovelWorks encontrar um backup legível, ele mostra a data do mais recente. Escolha **{ui.native.ipc.recoverProject}** para restaurá-lo e abrir o projeto. Se `project.json` ainda existir, o NovelWorks primeiro guarda uma cópia em `backups`.
+
 ## Desfazer e refazer
 
 **{ui.native.menu.edit} → {ui.native.menu.undo}** (**Cmd+Z** / **Ctrl+Z**) e **{ui.native.menu.redo}** (**Shift+Cmd+Z** no Mac, **Ctrl+Y** ou **Ctrl+Shift+Z** no Windows) voltam e avançam pelas suas alterações. A barra superior tem as mesmas duas setas.

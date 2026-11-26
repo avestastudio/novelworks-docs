@@ -15,9 +15,10 @@ description: NovelWorks 窗口的各个区域，以及每个控件的作用。
 - **返回箭头**：回到[项目界面](/novelworks-docs/zh-cn/getting-started/projects-screen/)。如果有未保存的更改，它会先问你要不要保存。
 - **项目标题**（或“{tx.topBar.untitledProject}”）。点击它，检查器里会显示项目设置（请看[编辑器与项目设置](/novelworks-docs/zh-cn/getting-started/editor-settings/)）。
 - **保存指示**：{ui.topBar.unsavedChanges}、{ui.topBar.savedAuto}或{ui.topBar.saved}。
-- **三种模式**：
+- **四种模式**：
   - {ui.topBar.story}：场景、片段和角色。你在这里写故事。
   - {ui.topBar.storyMap}：你游戏里的所有场景，以及选择、条件和跳转如何把它们连起来。
+  - [{ui.topBar.world}](/novelworks-docs/zh-cn/writing/universe/)：关于角色、关系、地点和灵感的私人笔记。
   - {ui.topBar.gameUI}：你的游戏看起来是什么样（标题画面、对话框、菜单）。
 - {ui.topBar.undo}和{ui.topBar.redo}箭头。
 - {ui.topBar.save}。
