@@ -47,3 +47,13 @@ Limite honnête : les relecteurs n'ont pas tout lu ligne à ligne (es ≈ 60 %, 
 - Pages mises à jour le 2026-11-07 dans les 6 langues par un agent (import, collage entre projets, inventaire) : non relues par un second agent.
 - Les captures d'écran et schémas sont en anglais pour toutes les langues (décision de l'utilisateur).
 - Les mots du Script dans les exemples de code ne sont pas traduits (l'éditeur comprend tous les mots) ; la page « Script syntax in 7 languages » donne chaque langue.
+
+## Mise à jour du 2026-11-30 (Workshop, modèles, habillage, animations, cinématiques, Univers, Steam Deck)
+8 pages nouvelles et 34 pages mises à jour, traduites par un agent par langue (contrôle `check-one` OK partout). **Non relues par un natif ni par un second agent ligne à ligne.**
+- **Tous** : les citations de l'app non balisées (tableaux de messages de web-export, steam-workshop, workshop-library) sont recopiées du catalogue à la main : à comparer au catalogue. « Made with NovelWorks » reste en anglais dans certaines langues, traduit dans d'autres (comme les pages existantes). « unlisted » (visibilité Steam) : vérifier le mot de Steam dans chaque langue. Le catalogue tutoie parfois, les pages vouvoient (fr, ru).
+- **fr** : « Habillage en images » ; « look » (catalogue) et « apparence » (texte) : un seul mot ? ; « Frise du temps » ; « accord du Steam Workshop » ; « non répertoriée (unlisted) » ; accord de « un {Bouton sous la souris} ».
+- **es** : « Aspecto con imágenes » (long) ; « estilo » (Nouveau projet) vs « aspecto » (modèles) ; « vídeo » accentué comme l'app ; « una Steam Deck » au féminin ; « oculta (unlisted) » ; accord « el estilo Clásica ».
+- **pt-BR** : « Visual com imagens » ; « o Steam » dans les pages, « a Steam » dans certains messages de l'app ; phrase lourde dans steam-workshop (« lembra… como qual item ») ; deux lignes « Modelos » dans le glossaire.
+- **zh-CN** : 世界观, 资料库 (sonne « base de données »), 创意工坊, 不公开列出, 图片皮肤 ; 存档栏位/存档位 à unifier ; 50 % vs 50%. **Erreur dans le catalogue de l'éditeur** : `discover.sort.mostPlayed` = 最多人玩 (« les plus joués ») alors que l'anglais dit « les plus ajoutés ».
+- **ru** : « Оформление картинками », « Видеоролик », « Стиль/Шаблон », « анкета », « скрыто из списков », « деликатное содержание » ; génitifs « Персонажа/Фона » dans Univers.
+- **ja** : titres choisis (ムービー, 画像スキン, 世界観…) ; 製品版 / フル版 mélangés selon les pages ; le catalogue mélange 会話ボックス/ダイアログボックス, お知らせ/通知, フォルダ/フォルダー, ライブラリ/ライブラリー ; 限定公開(unlisted).
