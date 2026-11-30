@@ -10,10 +10,10 @@ description: ストーリーのおかしな点をエディターが知らせる�
 - タイムラインの**カットのカード**に、警告の三角が出ます。ポインターを重ねると、そのカットのすべての問題が読めます。
 - カットの**インスペクター**に、「{tx.branchInspectors.thisMomentNeedsYourAttention}」というボックスで一覧が出ます。
 - **シーンタブ**では、どこからも到達できないシーンに、赤い{ui.scenesTab.unreachable}のタグが付きます。
-- **[ストーリーマップ](/novelworks-docs/ja/branching/story-map/)**では、シーンのカードに件数つきの警告バッジが付き、{ui.storyMap.unreachable}のタグも付きます。{ui.storyMap.problems}フィルターは、警告のあるシーンや到達できないシーンを強調します。「{tx.storyMap.gameEndsHere}」のタグは情報であり、警告ではありません。
+- [ストーリーマップ](/novelworks-docs/ja/branching/story-map/)では、シーンのカードに件数つきの警告バッジが付き、{ui.storyMap.unreachable}のタグも付きます。{ui.storyMap.problems}フィルターは、警告のあるシーンや到達できないシーンを強調します。「{tx.storyMap.gameEndsHere}」のタグは情報であり、警告ではありません。
 - **マップのワークスペース**には、「マップを確認」のボックスが出ます。
 - **書き出すとき**に、ゲーム全体の「先に確認が必要な点」の一覧が出ます。[Web書き出し](/novelworks-docs/ja/publish/web-export/)を見てください。
-- **[スクリプトモード](/novelworks-docs/ja/writing/script-mode/)**では、行に黄色の下線が別に付きます。
+- [スクリプトモード](/novelworks-docs/ja/writing/script-mode/)では、行に黄色の下線が別に付きます。
 
 トップバーに問題の数は表示されず、すべてを一覧にするパネルもありません。ゲーム全体の問題を一度に一覧にするのは、書き出しのウインドウだけです。
 

@@ -5,7 +5,7 @@ description: NovelWorks 如何保存你的作品、保留早期版本，并让�
 
 ## 保存
 
-- 点击{ui.topBar.save}，选择**{ui.native.menu.file} → {ui.native.menu.save}**，或按 **Cmd+S**（Mac）/ **Ctrl+S**（Windows）。会出现一条“{tx.store.projectSaved}”的消息来确认。
+- 点击{ui.topBar.save}，选择 {ui.native.menu.file} → {ui.native.menu.save} ，或按 **Cmd+S**（Mac）/ **Ctrl+S**（Windows）。会出现一条“{tx.store.projectSaved}”的消息来确认。
 - NovelWorks 还会**自动保存**：每 2 分钟一次，以及窗口失去焦点时，但只在有未保存的更改时才保存。这时顶部栏会显示{ui.topBar.savedAuto}。
 - 在下一次保存之前，保存指示一直显示{ui.topBar.unsavedChanges}。
 - 如果你在有未保存更改时关闭窗口或项目，NovelWorks 会问你是保存、不保存还是取消。
@@ -23,7 +23,7 @@ description: NovelWorks 如何保存你的作品、保留早期版本，并让�
 
 ### 退回到某个备份
 
-1. 选择**{ui.native.menu.file} → {ui.native.menu.restoreFromBackup}**。
+1. 选择 {ui.native.menu.file} → {ui.native.menu.restoreFromBackup} 。
 2. 在列表里选一个版本。每一行显示它的日期、种类（{ui.restoreBackupDialog.saved}、{ui.restoreBackupDialog.autosave}、{ui.restoreBackupDialog.beforeRestoringABackup}或{ui.restoreBackupDialog.beforeUpgrade}），以及它有多少个场景和片段。
 3. 点击{ui.restoreBackupDialog.restoreThisVersion}（或双击该行）。
 
@@ -31,7 +31,7 @@ description: NovelWorks 如何保存你的作品、保留早期版本，并让�
 
 ## 撤销和重做
 
-**{ui.native.menu.edit} → {ui.native.menu.undo}**（**Cmd+Z** / **Ctrl+Z**）和{ui.native.menu.redo}（Mac 上是 **Shift+Cmd+Z**，Windows 上是 **Ctrl+Y** 或 **Ctrl+Shift+Z**）可以在你的更改中后退和前进。顶部栏也有同样的两个箭头。
+ {ui.native.menu.edit} → {ui.native.menu.undo} （**Cmd+Z** / **Ctrl+Z**）和{ui.native.menu.redo}（Mac 上是 **Shift+Cmd+Z**，Windows 上是 **Ctrl+Y** 或 **Ctrl+Shift+Z**）可以在你的更改中后退和前进。顶部栏也有同样的两个箭头。
 
 - NovelWorks 会记住最近 **200** 步。
 - 在同一个文本框里输入的内容会合并：一阵连续输入算一步，停顿约一秒钟就结束这一步。

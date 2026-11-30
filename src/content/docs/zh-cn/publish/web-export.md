@@ -3,7 +3,7 @@ title: 网页导出
 description: 把你的游戏变成一个文件夹和一个 .zip，可在任何浏览器中玩，电脑和手机都行。
 ---
 
-点击顶栏中 {ui.topBar.play} 旁边的 {ui.workshop.menu.button}，然后选择 {ui.topBar.exportZip}。你也可以选择**{ui.native.menu.file} → {ui.native.menu.exportForWeb}**（**Cmd+E** / **Ctrl+E**）。两者打开的是同一个窗口。NovelWorks 会生成一个可在任何网页浏览器中玩的游戏版本，电脑和手机都能玩：**一个文件夹，和一个 .zip**，可以直接分享或上传。这个命令需要先打开一个项目，试玩期间不可用。
+点击顶栏中 {ui.topBar.play} 旁边的 {ui.workshop.menu.button}，然后选择 {ui.topBar.exportZip}。你也可以选择 {ui.native.menu.file} → {ui.native.menu.exportForWeb}（**Cmd+E** / **Ctrl+E**）。两者打开的是同一个窗口。NovelWorks 会生成一个可在任何网页浏览器中玩的游戏版本，电脑和手机都能玩：**一个文件夹，和一个 .zip**，可以直接分享或上传。这个命令需要先打开一个项目，试玩期间不可用。
 
 在**演示版**中，你可以导出 5 个场景或更少、并且不超出[演示版限制](/novelworks-docs/zh-cn/reference/licenses-and-editions/)的游戏：见[免费演示版](/novelworks-docs/zh-cn/getting-started/demo-edition/)。在 itch.io 完整版中，每次导出时 NovelWorks 都会要求你[激活](/novelworks-docs/zh-cn/getting-started/install-and-activate/)，直到你激活为止。Steam 版从不要求激活。
 
