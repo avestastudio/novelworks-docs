@@ -47,6 +47,8 @@ See [Library, Discover and My publications](/novelworks-docs/publish/workshop-li
 
 Click **{ui.projectHub.newProject}**.
 
+![The New project window: the looks to choose from on the left, with your own templates under them, the features, and the name and location of the project on the right.](/novelworks-docs/screenshots/new-project-look.png)
+
 1. Type the **{ui.newProjectScreen.projectName}**. NovelWorks removes characters a folder name cannot contain (`/ \ : * ? " < > |`) and tells you if the name is empty or already taken.
 2. Check the **{ui.newProjectScreen.location}**. It starts at the last place you used, or in Documents → NovelWorks. Click **{ui.newProjectScreen.browse}** to choose another place. The line **{ui.newProjectScreen.willBeCreatedIn}** shows the final folder.
 3. Choose a **{ui.newProjectScreen.look}**: the style of the menus and the dialogue box. Pick one of the NovelWorks looks ({ui.uiTemplates.look.classic}, {ui.uiTemplates.look.darkNight}, {ui.uiTemplates.look.soft} or {ui.uiTemplates.look.minimal}), or, under **{ui.uiTemplates.tabMineLoading}**, one of the templates you saved. **{ui.uiTemplates.look.classic}** is selected at the start. With one of your templates, its pictures are copied into the new project's `assets` folder. You can change the look later in Game UI. See [Templates](/novelworks-docs/game-ui/templates/). If a saved template cannot be read, NovelWorks says "{tx.native.ipc.lookNotUsable}" and creates nothing.
