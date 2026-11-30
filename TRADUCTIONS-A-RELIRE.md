@@ -48,6 +48,10 @@ Limite honnête : les relecteurs n'ont pas tout lu ligne à ligne (es ≈ 60 %, 
 - Les captures d'écran et schémas sont en anglais pour toutes les langues (décision de l'utilisateur).
 - Les mots du Script dans les exemples de code ne sont pas traduits (l'éditeur comprend tous les mots) ; la page « Script syntax in 7 languages » donne chaque langue.
 
+## Lot du 26 novembre 2026
+
+La page Univers et les mises à jour des pages Visite de l’éditeur, Projets, Sauvegardes et Export web sont disponibles dans les sept langues du site. Les libellés de l’interface proviennent du catalogue de l’éditeur Steam. Les six traductions de ce lot restent à relire par des personnes natives.
+
 ## Mise à jour du 2026-11-30 (Workshop, modèles, habillage, animations, cinématiques, Univers, Steam Deck)
 8 pages nouvelles et 34 pages mises à jour, traduites par un agent par langue (contrôle `check-one` OK partout). **Non relues par un natif ni par un second agent ligne à ligne.**
 - **Tous** : les citations de l'app non balisées (tableaux de messages de web-export, steam-workshop, workshop-library) sont recopiées du catalogue à la main : à comparer au catalogue. « Made with NovelWorks » reste en anglais dans certaines langues, traduit dans d'autres (comme les pages existantes). « unlisted » (visibilité Steam) : vérifier le mot de Steam dans chaque langue. Le catalogue tutoie parfois, les pages vouvoient (fr, ru).
