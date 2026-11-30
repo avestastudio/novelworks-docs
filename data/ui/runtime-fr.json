@@ -134,5 +134,6 @@
   "game.no": "Non",
   "optionsScreen.musicVolume": "Musique",
   "optionsScreen.soundVolume": "Sons",
-  "optionsScreen.voiceVolume": "Voix"
+  "optionsScreen.voiceVolume": "Voix",
+  "game.skipCinematic": "Passer"
 }
