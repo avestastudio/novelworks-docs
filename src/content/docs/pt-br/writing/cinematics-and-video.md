@@ -15,7 +15,7 @@ Os vídeos também podem ser [cenários animados](/novelworks-docs/pt-br/writing
 Uma cinemática é um tipo de momento, como uma fala ou uma escolha.
 
 1. Selecione o momento depois do qual o vídeo deve tocar.
-2. Embaixo da linha do tempo, clique em **{ui.timeline.addOther}** e depois em **{ui.moments.cinematic}**. O novo momento é adicionado depois do selecionado.
+2. No cabeçalho da linha do tempo, acima dos cartões, clique em **{ui.timeline.addOther}** e depois em **{ui.moments.cinematic}**. O novo momento é adicionado depois do selecionado.
 3. A tela do jogo diz “{tx.cinematic.noVideoYet}”. Clique em **{ui.cinematic.choose}**.
 4. Escolha um vídeo do seu projeto, ou importe um novo pelo seletor. Um vídeo importado aqui vira um **{ui.assetTypes.cG}**. O seletor mostra os vídeos do tipo **{ui.assetTypes.background}** e **{ui.assetTypes.cG}**.
 

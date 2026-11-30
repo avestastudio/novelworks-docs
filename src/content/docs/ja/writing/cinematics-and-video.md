@@ -15,7 +15,7 @@ description: 物語の途中で全画面の動画を音声つきで再生しま�
 ムービーは、セリフや選択肢と同じく、カットの種類の1つです。
 
 1. 動画を再生したい位置の、直前のカットを選びます。
-2. タイムラインの下で「{ui.timeline.addOther}」をクリックし、「{ui.moments.cinematic}」を選びます。新しいカットが、選んだカットのあとに追加されます。
+2. タイムラインの上部（カードの上）で「{ui.timeline.addOther}」をクリックし、「{ui.moments.cinematic}」を選びます。新しいカットが、選んだカットのあとに追加されます。
 3. ゲーム画面に「{tx.cinematic.noVideoYet}」と表示されます。「{ui.cinematic.choose}」をクリックします。
 4. プロジェクトの動画を選ぶか、選択画面から新しい動画を読み込みます。ここで読み込んだ動画は「{ui.assetTypes.cG}」になります。選択画面には、タイプが「{ui.assetTypes.background}」と「{ui.assetTypes.cG}」の動画が表示されます。
 

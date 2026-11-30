@@ -15,7 +15,7 @@ Videos can also be [animated backgrounds](/novelworks-docs/writing/ambience-and-
 A cinematic is a kind of moment, like a line of dialogue or a choice.
 
 1. Select the moment after which the video should play.
-2. Under the timeline, click **{ui.timeline.addOther}**, then **{ui.moments.cinematic}**. The new moment is added after the selected one.
+2. In the header of the timeline, above the cards, click **{ui.timeline.addOther}**, then **{ui.moments.cinematic}**. The new moment is added after the selected one.
 3. The game screen says "{tx.cinematic.noVideoYet}". Click **{ui.cinematic.choose}**.
 4. Pick a video of your project, or import a new one from the picker. A video imported here becomes a **{ui.assetTypes.cG}**. The picker shows the videos of type **{ui.assetTypes.background}** and **{ui.assetTypes.cG}**.
 

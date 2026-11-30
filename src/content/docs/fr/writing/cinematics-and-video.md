@@ -15,7 +15,7 @@ Les vidéos peuvent aussi servir de [décors animés](/novelworks-docs/fr/writin
 Une cinématique est une sorte de moment, comme une ligne de dialogue ou un choix.
 
 1. Sélectionnez le moment après lequel la vidéo doit se jouer.
-2. Sous la chronologie, cliquez sur **{ui.timeline.addOther}**, puis sur **{ui.moments.cinematic}**. Le nouveau moment est ajouté après celui qui est sélectionné.
+2. Dans l’en-tête de la chronologie, au-dessus des cartes, cliquez sur **{ui.timeline.addOther}**, puis sur **{ui.moments.cinematic}**. Le nouveau moment est ajouté après celui qui est sélectionné.
 3. L’écran du jeu indique « {tx.cinematic.noVideoYet} ». Cliquez sur **{ui.cinematic.choose}**.
 4. Prenez une vidéo de votre projet, ou importez-en une nouvelle depuis le sélecteur. Une vidéo importée ici devient une **{ui.assetTypes.cG}**. Le sélecteur montre les vidéos de type **{ui.assetTypes.background}** et **{ui.assetTypes.cG}**.
 

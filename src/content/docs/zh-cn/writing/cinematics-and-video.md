@@ -15,7 +15,7 @@ description: 在故事中途播放一段带声音的全屏视频，并用视频�
 过场动画是一种片段，就像一句对话或一个选择。
 
 1. 选中视频要在其后播放的那个片段。
-2. 在时间轴下方点击{ui.timeline.addOther}，然后点击{ui.moments.cinematic}。新片段会添加在选中的片段之后。
+2. 在时间轴顶部（卡片上方）点击{ui.timeline.addOther}，然后点击{ui.moments.cinematic}。新片段会添加在选中的片段之后。
 3. 游戏画面会显示“{tx.cinematic.noVideoYet}”。点击{ui.cinematic.choose}。
 4. 选择项目中的一个视频，或在选择器中导入一个新视频。在这里导入的视频会成为{ui.assetTypes.cG}。选择器会显示类型为{ui.assetTypes.background}和{ui.assetTypes.cG}的视频。
 
