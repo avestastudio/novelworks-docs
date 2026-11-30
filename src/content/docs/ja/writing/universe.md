@@ -109,15 +109,15 @@ description: "世界について知っていることを1か所にまとめま�
 
 ## 年表
 
-{ui.world.tabTimeline} タブには2つの列があります。
+{ui.world.tabTimeline} タブには2つの段があります。
 
-**{ui.world.beforeTheGame}**:物語が始まる前に起きたことです。{ui.world.addEvent}(または列の最後の {ui.world.add})をクリックして、次の欄を埋めます。
+**{ui.world.beforeTheGame}**:物語が始まる前に起きたことです。{ui.world.addEvent}(または段の最後の {ui.world.add})をクリックして、次の欄を埋めます。
 
 - {ui.world.whatHappened}:できごとの短い名前。
 - {ui.world.inAFewWords}。
 - {ui.world.whoWasThere}:キャラクターの肖像をクリックして、追加したり外したりします。
 
-{ui.world.earlier} と {ui.world.later} で、列の中のできごとを動かします。{ui.world.removeEvent} で削除します。
+{ui.world.earlier} と {ui.world.later} で、段の中のできごとを動かします。{ui.world.removeEvent} で削除します。
 
 **{ui.world.duringTheGame}**:シーンが、シーン一覧の順に、最初の背景と[執筆状況](/novelworks-docs/ja/writing/notes/)とともに並びます。クリックすると、{ui.world.inAFewWords} にシーンの概要を書けます。これはシーン自身の概要と同じものなので、シーンの概要が表示されるところならどこでも見えます。パネルには {ui.world.whoIsThere} と、{ui.world.openScene} ボタンもあります。
 
