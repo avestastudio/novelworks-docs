@@ -14,8 +14,9 @@ NovelWorks 的“关于”窗口写道：“{tx.aboutDialog.makeVisualNovelsWith
 | 完整的编辑器、试玩模式、剧本模式、游戏界面 | 有，但受下面的限制 | 有 |
 | 导出为网页版 | 最多 5 个场景且不超出下面的限制，导出的游戏中带标记 | 不限大小，无标记 |
 | 需要下载密钥 | 不需要 | 需要，用于导出（itch.io 完整版）。Steam 版不需要。 |
+| Steam 创意工坊：发布、资料库、发现、我的发布 | 不支持（Steam 演示版会说明它在完整版里） | 仅限 Steam 版，并且需要打开 Steam |
 
-见[免费演示版](/novelworks-docs/zh-cn/getting-started/demo-edition/)和[安装与激活](/novelworks-docs/zh-cn/getting-started/install-and-activate/)。两个版本读写的项目格式相同。
+见[免费演示版](/novelworks-docs/zh-cn/getting-started/demo-edition/)和[安装与激活](/novelworks-docs/zh-cn/getting-started/install-and-activate/)。两个版本读写的项目格式相同。关于创意工坊，请见[发布到 Steam 创意工坊](/novelworks-docs/zh-cn/publish/steam-workshop/)。
 
 ## 演示版的限制
 

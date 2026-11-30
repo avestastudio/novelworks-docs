@@ -117,6 +117,19 @@
           ]
         },
         {
+          "slug": "getting-started/steam-deck",
+          "title": "Steam Deck",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
           "slug": "getting-started/guided-tour",
           "title": "The guided tour",
           "status": "written",
@@ -299,6 +312,32 @@
           ]
         },
         {
+          "slug": "writing/animations",
+          "title": "Animations: PNG sequences and Live2D",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
+          "slug": "writing/cinematics-and-video",
+          "title": "Cinematics and characters in video",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
           "slug": "writing/staging",
           "title": "Staging a scene",
           "status": "written",
@@ -444,6 +483,19 @@
         {
           "slug": "writing/notes",
           "title": "Notes",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
+          "slug": "writing/universe",
+          "title": "The Universe: your game’s world",
           "status": "written",
           "translated": [
             "fr",
@@ -650,8 +702,34 @@
           ]
         },
         {
+          "slug": "game-ui/templates",
+          "title": "Templates: a whole look in one click",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
           "slug": "game-ui/fonts-and-colors",
           "title": "Fonts and colors",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
+          "slug": "game-ui/picture-skin",
+          "title": "Picture skin",
           "status": "written",
           "translated": [
             "fr",
@@ -1055,6 +1133,32 @@
         {
           "slug": "publish/itch-io",
           "title": "Publish on itch.io",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
+          "slug": "publish/steam-workshop",
+          "title": "Publish on the Steam Workshop",
+          "status": "written",
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
+        },
+        {
+          "slug": "publish/workshop-library",
+          "title": "Library, Discover and My publications",
           "status": "written",
           "translated": [
             "fr",

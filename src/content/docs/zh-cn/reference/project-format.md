@@ -15,7 +15,7 @@ description: 项目文件夹里有什么，新旧项目如何处理，以及你�
 
 ## 格式版本
 
-`project.json` 有一个**格式版本**。这个版本的 NovelWorks 写出的是格式 **26**。每当格式发生变化，NovelWorks 都会增加一个自动升级，所以每个较旧的项目仍然可以打开。其中的一些变化：
+`project.json` 有一个**格式版本**。这个版本的 NovelWorks 写出的是格式 **29**。每当格式发生变化，NovelWorks 都会增加一个自动升级，所以每个较旧的项目仍然可以打开。其中的一些变化：
 
 | 格式 | 新增了什么 |
 |---|---|
@@ -41,6 +41,9 @@ description: 项目文件夹里有什么，新旧项目如何处理，以及你�
 | 24 | 对话台词中的[富文本](/novelworks-docs/zh-cn/writing/rich-text/)，以及文字的五种颜色。 |
 | 25 | [效果](/novelworks-docs/zh-cn/writing/effects/)和粒子。 |
 | 26 | [声音](/novelworks-docs/zh-cn/writing/sound/)：音乐、环境音、音效和配音。 |
+| 27 | [世界观](/novelworks-docs/zh-cn/writing/universe/)：你关于游戏世界的笔记（永远不会被导出）。 |
+| 28 | [图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)：你自己为按钮和边框准备的图片，以及菜单画面的背景图片。 |
+| 29 | [过场动画](/novelworks-docs/zh-cn/writing/cinematics-and-video/)，以及用 WebM 视频做角色表情。 |
 
 ## 打开较旧的项目
 

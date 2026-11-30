@@ -13,6 +13,8 @@ description: Quick answers to the questions people ask most.
 
 **Can I use the demo to make a full game?** You can try everything and play it in the editor, but the demo limits some things, such as the number of characters and sounds, and it exports games of 5 scenes or fewer. See [The free demo](/novelworks-docs/getting-started/demo-edition/) and [Licenses and editions](/novelworks-docs/reference/licenses-and-editions/).
 
+**Can I use NovelWorks on a Steam Deck?** Yes, with the Steam version: every screen fits, and Steam's on-screen keyboard opens over the text field you touch. See [Steam Deck](/novelworks-docs/getting-started/steam-deck/).
+
 ## Your work
 
 **Where is my project?** In the folder you chose when you created it. The project settings show it under "{tx.projectSettings.savedIn}". To copy a project, copy the whole folder.
@@ -34,6 +36,8 @@ description: Quick answers to the questions people ask most.
 **Can I add music, sound effects or voices?** Yes: import MP3, OGG or WAV files. See [Sound](/novelworks-docs/writing/sound/).
 
 **Can a background move?** Yes: animated GIF and WebP pictures, and MP4 or WebM videos (looping, with no sound). See [Ambiences and animated backgrounds](/novelworks-docs/writing/ambience-and-animated-backgrounds/).
+
+**Where can I keep my characters' secrets and my notes about the world?** In the {ui.topBar.world} mode. Players never see it: it is not exported. See [The Universe](/novelworks-docs/writing/universe/).
 
 **Can my characters change clothes?** Yes. See [Outfits](/novelworks-docs/writing/outfits/).
 

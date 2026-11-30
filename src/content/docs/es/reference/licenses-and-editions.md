@@ -14,8 +14,9 @@ La ventana Acerca de de NovelWorks dice: «{tx.aboutDialog.makeVisualNovelsWitho
 | Todo el editor, modo Jugar, modo Guion, Interfaz del juego | sí, con los límites que se indican más abajo | sí |
 | Exportar para la web | hasta 5 escenas y sin superar los límites que se indican más abajo, con una marca en el juego exportado | cualquier tamaño, sin marca |
 | Necesita una clave de descarga | no | sí, para exportar (versión completa de itch.io). La edición de Steam no la necesita. |
+| Steam Workshop: publicar, Biblioteca, Descubrir, Mis publicaciones | no (la demo de Steam indica que está en la versión completa) | solo en la versión de Steam, con Steam abierto |
 
-Mira [La demo gratuita](/novelworks-docs/es/getting-started/demo-edition/) e [Instalar y activar](/novelworks-docs/es/getting-started/install-and-activate/). Las dos ediciones leen y escriben el mismo formato de proyecto.
+Mira [La demo gratuita](/novelworks-docs/es/getting-started/demo-edition/) e [Instalar y activar](/novelworks-docs/es/getting-started/install-and-activate/). Las dos ediciones leen y escriben el mismo formato de proyecto. Para el Workshop, mira [Publicar en el Steam Workshop](/novelworks-docs/es/publish/steam-workshop/).
 
 ## Límites de la demo
 

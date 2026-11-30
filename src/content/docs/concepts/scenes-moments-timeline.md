@@ -5,7 +5,7 @@ description: How a story is organized in NovelWorks, from scenes to moments.
 
 ## Scenes and moments
 
-A story is a set of **scenes**, like chapters. A scene is a series of **moments**, like slides, played in order. Most moments are a line of dialogue, but there are eight kinds.
+A story is a set of **scenes**, like chapters. A scene is a series of **moments**, like slides, played in order. Most moments are a line of dialogue, but there are nine kinds.
 
 ![A scene as a row of moments: two dialogues, a choice, an If, a jump and an ending.](/novelworks-docs/diagrams/moments-strip.svg)
 
@@ -19,8 +19,9 @@ A story is a set of **scenes**, like chapters. A scene is a series of **moments*
 | **{ui.moments.exploration}** | No text box: the player clicks zones on the picture to look around, change variables or go to another scene. | Yes |
 | **{ui.moments.item}** | Gives items to the player or takes them away, with a short notice. | Only the notice |
 | **{ui.moments.showMap}** | Opens the map right away. | Only the map |
+| **{ui.moments.cinematic}** | Plays a full-screen video with its sound, then the story goes on by itself. | Yes |
 
-**{ui.moments.item}** and **{ui.moments.showMap}** are in the list only when the Inventory and Map features are on. See [Exploration](/novelworks-docs/features/exploration/), [Inventory](/novelworks-docs/features/inventory/) and [Map](/novelworks-docs/features/map/).
+**{ui.moments.item}** and **{ui.moments.showMap}** are in the list only when the Inventory and Map features are on. See [Exploration](/novelworks-docs/features/exploration/), [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/), [Inventory](/novelworks-docs/features/inventory/) and [Map](/novelworks-docs/features/map/).
 
 Scenes are linked to each other **only through moments**: the options of a choice, the cases of an If, a jump, or the zones of an exploration. Moments inside a scene always play one after the other.
 

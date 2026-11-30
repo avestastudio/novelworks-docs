@@ -16,6 +16,7 @@ description: "Кнопки управления чтением поверх ис
 ## Внешний вид
 
 - **{ui.gameUIInspector.buttonStyle}**: по умолчанию «Капсула».
+- **{ui.gameUIInspector.skinChoiceButtons}**: по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть. Можно дать этому экрану свою картинку или оставить его цвета. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 - **{ui.quickMenu.textSize}**: от 60 до 140 % от базового размера текста (по умолчанию 80).
 - **{ui.quickMenu.buttonColor}**: по умолчанию полупрозрачный тёмный фон. Ссылка возвращает значение по умолчанию.
 - **{ui.gameUIInspector.textColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheTextColor}».

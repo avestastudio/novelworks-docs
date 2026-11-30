@@ -8,7 +8,8 @@ description: ストーリーが終わったときに表示される画面と、�
 ## 変更できること
 
 - 「{ui.gameUIInspector.text}」:大きな文字で表示されるタイトルです。初期設定は「終わり」です。空にすると、タイトルは表示されません。
-- 「{ui.gameUIInspector.backgroundColor}」:単色で、初期設定は黒です。画像は選べません。
+- 「{ui.gameUIInspector.backgroundColor}」:単色で、初期設定は黒です。
+- 「{ui.gameUIInspector.skinBackground}」:任意です。背景色の上から、画面全体をおおいます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 - 「{ui.gameUIInspector.textColor}」:初期設定は「{tx.gameUIInspector.sameAsTheTextColor}」です。
 
 タイトルの下には「{tx.game.returnToTitle}」と表示されます。この文は変更できません。クリックすると、プレイヤーはタイトル画面に戻ります。

@@ -26,6 +26,12 @@ En **{ui.characterInspector.expressions}**, añade una imagen para cada estado d
 - Haz clic en la imagen para **{ui.characterInspector.changeImage}**. La imagen anterior se queda en tus recursos.
 - Haz clic en la X para quitar la expresión. Si hay momentos que la usan, NovelWorks te avisa de que usarán la expresión predeterminada. Si quitas la predeterminada, la primera expresión que quede pasa a ser la predeterminada.
 
+## Expresiones animadas y en vídeo
+
+Una expresión puede moverse. Usa un GIF, WebP o PNG animado, o convierte una carpeta de imágenes PNG numeradas en una imagen animada: mira [Animaciones: secuencias PNG y Live2D](/novelworks-docs/es/writing/animations/).
+
+Una expresión también puede ser un **vídeo WebM con fondo transparente**, por ejemplo una animación de Live2D exportada como vídeo. Se repite en bucle sin sonido en el juego. Un MP4 se rechaza para un personaje, porque no puede conservar el fondo transparente. No se puede poner ropa sobre una expresión en vídeo. Mira [Cinemáticas y personajes en vídeo](/novelworks-docs/es/writing/cinematics-and-video/).
+
 ## Atuendos
 
 En **{ui.outfits.heading}**, **{ui.wardrobe.open}** abre el vestuario, donde combinas prendas para formar atuendos. Consulta [Atuendos y vestuario](/novelworks-docs/es/writing/outfits/).

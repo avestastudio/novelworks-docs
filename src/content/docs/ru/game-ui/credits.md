@@ -31,7 +31,7 @@ description: Добавьте в игру бегущие титры на тит�
 
 ## Внешний вид
 
-Можно задать «{ui.gameUIInspector.backgroundColor}», «{ui.gameUIInspector.textColor}» и «{ui.gameUIInspector.buttonStyle}». «{ui.gameUIInspector.resetToDefault}» сбрасывает всю страницу, а не только внешний вид: ваши строки удаляются, а титры отключаются. NovelWorks сначала спрашивает, а «{ui.topBar.undo}» всё возвращает.
+Можно задать «{ui.gameUIInspector.backgroundColor}», «{ui.gameUIInspector.textColor}» и «{ui.gameUIInspector.buttonStyle}». У этого экрана также есть выбор «{ui.gameUIInspector.skinChoiceButtons}» (по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть) и необязательная «{ui.gameUIInspector.skinBackground}», которая закрывает весь экран. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/). «{ui.gameUIInspector.resetToDefault}» сбрасывает всю страницу, а не только внешний вид: ваши строки удаляются, а титры отключаются. NovelWorks сначала спрашивает, а «{ui.topBar.undo}» всё возвращает.
 
 ## В игре
 

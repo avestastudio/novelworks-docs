@@ -12,6 +12,8 @@ Under **{ui.gameUIInspector.screen}**:
 - **{ui.gameUIInspector.backgroundColor}**: the title screen's color by default, slightly see-through;
 - **{ui.gameUIInspector.textColor}**: "{tx.gameUIInspector.sameAsTheTextColor}" by default;
 - **{ui.gameUIInspector.buttonStyle}**: the style of the buttons.
+- **{ui.gameUIInspector.skinChoiceButtons}**: by default, the button picture set in {ui.gameUI.fontsColors}, if any. You can give this screen its own picture, or keep its colors. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
+- **{ui.gameUIInspector.skinBackground}**: optional. It covers the whole screen, over the background color. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 
 ## What players can choose
 

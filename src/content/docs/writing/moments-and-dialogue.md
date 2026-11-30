@@ -24,7 +24,7 @@ A new line keeps the previous line's speaker. If you delete a character, the lin
 
 ## Add moments
 
-In the header of the timeline, above the cards, **{ui.moments.dialogue}** adds a line of dialogue **after the selected moment**. **{ui.timeline.addOther}** lists the other kinds, each with a sentence that explains it: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration}, and, when those features are on, {ui.moments.item} and {ui.moments.showMap}. The **+** at the end of the strip adds a line of dialogue. In an empty scene, **{ui.timeline.writeTheFirstLine}** does the same.
+In the header of the timeline, above the cards, **{ui.moments.dialogue}** adds a line of dialogue **after the selected moment**. **{ui.timeline.addOther}** lists the other kinds, each with a sentence that explains it: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration}, {ui.moments.cinematic} (a full-screen video, see [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/)) and, when the Inventory and Map features are on, {ui.moments.item} and {ui.moments.showMap}. The **+** at the end of the strip adds a line of dialogue. In an empty scene, **{ui.timeline.writeTheFirstLine}** does the same.
 
 A new moment changes nothing on screen: it shows what the moment before it showed (see [The stage](/novelworks-docs/concepts/stage/)).
 

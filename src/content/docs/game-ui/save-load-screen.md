@@ -16,6 +16,9 @@ Under **{ui.gameUIInspector.screen}**:
 Under **{ui.gameUIInspector.slots}**:
 
 - **{ui.gameUIInspector.slotColor}**: the color of each slot tile ("{tx.gameUIInspector.sameAsTheDialogueBox}" by default).
+- **{ui.gameUIInspector.skinChoiceFrame}**: a picture for the slot tiles instead of their color: the frame picture set in {ui.gameUI.fontsColors} (the default), a picture for this screen only, or the color only. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
+
+The screen also has a **{ui.gameUIInspector.skinChoiceButtons}** choice for its buttons, and an optional **{ui.gameUIInspector.skinBackground}** that covers the whole screen, over the background color.
 
 ## What players get
 

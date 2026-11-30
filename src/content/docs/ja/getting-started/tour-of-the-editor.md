@@ -15,16 +15,18 @@ description: NovelWorks のウインドウの各領域と、それぞれの操�
 - **戻る矢印**：[プロジェクト画面](/novelworks-docs/ja/getting-started/projects-screen/)に戻ります。未保存の変更があるときは、先に保存するかどうかを聞かれます。
 - プロジェクト名（または「{tx.topBar.untitledProject}」）。クリックすると、インスペクターにプロジェクトの設定が表示されます（[エディターとプロジェクトの設定](/novelworks-docs/ja/getting-started/editor-settings/)をご覧ください）。
 - **保存の表示**：{ui.topBar.unsavedChanges}、{ui.topBar.savedAuto}、{ui.topBar.saved} のいずれかです。
-- **3つのモード**：
+- **4つのモード**：
   - {ui.topBar.story}：シーン、カット、キャラクター。物語を書く場所です。
   - {ui.topBar.storyMap}：ゲームのすべてのシーンと、選択肢、条件、ジャンプがそれらをどうつないでいるか。
+  - {ui.topBar.world}：ゲームの世界について知っていることのすべて(キャラクターの設定、関係、場所、過去のできごと、アイデア)。書き出しには含まれません。[世界観](/novelworks-docs/ja/writing/universe/)をご覧ください。
   - {ui.topBar.gameUI}：ゲームの見た目（タイトル画面、ダイアログボックス、メニュー）。
 - 「{ui.topBar.undo}」と「{ui.topBar.redo}」の矢印。
 - 「{ui.topBar.save}」。
 - 「{ui.topBar.playFromHere}」は、選んだカットからプレイします。マップのワークスペースでは「{ui.topBar.testMap}」になります。
+- 「{ui.workshop.menu.button}」は小さなメニューを開きます。Steam 版(製品版と体験版)では、最初の項目は「{ui.workshop.menu.publish}」です(ストーリーを公開したあとは「{ui.workshop.menu.update}」。[Steam ワークショップで公開する](/novelworks-docs/ja/publish/steam-workshop/)をご覧ください)。その次が「{ui.topBar.exportZip}」で、どのバージョンにもあります([Web書き出し](/novelworks-docs/ja/publish/web-export/)をご覧ください)。
 - 「{ui.topBar.play}」は、タイトル画面からプレイします。
 
-ウインドウが狭いと、モード名と「{tx.leftPanel.playFromHere}」の文字はアイコンに縮みます。
+ウインドウが狭いと、モード名と「{tx.leftPanel.playFromHere}」「{tx.workshop.menu.button}」の文字はアイコンに縮みます。アイコンにポインターを合わせると、その働きが表示されます。
 
 ## 左パネル
 

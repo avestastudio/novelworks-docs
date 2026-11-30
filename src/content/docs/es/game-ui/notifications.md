@@ -10,6 +10,7 @@ Los **{ui.gameUI.notices}** son mensajes cortos como «Has conseguido: Llave». 
 - **{ui.gameUIInspector.position}**: arriba (por defecto), centro o abajo.
 - **{ui.gameUIInspector.backgroundColor}**: «{tx.gameUIInspector.sameAsTheDialogueBox}» por defecto.
 - **{ui.gameUIInspector.textColor}**: «{tx.gameUIInspector.sameAsTheTextColor}» por defecto.
+- **{ui.gameUIInspector.skinChoiceFrame}**: por defecto, la imagen de marco elegida en {ui.gameUI.fontsColors}, si la hay. Puedes darles a los avisos su propia imagen, o mantener sus colores. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 - **{ui.gameUIInspector.shownFor}**: cuánto tiempo se quedan en pantalla «Has conseguido: …» y «Has perdido: …», de 1 a 10 segundos (por defecto 2,5).
 
 ## Qué dicen

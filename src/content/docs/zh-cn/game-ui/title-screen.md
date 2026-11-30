@@ -30,7 +30,9 @@ description: "游戏的第一个画面：背景、标志和菜单。"
 
 ## 菜单
 
-只能修改 {ui.gameUIInspector.buttonStyle}。按钮和上面的文字是固定的：
+你可以修改 {ui.gameUIInspector.buttonStyle} 和 {ui.gameUIInspector.skinChoiceButtons}：默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片（如果有的话）。你也可以给这个画面单独设置一张图片，或者保留它的颜色。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
+
+按钮和上面的文字是固定的：
 
 - {rt.game.continue}：只在玩家有存档时显示，并读取最新的一个存档；
 - 开始一局{rt.game.newGame}的按钮；

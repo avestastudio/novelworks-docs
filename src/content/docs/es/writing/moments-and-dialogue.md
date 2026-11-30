@@ -24,7 +24,7 @@ Una línea nueva conserva el personaje de la línea anterior. Si borras un perso
 
 ## Añadir momentos
 
-En la cabecera de la línea de tiempo, sobre las tarjetas, **{ui.moments.dialogue}** añade una línea de diálogo **después del momento seleccionado**. **{ui.timeline.addOther}** enumera los demás tipos, cada uno con una frase que lo explica: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration} y, cuando esas funciones están activadas, {ui.moments.item} y {ui.moments.showMap}. El **+** al final de la tira añade una línea de diálogo. En una escena vacía, **{ui.timeline.writeTheFirstLine}** hace lo mismo.
+En la cabecera de la línea de tiempo, sobre las tarjetas, **{ui.moments.dialogue}** añade una línea de diálogo **después del momento seleccionado**. **{ui.timeline.addOther}** enumera los demás tipos, cada uno con una frase que lo explica: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration}, {ui.moments.cinematic} (un vídeo a pantalla completa, mira [Cinemáticas y personajes en vídeo](/novelworks-docs/es/writing/cinematics-and-video/)) y, cuando las funciones Inventario y Mapa están activadas, {ui.moments.item} y {ui.moments.showMap}. El **+** al final de la tira añade una línea de diálogo. En una escena vacía, **{ui.timeline.writeTheFirstLine}** hace lo mismo.
 
 Un momento nuevo no cambia nada en pantalla: muestra lo que mostraba el momento anterior (consulta [El escenario: los personajes se quedan en su sitio](/novelworks-docs/es/concepts/stage/)).
 

@@ -9,7 +9,7 @@ description: Что умеет и чего не умеет NovelWorks Demo и к
 
 В демоверсии игру можно экспортировать, **если в ней не больше 5 сцен** и она укладывается в ограничения, описанные ниже. Считаются сцены, перечисленные на вкладке «{ui.leftPanel.scenes}». (Собственная скрытая сцена рабочей области карты не считается.)
 
-Если проект выходит за эти рамки, команда «{ui.native.menu.exportForWeb}» (в меню «Файл») открывает окно с заголовком «{ui.demoExportDialog.exportYourGame}». Оно сообщает, что превышает ограничение: число сцен и всё остальное, что выходит за рамки демоверсии. Окно предлагает две кнопки:
+Если проект выходит за эти рамки, команда «{ui.native.menu.exportForWeb}» (в меню «Файл») или «{ui.topBar.exportZip}» (в меню «{ui.workshop.menu.button}» на верхней панели) открывает окно с заголовком «{ui.demoExportDialog.exportYourGame}». Оно сообщает, что превышает ограничение: число сцен и всё остальное, что выходит за рамки демоверсии. Окно предлагает две кнопки:
 
 - Кнопка «{ui.demoExportDialog.getTheFullVersion}» открывает страницу NovelWorks, где можно получить полную версию. В демоверсии для Steam это кнопка «{ui.demoLimit.wishlist}».
 - Кнопка «{ui.demoExportDialog.notNow}» закрывает окно.
@@ -43,6 +43,16 @@ description: Что умеет и чего не умеет NovelWorks Demo и к
 - небольшой логотип **NovelWorks Demo** остаётся в углу, пока идёт игра.
 
 Сам файл вашего проекта не меняется, а в играх, экспортированных из полной версии, нет ни одной из этих меток.
+
+## Steam Workshop в демоверсии
+
+Steam хранит Workshop каждой игры только для этой игры, а демоверсия — отдельное приложение в Steam. Поэтому Workshop есть в полной версии для Steam:
+
+- В демоверсии для Steam пункт **{ui.workshop.menu.publish}** в меню **{ui.workshop.menu.button}** открывает окно с заголовком **{ui.workshop.demo.title}** и кнопками **{ui.demoLimit.continue}** и **{ui.demoLimit.wishlist}**.
+- Раздел **{ui.library.title}** на экране проектов показывает **{ui.library.demo.title}** с кнопкой **{ui.demoLimit.wishlist}**.
+- В демоверсии с itch.io нет ни пункта Workshop, ни Библиотеки.
+
+Смотрите [Публикация в Steam Workshop](/novelworks-docs/ru/publish/steam-workshop/) и [Библиотека, Обзор и Мои публикации](/novelworks-docs/ru/publish/workshop-library/).
 
 ## Демоверсия и полная версия вместе
 

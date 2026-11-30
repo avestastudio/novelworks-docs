@@ -8,7 +8,8 @@ description: The screen shown when the story runs out, and how it differs from a
 ## What you can change
 
 - **{ui.gameUIInspector.text}**: the title shown in large letters. The default is "The End". If you empty it, no title is shown.
-- **{ui.gameUIInspector.backgroundColor}**: a plain color, black by default. There is no picture option.
+- **{ui.gameUIInspector.backgroundColor}**: a plain color, black by default.
+- **{ui.gameUIInspector.skinBackground}**: optional. It covers the whole screen, over the background color. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 - **{ui.gameUIInspector.textColor}**: "{tx.gameUIInspector.sameAsTheTextColor}" by default.
 
 Under the title, the game shows "{tx.game.returnToTitle}". This text cannot be changed, and a click takes the player back to the title screen.

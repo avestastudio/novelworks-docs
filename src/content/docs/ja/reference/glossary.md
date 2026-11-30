@@ -34,10 +34,18 @@ description: NovelWorks とこのドキュメントで使われる言葉。
 | 機能 | 機能のライブラリでオンにする、ゲームの追加パーツ。インベントリとマップがあります。 |
 | {ui.topBar.storyMap} | すべてのシーンと、その間のつながりを表示するビュー。 |
 | {ui.topBar.gameUI} | ゲームの見た目を変えるモード。 |
+| {ui.topBar.world} | ゲームの世界について知っていることを置いておくモード。キャラクターの設定、関係、場所、過去のできごと、アイデアなど。書き出しには含まれません。[世界観](/novelworks-docs/ja/writing/universe/)を参照してください。 |
 | スクリプトモード | シーンを、脚本のようなテキストで表示するビュー。 |
 | {ui.gameUI.credits} | ゲームの制作者を流して見せる一覧。 |
 | {ui.gameUI.chapters} | チャプターの始まりとして印を付けたシーン。プレイヤーはタイトル画面から再プレイできます。 |
-| {ui.templates.heading} | タイトル画面用の用意された見た目と、ダイアログボックス用の用意された配置。 |
+| {ui.uiTemplates.open} | ゲーム全体の見た目(フォント、色、画像スキン、ダイアログボックス、タイトル画面、メニュー)。「{ui.topBar.gameUI}」の「{ui.uiTemplates.open}」ボタンから1クリックで適用します。[テンプレート](/novelworks-docs/ja/game-ui/templates/)を参照してください。 |
+| {ui.templates.heading}(タイトル画面、ダイアログボックス) | タイトル画面とダイアログボックスの設定にあるもの。タイトル画面用の用意された見た目と、ダイアログボックス用の用意された配置。 |
+| {ui.gameUIInspector.skinTitle} | ゲームのボタンと枠に使う自分の画像。すべての画面で使われます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。 |
+| {ui.moments.cinematic} | 全画面の動画を音声つきで再生し、終わると自動で先へ進むカット。[ムービーと動画の中のキャラクター](/novelworks-docs/ja/writing/cinematics-and-video/)を参照してください。 |
+| 連番 PNG | 番号の付いた PNG 画像のフォルダー。Live2D などのアニメーションソフトから書き出したもので、NovelWorks が1つの動く画像に変えます。[アニメーション：連番 PNG と Live2D](/novelworks-docs/ja/writing/animations/)を参照してください。 |
+| Steam ワークショップ | Steam 上で、ストーリーやテンプレートを共有したり、ほかの人のものを見つけたりする場所(Steam 版)。[Steam ワークショップで公開する](/novelworks-docs/ja/publish/steam-workshop/)を参照してください。 |
+| {ui.library.title} | プロジェクト画面の一部で、ワークショップから追加したストーリーとテンプレートがあります(Steam 版)。[ライブラリ、見つける、自分の公開作品](/novelworks-docs/ja/publish/workshop-library/)を参照してください。 |
+| {ui.discover.tab} | 「{ui.library.title}」のタブで、ワークショップの新しいストーリーとテンプレートを表示します(Steam 版)。[ライブラリ、見つける、自分の公開作品](/novelworks-docs/ja/publish/workshop-library/)を参照してください。 |
 | 通知 | ゲームの中の短いメッセージ。たとえば「入手しました:Key」など。 |
 | {ui.quickMenu.title} | ストーリーの上に表示される、読み進めるための小さなバー。 |
 | プレイモード | エディターの中でゲームをプレイすること。 |

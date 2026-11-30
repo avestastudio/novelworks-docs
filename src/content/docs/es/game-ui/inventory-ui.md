@@ -20,6 +20,8 @@ Estos dos colores pintan **tanto el panel como el botón**:
 - **{ui.gameUIInspector.panelColor}**: «{tx.gameUIInspector.sameAsTheDialogueBox}» por defecto (con el estilo de botón «{tx.gameUIInspector.text}», el botón no tiene fondo).
 - **{ui.gameUIInspector.textColor}**: «{tx.gameUIInspector.sameAsTheTextColor}» por defecto.
 
+El botón y el panel también pueden usar imágenes en lugar de colores: **{ui.gameUIInspector.skinChoiceButtons}** y **{ui.gameUIInspector.skinChoiceFrame}**. Por defecto usan las imágenes elegidas en {ui.gameUI.fontsColors}, si las hay. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
+
 ## Qué obtienen los jugadores
 
 Los jugadores lo abren con el botón, el menú de pausa o la tecla **I**. Es un panel en medio del juego con una cuadrícula de los objetos que poseen: una imagen, el nombre y, para los objetos acumulables, una cantidad como «×3». Al seleccionar un objeto se muestra su descripción (o su nombre si no tiene). Dice «Aún no hay nada aquí.» cuando está vacío. Esc, **I**, el botón × o un clic fuera lo cierran. La historia queda en pausa mientras está abierto.

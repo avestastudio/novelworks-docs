@@ -12,6 +12,8 @@ description: プレイヤーがすでに読んだセリフの一覧と、その�
 - 「{ui.gameUIInspector.backgroundColor}」:初期設定はタイトル画面の背景色で、少し透けているので、ストーリーがうっすら見えます。
 - 「{ui.gameUIInspector.textColor}」:初期設定は「{tx.gameUIInspector.sameAsTheTextColor}」です。
 - 「{ui.gameUIInspector.buttonStyle}」:「戻る」ボタンのスタイルです。
+- 「{ui.gameUIInspector.skinChoiceButtons}」:初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います。この画面だけの画像にすることも、色のままにすることもできます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
+- 「{ui.gameUIInspector.skinBackground}」:任意です。背景色の上から、画面全体をおおいます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 
 ## プレイヤーの使い方
 

@@ -10,6 +10,7 @@ Os **{ui.gameUI.notices}** são mensagens curtas como “Você recebeu: Chave”
 - **{ui.gameUIInspector.position}**: no alto (padrão), no centro ou embaixo.
 - **{ui.gameUIInspector.backgroundColor}**: “{tx.gameUIInspector.sameAsTheDialogueBox}” por padrão.
 - **{ui.gameUIInspector.textColor}**: “{tx.gameUIInspector.sameAsTheTextColor}” por padrão.
+- **{ui.gameUIInspector.skinChoiceFrame}**: por padrão, a imagem de moldura escolhida em {ui.gameUI.fontsColors}, se houver. Você pode dar aos avisos uma imagem própria, ou manter as cores deles. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
 - **{ui.gameUIInspector.shownFor}**: quanto tempo “Você recebeu: …” e “Você perdeu: …” ficam na tela, de 1 a 10 segundos (padrão 2,5).
 
 ## O que eles dizem

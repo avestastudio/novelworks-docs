@@ -34,10 +34,18 @@ description: The words used in NovelWorks and in this documentation.
 | Feature | An optional part of your game you turn on in the Features library: Inventory or Map. |
 | {ui.topBar.storyMap} | The view of all scenes and the links between them. |
 | {ui.topBar.gameUI} | The mode where you change how the game looks. |
+| {ui.topBar.world} | The mode where you keep what you know about your game's world: character sheets, relationships, places, what happened before, ideas. Never exported. See [The Universe](/novelworks-docs/writing/universe/). |
 | Script mode | The view of a scene as text, like a screenplay. |
 | {ui.gameUI.credits} | The rolling list of who made the game. |
 | {ui.gameUI.chapters} | Scenes marked as starts of chapters, which players can replay from the title screen. |
-| {ui.templates.heading} | Ready-made looks for the title screen and ready-made places for the dialogue box. |
+| {ui.uiTemplates.open} | A whole look for your game (fonts, colors, picture skin, dialogue box, title screen, menus), applied in one click from the {ui.uiTemplates.open} button of {ui.topBar.gameUI}. See [Templates](/novelworks-docs/game-ui/templates/). |
+| {ui.templates.heading} (title screen, dialogue box) | In the title screen and dialogue box settings: ready-made looks for the title screen and ready-made places for the dialogue box. |
+| {ui.gameUIInspector.skinTitle} | Your own pictures for the buttons and frames of your game, used by every screen. See [Picture skin](/novelworks-docs/game-ui/picture-skin/). |
+| {ui.moments.cinematic} | A moment that plays a full-screen video with its sound, then goes on by itself. See [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/). |
+| PNG sequence | A folder of numbered PNG pictures, exported from animation software such as Live2D, that NovelWorks turns into one animated picture. See [Animations: PNG sequences and Live2D](/novelworks-docs/writing/animations/). |
+| Steam Workshop | The place on Steam where you share stories and templates, and find other people's (Steam version). See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/). |
+| {ui.library.title} | The part of the projects screen with the stories and templates you added from the Workshop (Steam version). See [Library, Discover and My publications](/novelworks-docs/publish/workshop-library/). |
+| {ui.discover.tab} | The tab of the {ui.library.title} that shows the newest stories and templates of the Workshop (Steam version). See [Library, Discover and My publications](/novelworks-docs/publish/workshop-library/). |
 | Notice | A short message in the game, such as "You got: Key". |
 | {ui.quickMenu.title} | The small bar of reading controls over the story. |
 | Play mode | Playing your game inside the editor. |

@@ -31,13 +31,13 @@ Mac 版应用目前**没有用 Apple Developer ID 签名**（只有临时签名�
 
 ## 选择编辑器语言
 
-第一次打开时，NovelWorks 会问你{ui.languageDialog.title}。选一种语言，然后点击{ui.languageDialog.continue}。如果你直接关掉这个窗口，NovelWorks 会跟随你电脑的语言。之后你可以在**{ui.menu.view} → {ui.native.menu.language}**里更改。接下来你会看到[项目界面](/novelworks-docs/zh-cn/getting-started/projects-screen/)。
+第一次打开时，NovelWorks 会问你{ui.languageDialog.title}。选一种语言，然后点击{ui.languageDialog.continue}。如果你直接关掉这个窗口，NovelWorks 会跟随你电脑的语言。之后你可以在 {ui.menu.view} → {ui.native.menu.language} 里更改。接下来你会看到[项目界面](/novelworks-docs/zh-cn/getting-started/projects-screen/)。
 
 ## 激活 NovelWorks（完整版）
 
 完整版需要你购买时附带的下载密钥。没有密钥时，你仍然可以打开、编辑和试玩你的项目。只有**导出**被锁定：文件菜单里的导出命令会打开激活窗口。
 
-1. 打开**{ui.native.role.help} → {ui.native.menu.activateNovelWorks}**。同一个窗口也可以从项目界面和“关于”窗口打开。
+1. 打开 {ui.native.role.help} → {ui.native.menu.activateNovelWorks} 。同一个窗口也可以从项目界面和“关于”窗口打开。
 2. 把你的下载密钥粘贴到{ui.activateDialog.downloadKey}里。你也可以粘贴整个下载页面的地址。
 3. 点击{ui.activateDialog.activate}。
 

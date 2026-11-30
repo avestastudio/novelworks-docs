@@ -11,7 +11,9 @@ description: Экран, где игроки выбирают размер те�
 
 - **{ui.gameUIInspector.backgroundColor}**: по умолчанию цвет титульного экрана, слегка прозрачный;
 - **{ui.gameUIInspector.textColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheTextColor}»;
-- **{ui.gameUIInspector.buttonStyle}**: стиль кнопок.
+- **{ui.gameUIInspector.buttonStyle}**: стиль кнопок;
+- **{ui.gameUIInspector.skinChoiceButtons}**: по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть. Можно дать этому экрану свою картинку или оставить его цвета. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/);
+- **{ui.gameUIInspector.skinBackground}**: необязательно. Она закрывает весь экран поверх цвета фона. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 
 ## Что могут выбирать игроки
 

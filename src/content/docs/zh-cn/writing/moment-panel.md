@@ -28,7 +28,7 @@ description: 片段的文本、画面、效果和声音标签页，时间线下�
 
 在对话片段上，你会看到{ui.momentInspector.speaker}、{ui.momentInspector.text}和{ui.richText.insert}按钮。请看[设置文字样式](/novelworks-docs/zh-cn/writing/rich-text/)。
 
-在其他种类的片段上，标签页顶部是该种类的设置。
+在其他种类的片段上，标签页顶部是该种类的设置：对于 {ui.moments.cinematic}，是视频、音量、音乐、跳过和转场。
 
 在可视化视图中，标签页接着会显示这个片段通向哪里；在场景的第一个片段上，还会显示有哪些地方通向它。再往下是{ui.momentInspector.note}和{ui.momentInspector.script}，后者显示这个片段在[剧本模式](/novelworks-docs/zh-cn/writing/script-mode/)里是怎么写的。
 
@@ -59,7 +59,7 @@ description: 片段的文本、画面、效果和声音标签页，时间线下�
 ## 时间线下方
 
 - 带加号的按钮{ui.moments.dialogue}，点一下就会在所选片段之后添加一句对话。
-- {ui.timeline.addOther}会打开其他种类片段的列表，每种都有一句话说明它的用途。其中两种只有在对应的[功能](/novelworks-docs/zh-cn/features/features-panel/)开启时才会出现：{ui.moments.item}（物品栏）和{ui.moments.showMap}（地图）。
+- {ui.timeline.addOther}会打开其他种类片段的列表，每种都有一句话说明它的用途。其中两种只有在对应的[功能](/novelworks-docs/zh-cn/features/features-panel/)开启时才会出现：{ui.moments.item}（物品栏）和{ui.moments.showMap}（地图）。最后一种 {ui.moments.cinematic} 会全屏播放一段视频：请看[过场动画和视频角色](/novelworks-docs/zh-cn/writing/cinematics-and-video/)。
 - 它们旁边的两个图标按钮用来复制和删除所选片段。你也可以右键点击片段，使用{ui.contextMenus.duplicate}和{ui.contextMenus.delete}。
 
 ## 游戏画面上方

@@ -9,9 +9,15 @@ El modo **{ui.topBar.gameUI}** cambia el aspecto de tu juego: su fuente y sus co
 
 ## Las tres partes de la ventana
 
-- **Izquierda: la lista de pantallas.** Haz clic en una para trabajar en ella.
+- **Izquierda: la lista de pantallas.** Haz clic en una para trabajar en ella. Encima de la lista están los botones **{ui.uiTemplates.open}** y **{ui.uiTemplates.new}** (ver más abajo).
 - **Centro: la vista previa.** Es el juego real, dibujado con tus ajustes, sobre una pequeña muestra (tu primer fondo y tu primer personaje, o un personaje de ejemplo). No es interactiva: pulsa **{ui.topBar.play}** para probar el juego con estos ajustes. Una línea bajo la vista previa lo indica.
 - **Derecha: los ajustes de la pantalla.** Todas las pantallas terminan con un botón **{ui.gameUIInspector.resetToDefault}**.
+
+## Plantillas
+
+**{ui.uiTemplates.open}** abre una ventana de aspectos ya hechos: los aspectos de NovelWorks, tus propias plantillas y, en la versión de Steam, plantillas del Workshop. Haz clic en una para ver tu juego con ella y aplícala con un clic. Un solo deshacer recupera tu aspecto anterior.
+
+**{ui.uiTemplates.new}** guarda el aspecto de tu juego como plantilla, con sus imágenes, para todos tus proyectos. Consulta [Plantillas](/novelworks-docs/es/game-ui/templates/).
 
 ## Las pantallas
 
@@ -45,6 +51,7 @@ En Fuentes y colores, el Cuadro de diálogo, las Elecciones y el Menú de pausa,
 - **Estilo de botón.** Una lista desplegable con **{ui.gameUIInspector.sameAsFontsColors}**, **{ui.gameUIInspector.pill}**, **{ui.gameUIInspector.rounded}**, **{ui.gameUIInspector.square}** y **{ui.gameUIInspector.text}** (sin caja, solo las palabras). «{tx.gameUIInspector.sameAsFontsColors}» sigue el estilo global.
 - **Controles deslizantes.** Muestran su valor con su unidad, normalmente %. Los porcentajes son relativos a la pantalla, así que tu diseño se mantiene en cualquier tamaño.
 - **Imágenes.** Un campo de imagen muestra una miniatura con **{ui.gameUIInspector.choose_c7f937}** o **{ui.gameUIInspector.change}**, y una X para quitarla. Normalmente puedes elegir cualquiera de tus imágenes, o importar una nueva en el momento. (El fondo de la pantalla de título solo ofrece fondos, CG e imágenes de interfaz.) Si se elimina una imagen, el juego vuelve al color liso o al texto.
+- **Aspecto con imágenes.** Las pantallas con botones o marcos tienen una opción **{ui.gameUIInspector.skinChoiceButtons}**, y algunas una opción **{ui.gameUIInspector.skinChoiceFrame}**: **{ui.gameUIInspector.skinGeneral}** (las imágenes elegidas en {ui.gameUI.fontsColors}), **{ui.gameUIInspector.skinOwn}** o **{ui.gameUIInspector.skinNone}** (el marco del cuadro de diálogo solo ofrece la primera y la última). Varias pantallas de menú también pueden tener una **{ui.gameUIInspector.skinBackground}**. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 - **{ui.gameUIInspector.resetToDefault}.** El botón al final de una pantalla te pide confirmar y luego devuelve **solo esa pantalla** a como se ve un juego nuevo. Las demás pantallas no cambian.
 
 ## Deshacer

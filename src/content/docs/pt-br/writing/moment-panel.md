@@ -28,7 +28,7 @@ Um pontinho em uma aba indica que há algo nela:
 
 Em um momento de diálogo, você encontra **{ui.momentInspector.speaker}**, **{ui.momentInspector.text}** e os botões **{ui.richText.insert}**. Veja [Formatar o seu texto](/novelworks-docs/pt-br/writing/rich-text/).
 
-Nos outros tipos de momento, o alto da aba traz as configurações daquele tipo.
+Nos outros tipos de momento, o alto da aba traz as configurações daquele tipo: para uma **{ui.moments.cinematic}**, o vídeo, o volume dele, a música, a opção de pular e a transição.
 
 Na visão Visual, a aba mostra depois para onde o momento leva e, no primeiro momento de uma cena, o que leva até ele. Abaixo disso vêm **{ui.momentInspector.note}** e **{ui.momentInspector.script}**, que mostra como o momento é escrito no [modo Roteiro](/novelworks-docs/pt-br/writing/script-mode/).
 
@@ -59,7 +59,7 @@ A aba é explicada em [Som e música](/novelworks-docs/pt-br/writing/sound/).
 ## Embaixo da linha do tempo
 
 - O botão com sinal de mais, **{ui.moments.dialogue}**, adiciona uma fala depois do momento selecionado com um clique.
-- **{ui.timeline.addOther}** abre a lista dos outros tipos de momento, cada um com uma frase que diz para que serve. Dois deles só aparecem quando o [recurso](/novelworks-docs/pt-br/features/features-panel/) correspondente está ativado: **{ui.moments.item}** (Inventário) e **{ui.moments.showMap}** (Mapa).
+- **{ui.timeline.addOther}** abre a lista dos outros tipos de momento, cada um com uma frase que diz para que serve. Dois deles só aparecem quando o [recurso](/novelworks-docs/pt-br/features/features-panel/) correspondente está ativado: **{ui.moments.item}** (Inventário) e **{ui.moments.showMap}** (Mapa). O último, **{ui.moments.cinematic}**, toca um vídeo em tela cheia: veja [Cinemáticas e personagens em vídeo](/novelworks-docs/pt-br/writing/cinematics-and-video/).
 - Dois botões com ícone ao lado deles duplicam e excluem o momento selecionado. Você também pode clicar com o botão direito em um momento para ter **{ui.contextMenus.duplicate}** e **{ui.contextMenus.delete}**.
 
 ## Acima da tela do jogo

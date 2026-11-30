@@ -9,9 +9,15 @@ description: 逐个画面地修改游戏的外观，并实时预览。
 
 ## 窗口的三个部分
 
-- **左侧：画面列表。** 点击其中一项开始修改。
+- **左侧：画面列表。** 点击其中一项开始修改。列表上方有 {ui.uiTemplates.open} 和 {ui.uiTemplates.new} 两个按钮（见下文）。
 - **中间：预览。** 这就是真正的游戏，按你的设置绘制，用一小段示例来展示（你的第一个背景和第一个角色，或一个示例角色）。预览不能操作：按 {ui.topBar.play} 才能用这些设置试玩游戏。预览下方有一行字这样提示。
 - **右侧：画面的设置。** 每个画面的末尾都有一个 {ui.gameUIInspector.resetToDefault} 按钮。
+
+## 模板
+
+{ui.uiTemplates.open} 会打开一个现成外观的窗口：里面有 NovelWorks 自带的外观、你自己的模板，在 Steam 版中还有来自创意工坊的模板。点击一个模板，就能看到你的游戏用上它的样子，然后一键应用。撤销一次就能恢复之前的外观。
+
+{ui.uiTemplates.new} 会把你游戏的外观连同图片一起保存为模板，供你的所有项目使用。请看[模板](/novelworks-docs/zh-cn/game-ui/templates/)。
 
 ## 各个画面
 
@@ -45,6 +51,7 @@ description: 逐个画面地修改游戏的外观，并实时预览。
 - **按钮样式。** 一个下拉菜单，包含 {ui.gameUIInspector.sameAsFontsColors}、{ui.gameUIInspector.pill}、{ui.gameUIInspector.rounded}、{ui.gameUIInspector.square} 和 {ui.gameUIInspector.text}（没有方框，只有文字）。“{tx.gameUIInspector.sameAsFontsColors}”会跟随全局样式。
 - **滑块** 会连同单位一起显示数值，通常是 %。百分比是相对于屏幕的，所以你的设计在任何尺寸下都不会走样。
 - **图片。** 图片栏会显示缩略图，旁边有 {ui.gameUIInspector.choose_c7f937} 或 {ui.gameUIInspector.change}，还有一个 X 用来移除图片。通常你可以选用任何一张素材，也可以当场导入新图片。（标题画面的背景只能选背景、CG 和界面图片。）如果图片被删除，游戏会退回到纯色或文字。
+- **图片皮肤。** 有按钮或边框的画面会有一个 {ui.gameUIInspector.skinChoiceButtons} 选项，有些还有一个 {ui.gameUIInspector.skinChoiceFrame} 选项：{ui.gameUIInspector.skinGeneral}（在 {ui.gameUI.fontsColors} 中设置的图片）、{ui.gameUIInspector.skinOwn} 或 {ui.gameUIInspector.skinNone}（对话框的边框只提供第一个和最后一个）。有几个菜单画面还可以设置 {ui.gameUIInspector.skinBackground}。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 - **{ui.gameUIInspector.resetToDefault}。** 画面底部的这个按钮会先请你确认，然后只把**这个画面**恢复成新游戏的样子。其他画面不会改变。
 
 ## 撤销

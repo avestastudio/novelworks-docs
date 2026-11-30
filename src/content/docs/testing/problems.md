@@ -88,6 +88,13 @@ Remember that an Ifâ€¦ with a broken condition is skipped by the game. See [Ifâ€
 | Players can never open the map: the game has no start scene. | Set a start scene. |
 | Players can never open the map: the Map button is off / waiting for a "{tx.moments.showMap}" moment, and no "{tx.moments.showMap}" moment can be reached. Add one, or make the map available always. | Add a "{tx.moments.showMap}" moment, or change the map's availability. |
 
+## Cinematic
+
+| Warning | What to do |
+|---|---|
+| {tx.shared.problems.pickCinematicVideo} | Choose a video. Until then, the game passes this moment. |
+| {tx.shared.problems.cinematicVideoDeleted} | Choose another video. See [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/). |
+
 ## Whole game (export window)
 
 | Warning | What to do |

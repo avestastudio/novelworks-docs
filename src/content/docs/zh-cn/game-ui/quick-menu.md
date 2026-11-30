@@ -16,6 +16,7 @@ description: "叠在剧情上的阅读控制：位置、外观，以及显示哪
 ## 外观
 
 - {ui.gameUIInspector.buttonStyle}：默认是胶囊形。
+- {ui.gameUIInspector.skinChoiceButtons}：默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片（如果有的话）。你可以给这个画面单独设置一张图片，或者保留它的颜色。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 - {ui.quickMenu.textSize}：占基础文字大小的 60 到 140 %（默认 80）。
 - {ui.quickMenu.buttonColor}：默认是半透明的深色背景。有一个链接可以恢复默认值。
 - {ui.gameUIInspector.textColor}：默认是“{tx.gameUIInspector.sameAsTheTextColor}”。

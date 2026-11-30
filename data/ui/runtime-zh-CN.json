@@ -134,5 +134,6 @@
   "game.no": "否",
   "optionsScreen.musicVolume": "音乐",
   "optionsScreen.soundVolume": "声音",
-  "optionsScreen.voiceVolume": "配音"
+  "optionsScreen.voiceVolume": "配音",
+  "game.skipCinematic": "跳过"
 }

@@ -88,6 +88,13 @@ Lembre que um Se… com condição quebrada é ignorado pelo jogo. Veja [Condiç
 | Os jogadores nunca poderão abrir o mapa: o jogo não tem cena inicial. | Defina uma cena inicial. |
 | Os jogadores nunca poderão abrir o mapa: o botão Mapa está desligado / à espera de um momento “{tx.moments.showMap}” e nenhum momento “{tx.moments.showMap}” pode ser alcançado. Adicione um ou deixe o mapa sempre disponível. | Adicione um momento “{tx.moments.showMap}”, ou mude a disponibilidade do mapa. |
 
+## Cinemática
+
+| Aviso | O que fazer |
+|---|---|
+| {tx.shared.problems.pickCinematicVideo} | Escolha um vídeo. Até lá, o jogo passa por este momento. |
+| {tx.shared.problems.cinematicVideoDeleted} | Escolha outro vídeo. Veja [Cinemáticas e personagens em vídeo](/novelworks-docs/pt-br/writing/cinematics-and-video/). |
+
 ## Jogo inteiro (janela de exportação)
 
 | Aviso | O que fazer |

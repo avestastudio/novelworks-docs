@@ -25,7 +25,7 @@ description: 在玩家开始之前提醒他们有敏感内容。
 
 ## 它的外观
 
-在 {ui.gameUIInspector.screen} 下：{ui.gameUIInspector.backgroundColor}（默认是标题画面的）、{ui.gameUIInspector.textColor} 和 {ui.gameUIInspector.buttonStyle}。
+在 {ui.gameUIInspector.screen} 下：{ui.gameUIInspector.backgroundColor}（默认是标题画面的）、{ui.gameUIInspector.textColor} 和 {ui.gameUIInspector.buttonStyle}。这个画面还有一个 {ui.gameUIInspector.skinChoiceButtons} 选项（默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片，如果有的话），以及一张可选的 {ui.gameUIInspector.skinBackground}，它会盖住整个画面。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 
 ## 玩家要做什么
 

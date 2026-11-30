@@ -1,6 +1,6 @@
 ---
 title: Polices et couleurs
-description: La police, la couleur du texte, la couleur principale et le style des boutons que tous les écrans utilisent.
+description: La police, la couleur du texte, la couleur principale, le style des boutons et l’habillage en images que tous les écrans utilisent.
 ---
 
 **{ui.gameUI.fontsColors}** regroupe ce que tous les écrans partagent. Chaque autre écran peut en modifier une partie.
@@ -38,6 +38,16 @@ Les joueurs qui activent la police adaptée à la dyslexie dans les options du j
 - **{ui.gameUIInspector.buttonStyle}** : **{ui.gameUIInspector.pill}** (entièrement arrondi, par défaut), **{ui.gameUIInspector.rounded}** (coins doux), **{ui.gameUIInspector.square}** (coins nets) ou **{ui.gameUIInspector.text}** (pas de boîte, seulement les mots). Il est « utilisé par tous les menus et les choix, sauf si un écran définit le sien ».
 
 Il n’y a pas de couleur de fond globale : les fonds se règlent écran par écran.
+
+## Habillage en images
+
+**{ui.gameUIInspector.skinTitle}** : vos propres images pour les boutons et les cadres, au lieu de couleurs unies. Tous les écrans les utilisent, sauf ceux qui ont les leurs.
+
+- **{ui.gameUIInspector.skinButton}**, avec en option un **{ui.gameUIInspector.skinButtonHover}**.
+- **{ui.gameUIInspector.skinPanel}** : « {tx.gameUIInspector.skinPanelHelp} »
+- **{ui.gameUIInspector.skinKeepCorners}** (activé par défaut) et **{ui.gameUIInspector.skinCornerSize}**, pour que les images ne paraissent jamais écrasées.
+
+Sans image, les boutons et les cadres utilisent les couleurs et le style de boutons ci-dessus. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
 
 ## L’aperçu
 

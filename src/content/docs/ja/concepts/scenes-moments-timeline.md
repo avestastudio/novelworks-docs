@@ -5,7 +5,7 @@ description: NovelWorks で物語がシーンからカットまでどう構成�
 
 ## シーンとカット
 
-物語はシーンの集まりで、章のようなものです。シーンはカットの連なりで、スライドのようなものが順番に再生されます。ほとんどのカットは1行のセリフですが、種類は8つあります。
+物語はシーンの集まりで、章のようなものです。シーンはカットの連なりで、スライドのようなものが順番に再生されます。ほとんどのカットは1行のセリフですが、種類は9つあります。
 
 ![カットが並んだ1つのシーン。セリフ2つ、選択肢、もし…、ジャンプ、エンディング。](/novelworks-docs/diagrams/moments-strip.svg)
 
@@ -19,8 +19,9 @@ description: NovelWorks で物語がシーンからカットまでどう構成�
 | {ui.moments.exploration} | テキストボックスはありません。プレイヤーは画像上の範囲をクリックして、見回したり、変数を変えたり、別のシーンへ移ったりします。 | はい |
 | {ui.moments.item} | プレイヤーにアイテムを渡したり、取り上げたりして、短い通知を出します。 | 通知だけ |
 | {ui.moments.showMap} | すぐにマップを開きます。 | マップだけ |
+| {ui.moments.cinematic} | 全画面で動画を音声つきで再生し、終わると物語が自動で先へ進みます。 | はい |
 
-「{ui.moments.item}」と「{ui.moments.showMap}」は、インベントリ機能とマップ機能がオンのときだけ一覧に出ます。[探索](/novelworks-docs/ja/features/exploration/)、[インベントリ](/novelworks-docs/ja/features/inventory/)、[マップ](/novelworks-docs/ja/features/map/)をご覧ください。
+「{ui.moments.item}」と「{ui.moments.showMap}」は、インベントリ機能とマップ機能がオンのときだけ一覧に出ます。[探索](/novelworks-docs/ja/features/exploration/)、[ムービーと動画の中のキャラクター](/novelworks-docs/ja/writing/cinematics-and-video/)、[インベントリ](/novelworks-docs/ja/features/inventory/)、[マップ](/novelworks-docs/ja/features/map/)をご覧ください。
 
 シーン同士がつながるのは**カットを通してだけ**です。選択肢の各項目、もし…のケース、ジャンプ、探索の範囲です。シーンの中のカットは、必ず1つずつ順番に再生されます。
 

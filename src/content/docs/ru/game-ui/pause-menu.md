@@ -10,6 +10,8 @@ description: Меню, которое игроки открывают во вр�
 - **{ui.gameUIInspector.buttonStyle}**: по умолчанию «{tx.gameUIInspector.sameAsFontsColors}».
 - **{ui.gameUIInspector.panelColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheDialogueBox}».
 - **{ui.gameUIInspector.textColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheTextColor}».
+- **{ui.gameUIInspector.skinChoiceButtons}**: по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть. Можно дать этому экрану свою картинку или оставить его цвета. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
+- **{ui.gameUIInspector.skinChoiceFrame}**: тот же выбор для панели. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 
 ## Кнопки
 

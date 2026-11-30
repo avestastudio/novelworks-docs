@@ -88,6 +88,13 @@ Rappelez-vous qu’un bloc Si… dont la condition est cassée est ignoré par l
 | Les joueurs ne peuvent jamais ouvrir la carte : le jeu n’a pas de scène de départ. | Définissez une scène de départ. |
 | Les joueurs ne peuvent jamais ouvrir la carte : le bouton Carte est désactivé / en attente d’un moment « {tx.moments.showMap} », et aucun moment « {tx.moments.showMap} » ne peut être atteint. Ajoutez-en un, ou rendez la carte disponible en permanence. | Ajoutez un moment « {tx.moments.showMap} », ou changez la disponibilité de la carte. |
 
+## Cinématique
+
+| Avertissement | Ce qu’il faut faire |
+|---|---|
+| {tx.shared.problems.pickCinematicVideo} | Choisissez une vidéo. D’ici là, le jeu passe ce moment. |
+| {tx.shared.problems.cinematicVideoDeleted} | Choisissez une autre vidéo. Voir [Cinématiques et personnages en vidéo](/novelworks-docs/fr/writing/cinematics-and-video/). |
+
 ## Jeu entier (fenêtre d’export)
 
 | Avertissement | Ce qu’il faut faire |

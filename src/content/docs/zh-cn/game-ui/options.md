@@ -12,6 +12,8 @@ description: 玩家选择文字大小、速度、字体和对比度的画面，�
 - {ui.gameUIInspector.backgroundColor}：默认是标题画面的颜色，略带透明；
 - {ui.gameUIInspector.textColor}：默认是“{tx.gameUIInspector.sameAsTheTextColor}”；
 - {ui.gameUIInspector.buttonStyle}：按钮的样式。
+- {ui.gameUIInspector.skinChoiceButtons}：默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片（如果有的话）。你可以给这个画面单独设置一张图片，或者保留它的颜色。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
+- {ui.gameUIInspector.skinBackground}：可选。它会盖住整个画面，叠在背景颜色之上。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 
 ## 玩家可以选择什么
 

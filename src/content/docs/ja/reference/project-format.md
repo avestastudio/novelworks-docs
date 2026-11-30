@@ -15,7 +15,7 @@ description: プロジェクトフォルダの中身、古いプロジェクト�
 
 ## 形式のバージョン
 
-`project.json` には**形式のバージョン**があります。この NovelWorks が書き込む形式は**26**です。形式が変わるたびに、NovelWorks には自動アップグレードが加わったので、古いプロジェクトもすべて開けます。変更の例：
+`project.json` には**形式のバージョン**があります。この NovelWorks が書き込む形式は**29**です。形式が変わるたびに、NovelWorks には自動アップグレードが加わったので、古いプロジェクトもすべて開けます。変更の例：
 
 | 形式 | 追加されたもの |
 |---|---|
@@ -41,6 +41,9 @@ description: プロジェクトフォルダの中身、古いプロジェクト�
 | 24 | セリフの[リッチテキスト](/novelworks-docs/ja/writing/rich-text/)と、文字の5つの色。 |
 | 25 | [エフェクト](/novelworks-docs/ja/writing/effects/)とパーティクル。 |
 | 26 | [サウンド](/novelworks-docs/ja/writing/sound/)：音楽、環境音、効果音、ボイス。 |
+| 27 | [世界観](/novelworks-docs/ja/writing/universe/)：ゲームの世界についてのメモ(書き出しには含まれません)。 |
+| 28 | [画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)：ボタンと枠に使う自分の画像と、メニュー画面の背景画像。 |
+| 29 | [ムービー](/novelworks-docs/ja/writing/cinematics-and-video/)と、キャラクターの表情としての WebM 動画。 |
 
 ## 古いプロジェクトを開く
 

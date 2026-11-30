@@ -24,7 +24,7 @@ description: "写对话台词、添加片段、重新排序，并使用片段菜
 
 ## 添加片段
 
-在时间线顶部、卡片上方，{ui.moments.dialogue}会在**所选片段之后**添加一句对话。{ui.timeline.addOther}会列出其他种类，每种都附有一句说明：{ui.moments.choice}、{ui.moments.condition}、{ui.moments.jump}、{ui.moments.ending}、{ui.moments.exploration}，以及在相应功能开启时的{ui.moments.item}和{ui.moments.showMap}。条带末尾的 **+** 会添加一句对话。在空场景里，{ui.timeline.writeTheFirstLine}也有同样的作用。
+在时间线顶部、卡片上方，{ui.moments.dialogue}会在**所选片段之后**添加一句对话。{ui.timeline.addOther}会列出其他种类，每种都附有一句说明：{ui.moments.choice}、{ui.moments.condition}、{ui.moments.jump}、{ui.moments.ending}、{ui.moments.exploration}、{ui.moments.cinematic}（全屏视频，请看[过场动画和视频角色](/novelworks-docs/zh-cn/writing/cinematics-and-video/)），以及在物品栏和地图功能开启时的{ui.moments.item}和{ui.moments.showMap}。条带末尾的 **+** 会添加一句对话。在空场景里，{ui.timeline.writeTheFirstLine}也有同样的作用。
 
 新片段不会改变屏幕上的任何东西：它显示的是它前一个片段所显示的内容（见[舞台](/novelworks-docs/zh-cn/concepts/stage/)）。
 

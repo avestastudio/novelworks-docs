@@ -1,6 +1,6 @@
 ---
 title: Fonts and colors
-description: The font, text color, primary color and button style every screen uses.
+description: The font, text color, primary color, button style and picture skin every screen uses.
 ---
 
 **{ui.gameUI.fontsColors}** holds what every screen shares. Each other screen can override part of it.
@@ -38,6 +38,16 @@ Players who turn on the dyslexia-friendly font in the player options get a dedic
 - **{ui.gameUIInspector.buttonStyle}**: **{ui.gameUIInspector.pill}** (fully rounded, the default), **{ui.gameUIInspector.rounded}** (soft corners), **{ui.gameUIInspector.square}** (sharp corners) or **{ui.gameUIInspector.text}** (no box, only the words). It is "used by every menu and choice, unless a screen picks its own".
 
 There is no global background color: backgrounds are set per screen.
+
+## Picture skin
+
+**{ui.gameUIInspector.skinTitle}**: your own pictures for buttons and frames, instead of plain colors. Every screen uses them, unless a screen has its own.
+
+- **{ui.gameUIInspector.skinButton}**, with an optional **{ui.gameUIInspector.skinButtonHover}**.
+- **{ui.gameUIInspector.skinPanel}**: "{tx.gameUIInspector.skinPanelHelp}"
+- **{ui.gameUIInspector.skinKeepCorners}** (on by default) and **{ui.gameUIInspector.skinCornerSize}**, so the pictures never look squashed.
+
+With no picture, buttons and frames use the colors and button style above. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 
 ## The preview
 

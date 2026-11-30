@@ -26,6 +26,7 @@ The card of the current template is highlighted until you change one of those se
 Choose **{ui.gameUIInspector.color}** or **{ui.gameUIInspector.image}**.
 
 - **{ui.gameUIInspector.color}**: a color and an **{ui.gameUIInspector.opacity}** (0 to 100 %, default 80). This color is also the default color of the choice buttons, the pause menu and other panels ("{tx.gameUIInspector.sameAsTheDialogueBox}"), and of the name tab. That stays true when the box itself uses a picture: the color and opacity then no longer show on the box, but they still color those buttons and panels.
+  If {ui.gameUI.fontsColors} has a frame picture, the box uses it too, and a **{ui.gameUIInspector.skinChoiceFrame}** choice appears here: **{ui.gameUIInspector.skinGeneral}** or **{ui.gameUIInspector.skinNone}** (the color only). See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 - **{ui.gameUIInspector.image}**: any picture. Transparent parts stay transparent, so you can use bubbles, scrolls or any shape. Choose how it fits:
   - **{ui.gameUIInspector.stretch}**: fills the whole box (the picture may look squashed);
   - **{ui.gameUIInspector.fit}**: the whole picture, keeping its shape;

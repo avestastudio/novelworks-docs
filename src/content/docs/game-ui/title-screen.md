@@ -30,7 +30,9 @@ Browsers do not allow sound before the player's first click or key press, so in 
 
 ## Menu
 
-Only the **{ui.gameUIInspector.buttonStyle}** can be changed. The buttons and their words are fixed:
+You can change the **{ui.gameUIInspector.buttonStyle}** and the **{ui.gameUIInspector.skinChoiceButtons}**: by default, the button picture set in {ui.gameUI.fontsColors}, if any. You can also give this screen its own picture, or keep its colors. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
+
+The buttons and their words are fixed:
 
 - **{rt.game.continue}**: shown only when the player has a save, and loads the latest one;
 - **{rt.game.newGame}**;

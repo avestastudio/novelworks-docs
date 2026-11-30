@@ -11,6 +11,7 @@ description: "「入手しました: 鍵」のような短いメッセージと�
 - 「{ui.gameUIInspector.backgroundColor}」:初期設定は「{tx.gameUIInspector.sameAsTheDialogueBox}」です。
 - 「{ui.gameUIInspector.textColor}」:初期設定は「{tx.gameUIInspector.sameAsTheTextColor}」です。
 - 「{ui.gameUIInspector.shownFor}」:「入手しました: …」と「失いました: …」が画面に表示される時間です。1〜10秒(初期設定は2.5)。
+- 「{ui.gameUIInspector.skinChoiceFrame}」:初期設定では、「{ui.gameUI.fontsColors}」で選んだ枠の画像があれば、それを使います。通知だけの画像にすることも、色のままにすることもできます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 
 ## 表示される内容
 

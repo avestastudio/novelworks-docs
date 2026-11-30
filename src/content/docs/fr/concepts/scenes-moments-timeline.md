@@ -5,7 +5,7 @@ description: Comment une histoire est organisée dans NovelWorks, des scènes au
 
 ## Scènes et moments
 
-Une histoire est un ensemble de **scènes**, comme des chapitres. Une scène est une suite de **moments**, comme des diapositives, joués dans l’ordre. La plupart des moments sont une ligne de dialogue, mais il y en a huit sortes.
+Une histoire est un ensemble de **scènes**, comme des chapitres. Une scène est une suite de **moments**, comme des diapositives, joués dans l’ordre. La plupart des moments sont une ligne de dialogue, mais il y en a neuf sortes.
 
 ![Une scène sous forme de rangée de moments : deux dialogues, un choix, un Si, un saut et une fin.](/novelworks-docs/diagrams/moments-strip.svg)
 
@@ -19,8 +19,9 @@ Une histoire est un ensemble de **scènes**, comme des chapitres. Une scène est
 | {ui.moments.exploration} | Pas de boîte de texte : le joueur clique sur des zones de l’image pour regarder autour de lui, changer des variables ou aller à une autre scène. | Oui |
 | {ui.moments.item} | Donne des objets au joueur ou les lui reprend, avec une courte notification. | Seulement la notification |
 | {ui.moments.showMap} | Ouvre la carte tout de suite. | Seulement la carte |
+| {ui.moments.cinematic} | Joue une vidéo en plein écran avec son son, puis l’histoire continue toute seule. | Oui |
 
-{ui.moments.item} et {ui.moments.showMap} ne sont dans la liste que lorsque les fonctionnalités Inventaire et Carte sont activées. Voir [Exploration](/novelworks-docs/fr/features/exploration/), [Inventaire](/novelworks-docs/fr/features/inventory/) et [Carte](/novelworks-docs/fr/features/map/).
+{ui.moments.item} et {ui.moments.showMap} ne sont dans la liste que lorsque les fonctionnalités Inventaire et Carte sont activées. Voir [Exploration](/novelworks-docs/fr/features/exploration/), [Cinématiques et personnages en vidéo](/novelworks-docs/fr/writing/cinematics-and-video/), [Inventaire](/novelworks-docs/fr/features/inventory/) et [Carte](/novelworks-docs/fr/features/map/).
 
 Les scènes ne sont reliées entre elles **que par des moments** : les options d’un choix, les cas d’un Si, un saut, ou les zones d’une exploration. Les moments à l’intérieur d’une scène se jouent toujours l’un après l’autre.
 

@@ -37,6 +37,6 @@ Vá em **{ui.topBar.gameUI}** e escolha **{ui.gameUI.chapters}** na lista de tel
 
 ![A tela Capítulos na Interface do jogo, com as cores e uma prévia da lista de capítulos.](/novelworks-docs/screenshots/game-ui-chapters.png)
 
-Você pode definir **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** e **{ui.gameUIInspector.buttonStyle}**. **{ui.gameUIInspector.resetToDefault}** deixa esta tela como era.
+Você pode definir **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** e **{ui.gameUIInspector.buttonStyle}**. Esta tela também tem uma escolha **{ui.gameUIInspector.skinChoiceButtons}** (por padrão, a imagem de botão escolhida em {ui.gameUI.fontsColors}, se houver) e uma **{ui.gameUIInspector.skinBackground}** opcional, que cobre a tela inteira. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/). **{ui.gameUIInspector.resetToDefault}** deixa esta tela como era.
 
 A prévia mostra os seus capítulos, ou três exemplos se você ainda não tiver nenhum, com o último ainda bloqueado.

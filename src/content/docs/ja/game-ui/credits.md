@@ -31,7 +31,7 @@ description: ゲームに流れるクレジットを追加します。タイト�
 
 ## 見た目
 
-「{ui.gameUIInspector.backgroundColor}」、「{ui.gameUIInspector.textColor}」、「{ui.gameUIInspector.buttonStyle}」を設定できます。「{ui.gameUIInspector.resetToDefault}」は、見た目だけでなくページ全体を初期状態に戻します。書いた行は削除され、クレジットはオフになります。NovelWorks は先に確認します。「{ui.topBar.undo}」で元に戻せます。
+「{ui.gameUIInspector.backgroundColor}」、「{ui.gameUIInspector.textColor}」、「{ui.gameUIInspector.buttonStyle}」を設定できます。この画面には「{ui.gameUIInspector.skinChoiceButtons}」の選択もあります(初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います)。画面全体をおおう「{ui.gameUIInspector.skinBackground}」も任意で設定できます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。「{ui.gameUIInspector.resetToDefault}」は、見た目だけでなくページ全体を初期状態に戻します。書いた行は削除され、クレジットはオフになります。NovelWorks は先に確認します。「{ui.topBar.undo}」で元に戻せます。
 
 ## ゲームでは
 

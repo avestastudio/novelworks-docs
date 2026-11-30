@@ -26,6 +26,12 @@ description: キャラクターを作り、表情とアバターを設定しま�
 - 画像をクリックすると「{ui.characterInspector.changeImage}」になります。古い画像は素材に残ります。
 - X をクリックすると、表情が削除されます。その表情を使っているカットがあれば、代わりにデフォルトの表情を使うことを NovelWorks が知らせます。デフォルトの表情を削除した場合は、残っている最初の表情がデフォルトになります。
 
+## 動く表情と動画の表情
+
+表情は動かせます。アニメーション GIF、WebP、PNG を使うか、番号付きの PNG 画像のフォルダーを動く画像に変えます。[アニメーション：連番 PNG と Live2D](/novelworks-docs/ja/writing/animations/)を見てください。
+
+表情には、**背景が透明な WebM 動画**も使えます。たとえば、動画として書き出した Live2D のアニメーションです。ゲームの中では、音なしでループ再生されます。MP4 は透明な背景を保てないため、キャラクターには使えません。動画の表情には服を重ねられません。[ムービーと動画の中のキャラクター](/novelworks-docs/ja/writing/cinematics-and-video/)を見てください。
+
 ## 衣装
 
 「{ui.outfits.heading}」の下の「{ui.wardrobe.open}」でクローゼットが開きます。ここで衣服のアイテムを組み合わせて衣装を作ります。[衣装](/novelworks-docs/ja/writing/outfits/)を見てください。

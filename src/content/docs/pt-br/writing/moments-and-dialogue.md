@@ -24,7 +24,7 @@ Uma nova fala mantém o falante da fala anterior. Se você excluir um personagem
 
 ## Adicionar momentos
 
-No cabeçalho da linha do tempo, acima dos cartões, **{ui.moments.dialogue}** adiciona uma fala **depois do momento selecionado**. **{ui.timeline.addOther}** lista os outros tipos, cada um com uma frase que o explica: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration} e, quando esses recursos estão ativados, {ui.moments.item} e {ui.moments.showMap}. O **+** no fim da faixa adiciona uma fala. Em uma cena vazia, **{ui.timeline.writeTheFirstLine}** faz o mesmo.
+No cabeçalho da linha do tempo, acima dos cartões, **{ui.moments.dialogue}** adiciona uma fala **depois do momento selecionado**. **{ui.timeline.addOther}** lista os outros tipos, cada um com uma frase que o explica: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration}, {ui.moments.cinematic} (um vídeo em tela cheia, veja [Cinemáticas e personagens em vídeo](/novelworks-docs/pt-br/writing/cinematics-and-video/)) e, quando os recursos Inventário e Mapa estão ativados, {ui.moments.item} e {ui.moments.showMap}. O **+** no fim da faixa adiciona uma fala. Em uma cena vazia, **{ui.timeline.writeTheFirstLine}** faz o mesmo.
 
 Um novo momento não muda nada na tela: ele mostra o que o momento anterior mostrava (veja [O palco](/novelworks-docs/pt-br/concepts/stage/)).
 

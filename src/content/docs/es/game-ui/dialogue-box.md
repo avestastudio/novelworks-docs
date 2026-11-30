@@ -26,6 +26,7 @@ La tarjeta de la plantilla actual aparece resaltada hasta que cambias uno de eso
 Elige **{ui.gameUIInspector.color}** o **{ui.gameUIInspector.image}**.
 
 - **{ui.gameUIInspector.color}**: un color y una **{ui.gameUIInspector.opacity}** (de 0 a 100 %, por defecto 80). Este color es también el color por defecto de los botones de elección, del menú de pausa y de otros paneles («{tx.gameUIInspector.sameAsTheDialogueBox}»), y de la pestaña del nombre. Esto sigue siendo así cuando el propio cuadro usa una imagen: el color y la opacidad ya no se ven en el cuadro, pero siguen dando color a esos botones y paneles.
+  Si {ui.gameUI.fontsColors} tiene una imagen de marco, el cuadro también la usa, y aquí aparece una opción **{ui.gameUIInspector.skinChoiceFrame}**: **{ui.gameUIInspector.skinGeneral}** o **{ui.gameUIInspector.skinNone}** (solo el color). Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 - **{ui.gameUIInspector.image}**: cualquier imagen. Las partes transparentes siguen siendo transparentes, así que puedes usar bocadillos, pergaminos o cualquier forma. Elige cómo se ajusta:
   - **{ui.gameUIInspector.stretch}**: llena todo el cuadro (la imagen puede verse aplastada);
   - **{ui.gameUIInspector.fit}**: la imagen entera, manteniendo su forma;

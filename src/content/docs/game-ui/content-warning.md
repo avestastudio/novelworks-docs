@@ -25,7 +25,7 @@ In Play mode in the editor, it shows every time you press Play.
 
 ## Its look
 
-Under **{ui.gameUIInspector.screen}**: **{ui.gameUIInspector.backgroundColor}** (the title screen's by default), **{ui.gameUIInspector.textColor}** and **{ui.gameUIInspector.buttonStyle}**.
+Under **{ui.gameUIInspector.screen}**: **{ui.gameUIInspector.backgroundColor}** (the title screen's by default), **{ui.gameUIInspector.textColor}** and **{ui.gameUIInspector.buttonStyle}**. This screen also has a **{ui.gameUIInspector.skinChoiceButtons}** choice (by default, the button picture set in {ui.gameUI.fontsColors}, if any) and an optional **{ui.gameUIInspector.skinBackground}** that covers the whole screen. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 
 ## What players do
 

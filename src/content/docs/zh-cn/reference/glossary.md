@@ -34,10 +34,18 @@ description: NovelWorks 和这份文档中用到的词。
 | 功能 | 你游戏中可选的一部分，在功能库中打开：物品栏或地图。 |
 | {ui.topBar.storyMap} | 显示所有场景以及它们之间连接的视图。 |
 | {ui.topBar.gameUI} | 用来更改游戏外观的模式。 |
+| {ui.topBar.world} | 用来记下你对游戏世界所知一切的模式：角色资料、关系、地点、之前发生过的事、灵感。永远不会被导出。见[世界观](/novelworks-docs/zh-cn/writing/universe/)。 |
 | 剧本模式 | 像电影剧本一样，把场景显示为文本的视图。 |
 | {ui.gameUI.credits} | 滚动显示的游戏制作人员列表。 |
 | {ui.gameUI.chapters} | 标记为章节开头的场景，玩家可以从标题画面重玩。 |
-| {ui.templates.heading} | 标题画面的现成外观，以及对话框的现成位置。 |
+| {ui.uiTemplates.open} | 一整套游戏外观（字体、颜色、图片皮肤、对话框、标题画面、菜单），在 {ui.topBar.gameUI} 的 {ui.uiTemplates.open} 按钮里一键应用。见[模板](/novelworks-docs/zh-cn/game-ui/templates/)。 |
+| {ui.templates.heading}（标题画面、对话框） | 在标题画面和对话框的设置里：标题画面的现成外观，以及对话框的现成位置。 |
+| {ui.gameUIInspector.skinTitle} | 你自己为游戏的按钮和边框准备的图片，所有画面都会使用。见[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。 |
+| {ui.moments.cinematic} | 一种片段：全屏播放一段带声音的视频，然后自动继续。见[过场动画和视频角色](/novelworks-docs/zh-cn/writing/cinematics-and-video/)。 |
+| PNG 序列 | 一个装着编号 PNG 图片的文件夹，由 Live2D 等动画软件导出，NovelWorks 会把它变成一张动图。见[动画：PNG 序列和 Live2D](/novelworks-docs/zh-cn/writing/animations/)。 |
+| Steam 创意工坊 | Steam 上分享故事和模板、寻找别人作品的地方（Steam 版）。见[发布到 Steam 创意工坊](/novelworks-docs/zh-cn/publish/steam-workshop/)。 |
+| {ui.library.title} | 项目界面中存放你从创意工坊添加的故事和模板的部分（Steam 版）。见[资料库、发现和我的发布](/novelworks-docs/zh-cn/publish/workshop-library/)。 |
+| {ui.discover.tab} | {ui.library.title}中的一个标签页，显示创意工坊最新的故事和模板（Steam 版）。见[资料库、发现和我的发布](/novelworks-docs/zh-cn/publish/workshop-library/)。 |
 | 提示 | 游戏中的一条简短消息，例如“你获得了：钥匙”。 |
 | {ui.quickMenu.title} | 显示在剧情上方的阅读控制小栏。 |
 | 试玩模式 | 在编辑器里试玩你的游戏。 |

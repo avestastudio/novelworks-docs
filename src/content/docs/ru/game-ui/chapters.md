@@ -37,6 +37,6 @@ description: Отмечайте сцены, с которых начинаетс
 
 ![Экран глав в интерфейсе игры: цвета и предпросмотр списка глав.](/novelworks-docs/screenshots/game-ui-chapters.png)
 
-Можно задать «{ui.gameUIInspector.backgroundColor}», «{ui.gameUIInspector.textColor}» и «{ui.gameUIInspector.buttonStyle}». «{ui.gameUIInspector.resetToDefault}» возвращает этот экран в исходное состояние.
+Можно задать «{ui.gameUIInspector.backgroundColor}», «{ui.gameUIInspector.textColor}» и «{ui.gameUIInspector.buttonStyle}». У этого экрана также есть выбор «{ui.gameUIInspector.skinChoiceButtons}» (по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть) и необязательная «{ui.gameUIInspector.skinBackground}», которая закрывает весь экран. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/). «{ui.gameUIInspector.resetToDefault}» возвращает этот экран в исходное состояние.
 
 Предпросмотр показывает ваши главы или три примера, если глав ещё нет, причём последняя остаётся закрытой.

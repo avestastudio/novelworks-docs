@@ -34,10 +34,18 @@ description: As palavras usadas no NovelWorks e nesta documentação.
 | Recurso | Uma parte opcional do seu jogo que você liga na biblioteca de Recursos: Inventário ou Mapa. |
 | {ui.topBar.storyMap} | A visão de todas as cenas e das ligações entre elas. |
 | {ui.topBar.gameUI} | O modo em que você muda a aparência do jogo. |
+| {ui.topBar.world} | O modo em que você guarda o que sabe sobre o mundo do seu jogo: fichas de personagens, relações, lugares, o que aconteceu antes, ideias. Nunca é exportado. Veja [O Universo](/novelworks-docs/pt-br/writing/universe/). |
 | Modo Roteiro | A visão de uma cena como texto, como um roteiro de filme. |
 | {ui.gameUI.credits} | A lista que rola na tela com quem fez o jogo. |
 | {ui.gameUI.chapters} | Cenas marcadas como início de capítulo, que os jogadores podem rejogar a partir da tela de título. |
-| {ui.templates.heading} | Visuais prontos para a tela de título e posições prontas para a caixa de diálogo. |
+| {ui.uiTemplates.open} | Um visual completo para o seu jogo (fontes, cores, visual com imagens, caixa de diálogo, tela de título, menus), aplicado com um clique pelo botão {ui.uiTemplates.open} da {ui.topBar.gameUI}. Veja [Modelos](/novelworks-docs/pt-br/game-ui/templates/). |
+| {ui.templates.heading} (tela de título, caixa de diálogo) | Nas configurações da tela de título e da caixa de diálogo: visuais prontos para a tela de título e posições prontas para a caixa de diálogo. |
+| {ui.gameUIInspector.skinTitle} | Suas próprias imagens para os botões e as molduras do seu jogo, usadas por todas as telas. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/). |
+| {ui.moments.cinematic} | Um momento que toca um vídeo em tela cheia com o som dele e depois continua sozinho. Veja [Cinemáticas e personagens em vídeo](/novelworks-docs/pt-br/writing/cinematics-and-video/). |
+| Sequência PNG | Uma pasta de imagens PNG numeradas, exportadas de um programa de animação como o Live2D, que o NovelWorks transforma em uma só imagem animada. Veja [Animações: sequências PNG e Live2D](/novelworks-docs/pt-br/writing/animations/). |
+| Steam Workshop | O lugar no Steam onde você compartilha histórias e modelos, e encontra os de outras pessoas (versão Steam). Veja [Publicar no Steam Workshop](/novelworks-docs/pt-br/publish/steam-workshop/). |
+| {ui.library.title} | A parte da tela de projetos com as histórias e os modelos que você adicionou do Workshop (versão Steam). Veja [Biblioteca, Descobrir e Minhas publicações](/novelworks-docs/pt-br/publish/workshop-library/). |
+| {ui.discover.tab} | A aba da {ui.library.title} que mostra as histórias e os modelos mais novos do Workshop (versão Steam). Veja [Biblioteca, Descobrir e Minhas publicações](/novelworks-docs/pt-br/publish/workshop-library/). |
 | Aviso | Uma mensagem curta no jogo, como “Você pegou: Chave”. |
 | {ui.quickMenu.title} | A pequena barra de controles de leitura sobre a história. |
 | Modo Jogar | Jogar o seu jogo dentro do editor. |

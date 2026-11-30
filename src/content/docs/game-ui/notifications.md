@@ -10,6 +10,7 @@ description: "The short messages like \"You got: Key\", and how long they stay."
 - **{ui.gameUIInspector.position}**: top (default), center or bottom.
 - **{ui.gameUIInspector.backgroundColor}**: "{tx.gameUIInspector.sameAsTheDialogueBox}" by default.
 - **{ui.gameUIInspector.textColor}**: "{tx.gameUIInspector.sameAsTheTextColor}" by default.
+- **{ui.gameUIInspector.skinChoiceFrame}**: by default, the frame picture set in {ui.gameUI.fontsColors}, if any. You can give the notices their own picture, or keep their colors. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 - **{ui.gameUIInspector.shownFor}**: how long "You got: …" and "You lost: …" stay on screen, 1 to 10 seconds (default 2.5).
 
 ## What they say

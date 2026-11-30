@@ -12,6 +12,8 @@ En **{ui.gameUIInspector.screen}**:
 - **{ui.gameUIInspector.backgroundColor}**: por defecto el color de fondo de la pantalla de título, algo transparente, de modo que la historia se ve tenuemente a través.
 - **{ui.gameUIInspector.textColor}**: «{tx.gameUIInspector.sameAsTheTextColor}» por defecto.
 - **{ui.gameUIInspector.buttonStyle}**: el estilo del botón Atrás.
+- **{ui.gameUIInspector.skinChoiceButtons}**: por defecto, la imagen de botón elegida en {ui.gameUI.fontsColors}, si la hay. Puedes darle a esta pantalla su propia imagen, o mantener sus colores. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
+- **{ui.gameUIInspector.skinBackground}**: opcional. Cubre toda la pantalla, por encima del color de fondo. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 
 ## Cómo la usan los jugadores
 

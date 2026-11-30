@@ -10,6 +10,7 @@ description: マップを開くボタンと、その見た目です。
 - 「{ui.gameUIInspector.label}」:ボタンとポーズメニューの項目の文字です。初期設定は「{tx.theme.map}」です。
 - 「{ui.gameUIInspector.cornerOfTheScreen}」:左上(初期設定)、右上、左下、右下から選びます。
 - 「{ui.gameUIInspector.buttonStyle}」:初期設定は「{tx.gameUIInspector.sameAsFontsColors}」です。
+- 「{ui.gameUIInspector.skinChoiceButtons}」:初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います。この画面だけの画像にすることも、色のままにすることもできます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 
 ボタンにはダイアログボックスの色が使われ、色を別に設定することはできません。
 

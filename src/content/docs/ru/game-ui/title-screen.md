@@ -30,7 +30,9 @@ description: "Первый экран вашей игры: фон, логоти�
 
 ## Меню
 
-Можно изменить только **{ui.gameUIInspector.buttonStyle}**. Кнопки и их надписи фиксированы:
+Можно изменить **{ui.gameUIInspector.buttonStyle}** и **{ui.gameUIInspector.skinChoiceButtons}**: по умолчанию это картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть. Можно также дать этому экрану свою картинку или оставить его цвета. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
+
+Кнопки и их надписи фиксированы:
 
 - **{rt.game.continue}**: показывается, только если у игрока есть сохранение, и загружает последнее из них;
 - **{rt.game.newGame}**;

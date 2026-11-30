@@ -10,10 +10,10 @@ description: ストーリーのおかしな点をエディターが知らせる�
 - タイムラインの**カットのカード**に、警告の三角が出ます。ポインターを重ねると、そのカットのすべての問題が読めます。
 - カットの**インスペクター**に、「{tx.branchInspectors.thisMomentNeedsYourAttention}」というボックスで一覧が出ます。
 - **シーンタブ**では、どこからも到達できないシーンに、赤い{ui.scenesTab.unreachable}のタグが付きます。
-- **[ストーリーマップ](/novelworks-docs/ja/branching/story-map/)**では、シーンのカードに件数つきの警告バッジが付き、{ui.storyMap.unreachable}のタグも付きます。{ui.storyMap.problems}フィルターは、警告のあるシーンや到達できないシーンを強調します。「{tx.storyMap.gameEndsHere}」のタグは情報であり、警告ではありません。
+- [ストーリーマップ](/novelworks-docs/ja/branching/story-map/)では、シーンのカードに件数つきの警告バッジが付き、{ui.storyMap.unreachable}のタグも付きます。{ui.storyMap.problems}フィルターは、警告のあるシーンや到達できないシーンを強調します。「{tx.storyMap.gameEndsHere}」のタグは情報であり、警告ではありません。
 - **マップのワークスペース**には、「マップを確認」のボックスが出ます。
 - **書き出すとき**に、ゲーム全体の「先に確認が必要な点」の一覧が出ます。[Web書き出し](/novelworks-docs/ja/publish/web-export/)を見てください。
-- **[スクリプトモード](/novelworks-docs/ja/writing/script-mode/)**では、行に黄色の下線が別に付きます。
+- [スクリプトモード](/novelworks-docs/ja/writing/script-mode/)では、行に黄色の下線が別に付きます。
 
 トップバーに問題の数は表示されず、すべてを一覧にするパネルもありません。ゲーム全体の問題を一度に一覧にするのは、書き出しのウインドウだけです。
 
@@ -87,6 +87,13 @@ description: ストーリーのおかしな点をエディターが知らせる�
 | マップで背景画像を追加してください。 | 背景を選んでください。 |
 | プレイヤーはマップを開けません。ゲームに開始シーンがありません。 | 開始シーンを設定してください。 |
 | プレイヤーはマップを開けません。マップボタンはオフ / 「{tx.moments.showMap}」カットを待っていて、「{tx.moments.showMap}」カットに到達できません。カットを追加するか、マップを常に使えるようにしてください。 | 「{tx.moments.showMap}」カットを追加するか、マップの使える条件を変えてください。 |
+
+## ムービー
+
+| 警告 | 対処 |
+|---|---|
+| {tx.shared.problems.pickCinematicVideo} | 動画を選んでください。それまで、ゲームはこのカットを飛ばします。 |
+| {tx.shared.problems.cinematicVideoDeleted} | 別の動画を選んでください。[ムービーと動画の中のキャラクター](/novelworks-docs/ja/writing/cinematics-and-video/)を見てください。 |
 
 ## ゲーム全体（書き出しウインドウ）
 

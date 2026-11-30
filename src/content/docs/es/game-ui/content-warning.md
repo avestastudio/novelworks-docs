@@ -25,7 +25,7 @@ En el modo Jugar del editor, se muestra cada vez que pulsas Jugar.
 
 ## Su aspecto
 
-En **{ui.gameUIInspector.screen}**: **{ui.gameUIInspector.backgroundColor}** (el de la pantalla de título por defecto), **{ui.gameUIInspector.textColor}** y **{ui.gameUIInspector.buttonStyle}**.
+En **{ui.gameUIInspector.screen}**: **{ui.gameUIInspector.backgroundColor}** (el de la pantalla de título por defecto), **{ui.gameUIInspector.textColor}** y **{ui.gameUIInspector.buttonStyle}**. Esta pantalla también tiene una opción **{ui.gameUIInspector.skinChoiceButtons}** (por defecto, la imagen de botón elegida en {ui.gameUI.fontsColors}, si la hay) y una **{ui.gameUIInspector.skinBackground}** opcional que cubre toda la pantalla. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 
 ## Qué hacen los jugadores
 

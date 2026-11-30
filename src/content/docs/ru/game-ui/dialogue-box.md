@@ -26,6 +26,7 @@ description: "Где появляются имена и реплики: поло
 Выберите **{ui.gameUIInspector.color}** или **{ui.gameUIInspector.image}**.
 
 - **{ui.gameUIInspector.color}**: цвет и **{ui.gameUIInspector.opacity}** (от 0 до 100 %, по умолчанию 80). Этот цвет также является цветом по умолчанию для кнопок выбора, меню паузы и других панелей («{tx.gameUIInspector.sameAsTheDialogueBox}») и для вкладки с именем. Это остаётся верным, даже когда само окно использует картинку: цвет и непрозрачность тогда не видны на окне, но по-прежнему окрашивают эти кнопки и панели.
+  Если в «{ui.gameUI.fontsColors}» есть картинка рамки, окно тоже её использует, и здесь появляется выбор **{ui.gameUIInspector.skinChoiceFrame}**: **{ui.gameUIInspector.skinGeneral}** или **{ui.gameUIInspector.skinNone}** (только цвет). Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 - **{ui.gameUIInspector.image}**: любая картинка. Прозрачные части остаются прозрачными, поэтому можно использовать облачка, свитки или любую форму. Выберите, как она подгоняется:
   - **{ui.gameUIInspector.stretch}**: заполняет всё окно (картинка может выглядеть сплющенной);
   - **{ui.gameUIInspector.fit}**: вся картинка с сохранением формы;

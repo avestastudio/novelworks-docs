@@ -26,6 +26,7 @@ O cartão do modelo atual fica destacado até você mudar uma dessas configuraç
 Escolha **{ui.gameUIInspector.color}** ou **{ui.gameUIInspector.image}**.
 
 - **{ui.gameUIInspector.color}**: uma cor e uma **{ui.gameUIInspector.opacity}** (0 a 100 %, padrão 80). Essa cor também é a cor padrão dos botões de escolha, do menu de pausa e de outros painéis (“{tx.gameUIInspector.sameAsTheDialogueBox}”), e da aba do nome. Isso continua valendo quando a própria caixa usa uma imagem: a cor e a opacidade deixam de aparecer na caixa, mas ainda colorem esses botões e painéis.
+  Se {ui.gameUI.fontsColors} tiver uma imagem de moldura, a caixa também a usa, e uma escolha **{ui.gameUIInspector.skinChoiceFrame}** aparece aqui: **{ui.gameUIInspector.skinGeneral}** ou **{ui.gameUIInspector.skinNone}** (só a cor). Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
 - **{ui.gameUIInspector.image}**: qualquer imagem. As partes transparentes continuam transparentes, então você pode usar balões, pergaminhos ou qualquer forma. Escolha como ela se ajusta:
   - **{ui.gameUIInspector.stretch}**: preenche a caixa toda (a imagem pode parecer amassada);
   - **{ui.gameUIInspector.fit}**: a imagem inteira, mantendo a forma;

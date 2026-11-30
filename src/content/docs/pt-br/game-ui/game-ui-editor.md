@@ -9,9 +9,15 @@ O modo **{ui.topBar.gameUI}** muda a aparência do seu jogo: a fonte e as cores,
 
 ## As três partes da janela
 
-- **À esquerda: a lista de telas.** Clique em uma para trabalhar nela.
+- **À esquerda: a lista de telas.** Clique em uma para trabalhar nela. Acima da lista ficam os botões **{ui.uiTemplates.open}** e **{ui.uiTemplates.new}** (veja abaixo).
 - **Ao centro: a prévia.** É o jogo de verdade, desenhado com as suas configurações, em um pequeno exemplo (seu primeiro cenário e seu primeiro personagem, ou um personagem de exemplo). Ela não é interativa: aperte **{ui.topBar.play}** para testar o jogo com essas configurações. Uma linha embaixo avisa isso.
 - **À direita: as configurações da tela.** Toda tela termina com um botão **{ui.gameUIInspector.resetToDefault}**.
+
+## Modelos
+
+**{ui.uiTemplates.open}** abre uma janela de visuais prontos: os visuais do NovelWorks, os seus próprios modelos e, na versão Steam, modelos do Workshop. Clique em um para ver o seu jogo com ele e depois aplique-o com um clique. Um único desfazer traz de volta o visual anterior.
+
+**{ui.uiTemplates.new}** guarda o visual do seu jogo como modelo, com as imagens dele, para todos os seus projetos. Veja [Modelos](/novelworks-docs/pt-br/game-ui/templates/).
 
 ## As telas
 
@@ -45,6 +51,7 @@ Em Fontes e cores, Caixa de diálogo, Escolhas e Menu de pausa, o botão **{ui.g
 - **Estilo do botão.** Uma lista com **{ui.gameUIInspector.sameAsFontsColors}**, **{ui.gameUIInspector.pill}**, **{ui.gameUIInspector.rounded}**, **{ui.gameUIInspector.square}** e **{ui.gameUIInspector.text}** (sem caixa, só as palavras). “{tx.gameUIInspector.sameAsFontsColors}” acompanha o estilo global.
 - **Controles deslizantes** mostram o valor com a unidade, em geral %. As porcentagens são relativas à tela, então o seu visual se mantém em qualquer tamanho.
 - **Imagens.** Um campo de imagem mostra uma miniatura com **{ui.gameUIInspector.choose_c7f937}** ou **{ui.gameUIInspector.change}**, e um X para removê-la. Em geral você pode escolher qualquer uma das suas imagens ou importar uma nova na hora. (O fundo da tela de título só oferece cenários, CGs e imagens de interface.) Se uma imagem for excluída, o jogo volta para a cor lisa ou para o texto.
+- **Visual com imagens.** Telas com botões ou molduras têm uma escolha **{ui.gameUIInspector.skinChoiceButtons}**, e algumas uma escolha **{ui.gameUIInspector.skinChoiceFrame}**: **{ui.gameUIInspector.skinGeneral}** (as imagens escolhidas em {ui.gameUI.fontsColors}), **{ui.gameUIInspector.skinOwn}** ou **{ui.gameUIInspector.skinNone}** (a moldura da caixa de diálogo só oferece a primeira e a última opção). Várias telas de menu também podem ter uma **{ui.gameUIInspector.skinBackground}**. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
 - **{ui.gameUIInspector.resetToDefault}.** O botão no fim de uma tela pede confirmação e depois devolve **só aquela tela** ao visual de um jogo novo. As outras telas não mudam.
 
 ## Desfazer

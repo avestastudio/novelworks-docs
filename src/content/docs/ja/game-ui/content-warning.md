@@ -25,7 +25,7 @@ description: 始める前に、センシティブな内容についてプレイ�
 
 ## 見た目
 
-「{ui.gameUIInspector.screen}」の下:「{ui.gameUIInspector.backgroundColor}」(初期設定はタイトル画面の色)、「{ui.gameUIInspector.textColor}」、「{ui.gameUIInspector.buttonStyle}」です。
+「{ui.gameUIInspector.screen}」の下:「{ui.gameUIInspector.backgroundColor}」(初期設定はタイトル画面の色)、「{ui.gameUIInspector.textColor}」、「{ui.gameUIInspector.buttonStyle}」です。この画面には「{ui.gameUIInspector.skinChoiceButtons}」の選択もあります(初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います)。画面全体をおおう「{ui.gameUIInspector.skinBackground}」も任意で設定できます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 
 ## プレイヤーの操作
 

@@ -9,9 +9,15 @@ The **{ui.topBar.gameUI}** mode changes how your game looks: its font and colors
 
 ## The three parts of the window
 
-- **Left: the list of screens.** Click one to work on it.
+- **Left: the list of screens.** Click one to work on it. Above the list are the **{ui.uiTemplates.open}** and **{ui.uiTemplates.new}** buttons (see below).
 - **Center: the preview.** It is the real game, drawn with your settings, on a small sample (your first background and your first character, or a sample character). It is not interactive: press **{ui.topBar.play}** to try the game with these settings. A line under it says so.
 - **Right: the settings of the screen.** Every screen ends with a **{ui.gameUIInspector.resetToDefault}** button.
+
+## Templates
+
+**{ui.uiTemplates.open}** opens a window of ready-made looks: the looks of NovelWorks, your own templates and, in the Steam version, templates from the Workshop. Click one to see your game with it, then apply it in one click. One undo brings your previous look back.
+
+**{ui.uiTemplates.new}** keeps the look of your game as a template, with its pictures, for all your projects. See [Templates](/novelworks-docs/game-ui/templates/).
 
 ## The screens
 
@@ -45,6 +51,7 @@ For Fonts and colors, the Dialogue box, Choices and the Pause menu, the button *
 - **Button style.** A drop-down with **{ui.gameUIInspector.sameAsFontsColors}**, **{ui.gameUIInspector.pill}**, **{ui.gameUIInspector.rounded}**, **{ui.gameUIInspector.square}** and **{ui.gameUIInspector.text}** (no box, just the words). "{tx.gameUIInspector.sameAsFontsColors}" follows the global style.
 - **Sliders** show their value with its unit, usually %. Percentages are relative to the screen, so your design holds at any size.
 - **Pictures.** A picture field shows a thumbnail with **{ui.gameUIInspector.choose_c7f937}** or **{ui.gameUIInspector.change}**, and an X to remove it. You can usually pick any of your images, or import a new one on the spot. (The title screen's background only offers backgrounds, CGs and UI pictures.) If a picture is deleted, the game falls back to the plain color or text.
+- **Picture skin.** Screens with buttons or frames have a **{ui.gameUIInspector.skinChoiceButtons}** choice, and some a **{ui.gameUIInspector.skinChoiceFrame}** choice: **{ui.gameUIInspector.skinGeneral}** (the pictures set in {ui.gameUI.fontsColors}), **{ui.gameUIInspector.skinOwn}** or **{ui.gameUIInspector.skinNone}** (the frame of the dialogue box offers only the first and the last). Several menu screens can also have a **{ui.gameUIInspector.skinBackground}**. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 - **{ui.gameUIInspector.resetToDefault}.** The button at the bottom of a screen asks you to confirm, then puts **that screen only** back to how a new game looks. The other screens are not changed.
 
 ## Undo

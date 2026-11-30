@@ -10,6 +10,7 @@ description: 打开地图的按钮，以及它的外观。
 - {ui.gameUIInspector.label}：按钮上的文字和暂停菜单里这一项的文字。默认是“{tx.theme.map}”。
 - {ui.gameUIInspector.cornerOfTheScreen}：左上（默认）、右上、左下或右下。
 - {ui.gameUIInspector.buttonStyle}：默认是“{tx.gameUIInspector.sameAsFontsColors}”。
+- {ui.gameUIInspector.skinChoiceButtons}：默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片（如果有的话）。你可以给这个画面单独设置一张图片，或者保留它的颜色。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 
 这个按钮使用对话框的颜色，它的颜色不能单独设置。
 

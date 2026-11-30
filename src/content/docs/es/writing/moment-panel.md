@@ -28,7 +28,7 @@ Un puntito en una pestaña te indica que tiene algo:
 
 En un momento de diálogo encuentras **{ui.momentInspector.speaker}**, **{ui.momentInspector.text}** y los botones **{ui.richText.insert}**. Consulta [Dar estilo a tu texto](/novelworks-docs/es/writing/rich-text/).
 
-En los demás tipos de momento, la parte superior de la pestaña contiene los ajustes de ese tipo.
+En los demás tipos de momento, la parte superior de la pestaña contiene los ajustes de ese tipo: para una **{ui.moments.cinematic}**, el vídeo, su volumen, la música, la opción de saltarla y la transición.
 
 En la vista Visual, la pestaña muestra después adónde lleva el momento y, en el primer momento de una escena, qué lleva a él. Debajo vienen **{ui.momentInspector.note}** y **{ui.momentInspector.script}**, que muestra cómo se escribe el momento en el [modo Guion](/novelworks-docs/es/writing/script-mode/).
 
@@ -59,7 +59,7 @@ La pestaña se explica en [Sonido y música](/novelworks-docs/es/writing/sound/)
 ## Bajo la línea de tiempo
 
 - El botón con el signo más, **{ui.moments.dialogue}**, añade con un clic una línea de diálogo después del momento seleccionado.
-- **{ui.timeline.addOther}** abre la lista de los demás tipos de momento, cada uno con una frase que dice para qué sirve. Dos de ellos solo aparecen cuando la [función](/novelworks-docs/es/features/features-panel/) correspondiente está activada: **{ui.moments.item}** (Inventario) y **{ui.moments.showMap}** (Mapa).
+- **{ui.timeline.addOther}** abre la lista de los demás tipos de momento, cada uno con una frase que dice para qué sirve. Dos de ellos solo aparecen cuando la [función](/novelworks-docs/es/features/features-panel/) correspondiente está activada: **{ui.moments.item}** (Inventario) y **{ui.moments.showMap}** (Mapa). El último, **{ui.moments.cinematic}**, reproduce un vídeo a pantalla completa: mira [Cinemáticas y personajes en vídeo](/novelworks-docs/es/writing/cinematics-and-video/).
 - Dos botones con icono, junto a ellos, duplican y borran el momento seleccionado. También puedes hacer clic derecho en un momento para **{ui.contextMenus.duplicate}** y **{ui.contextMenus.delete}**.
 
 ## Sobre la pantalla del juego

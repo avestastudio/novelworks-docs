@@ -24,7 +24,7 @@ description: Пишите реплики, добавляйте моменты, �
 
 ## Добавить моменты
 
-В заголовке таймлайна, над карточками, **{ui.moments.dialogue}** добавляет реплику **после выбранного момента**. **{ui.timeline.addOther}** показывает остальные виды, каждый с поясняющей фразой: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration} и, когда эти функции включены, {ui.moments.item} и {ui.moments.showMap}. Кнопка **+** в конце таймлайна добавляет реплику. В пустой сцене то же делает **{ui.timeline.writeTheFirstLine}**.
+В заголовке таймлайна, над карточками, **{ui.moments.dialogue}** добавляет реплику **после выбранного момента**. **{ui.timeline.addOther}** показывает остальные виды, каждый с поясняющей фразой: {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration}, {ui.moments.cinematic} (видео на весь экран, см. [Видеоролики и персонажи в видео](/novelworks-docs/ru/writing/cinematics-and-video/)) и, когда включены функции «Инвентарь» и «Карта», {ui.moments.item} и {ui.moments.showMap}. Кнопка **+** в конце таймлайна добавляет реплику. В пустой сцене то же делает **{ui.timeline.writeTheFirstLine}**.
 
 Новый момент ничего не меняет на экране: он показывает то же, что показывал предыдущий момент (см. [Персонажи остаются на сцене](/novelworks-docs/ru/concepts/stage/)).
 

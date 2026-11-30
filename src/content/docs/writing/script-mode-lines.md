@@ -112,6 +112,14 @@ exploration : 3 zones
 
 Script mode shows an exploration moment as one line with the number of zones. You cannot create or edit zones here: an exploration is edited in the inspector, and a moment keeps its zones and props when you edit the rest of the text. A new `exploration` line starts empty. See [Exploration](/novelworks-docs/features/exploration/).
 
+## Cinematic moments
+
+```
+cinematic : Hallway, time passing
+```
+
+Script mode shows a cinematic moment as one line with the name of its video. Like an exploration, you cannot change it here: the video and its settings are edited in the inspector, and the moment keeps them when you edit the rest of the text. A new `cinematic` line starts with no video. See [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/).
+
 ## Headings (whole-game text)
 
 ```

@@ -15,16 +15,18 @@ description: NovelWorks 窗口的各个区域，以及每个控件的作用。
 - **返回箭头**：回到[项目界面](/novelworks-docs/zh-cn/getting-started/projects-screen/)。如果有未保存的更改，它会先问你要不要保存。
 - **项目标题**（或“{tx.topBar.untitledProject}”）。点击它，检查器里会显示项目设置（请看[编辑器与项目设置](/novelworks-docs/zh-cn/getting-started/editor-settings/)）。
 - **保存指示**：{ui.topBar.unsavedChanges}、{ui.topBar.savedAuto}或{ui.topBar.saved}。
-- **三种模式**：
+- **四种模式**：
   - {ui.topBar.story}：场景、片段和角色。你在这里写故事。
   - {ui.topBar.storyMap}：你游戏里的所有场景，以及选择、条件和跳转如何把它们连起来。
+  - {ui.topBar.world}：你对游戏世界的所有了解（角色资料、关系、地点、之前发生过的事、灵感）。它永远不会被导出。请看[世界观](/novelworks-docs/zh-cn/writing/universe/)。
   - {ui.topBar.gameUI}：你的游戏看起来是什么样（标题画面、对话框、菜单）。
 - {ui.topBar.undo}和{ui.topBar.redo}箭头。
 - {ui.topBar.save}。
 - {ui.topBar.playFromHere}：从所选片段开始试玩。在地图工作区里它会变成{ui.topBar.testMap}。
+- {ui.workshop.menu.button} 会打开一个小菜单。在 Steam 版（完整版和演示版）中，第一项是 {ui.workshop.menu.publish}（故事发布后变成 {ui.workshop.menu.update}；请看[发布到 Steam 创意工坊](/novelworks-docs/zh-cn/publish/steam-workshop/)）。接着是 {ui.topBar.exportZip}，每个版本都有（请看[网页导出](/novelworks-docs/zh-cn/publish/web-export/)）。
 - {ui.topBar.play}：从标题画面开始试玩。
 
-窗口较窄时，模式名称和“{tx.leftPanel.playFromHere}”标签会缩成图标。
+窗口较窄时，模式名称以及“{tx.leftPanel.playFromHere}”和“{tx.workshop.menu.button}”标签会缩成图标。把鼠标指向图标，就能看到它的作用。
 
 ## 左侧面板
 

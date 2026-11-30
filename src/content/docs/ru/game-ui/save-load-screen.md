@@ -16,6 +16,9 @@ description: "Экраны сохранения и загрузки: слоты,
 В разделе **{ui.gameUIInspector.slots}**:
 
 - **{ui.gameUIInspector.slotColor}**: цвет плитки каждого слота (по умолчанию «{tx.gameUIInspector.sameAsTheDialogueBox}»).
+- **{ui.gameUIInspector.skinChoiceFrame}**: картинка для плиток слотов вместо их цвета: картинка рамки, заданная в «{ui.gameUI.fontsColors}» (по умолчанию), картинка только для этого экрана или только цвет. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
+
+У экрана также есть выбор **{ui.gameUIInspector.skinChoiceButtons}** для его кнопок и необязательная **{ui.gameUIInspector.skinBackground}**, которая закрывает весь экран поверх цвета фона.
 
 ## Что получают игроки
 

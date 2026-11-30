@@ -134,5 +134,6 @@
   "game.no": "いいえ",
   "optionsScreen.musicVolume": "音楽",
   "optionsScreen.soundVolume": "効果音",
-  "optionsScreen.voiceVolume": "ボイス"
+  "optionsScreen.voiceVolume": "ボイス",
+  "game.skipCinematic": "スキップ"
 }

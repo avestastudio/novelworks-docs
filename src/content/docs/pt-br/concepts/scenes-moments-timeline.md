@@ -5,7 +5,7 @@ description: Como uma história é organizada no NovelWorks, das cenas aos momen
 
 ## Cenas e momentos
 
-Uma história é um conjunto de **cenas**, como capítulos. Uma cena é uma série de **momentos**, como slides, tocados em ordem. A maioria dos momentos é uma fala de diálogo, mas existem oito tipos.
+Uma história é um conjunto de **cenas**, como capítulos. Uma cena é uma série de **momentos**, como slides, tocados em ordem. A maioria dos momentos é uma fala de diálogo, mas existem nove tipos.
 
 ![Uma cena como uma fileira de momentos: dois diálogos, uma escolha, um Se, um salto e um final.](/novelworks-docs/diagrams/moments-strip.svg)
 
@@ -19,8 +19,9 @@ Uma história é um conjunto de **cenas**, como capítulos. Uma cena é uma sér
 | **{ui.moments.exploration}** | Sem caixa de texto: o jogador clica em zonas da imagem para olhar em volta, mudar variáveis ou ir para outra cena. | Sim |
 | **{ui.moments.item}** | Dá itens ao jogador ou os tira, com um aviso curto. | Só o aviso |
 | **{ui.moments.showMap}** | Abre o mapa na hora. | Só o mapa |
+| **{ui.moments.cinematic}** | Toca um vídeo em tela cheia com o som dele, e depois a história continua sozinha. | Sim |
 
-**{ui.moments.item}** e **{ui.moments.showMap}** só aparecem na lista quando os recursos Inventário e Mapa estão ligados. Veja [Exploração](/novelworks-docs/pt-br/features/exploration/), [Inventário](/novelworks-docs/pt-br/features/inventory/) e [Mapa](/novelworks-docs/pt-br/features/map/).
+**{ui.moments.item}** e **{ui.moments.showMap}** só aparecem na lista quando os recursos Inventário e Mapa estão ligados. Veja [Exploração](/novelworks-docs/pt-br/features/exploration/), [Cinemáticas e personagens em vídeo](/novelworks-docs/pt-br/writing/cinematics-and-video/), [Inventário](/novelworks-docs/pt-br/features/inventory/) e [Mapa](/novelworks-docs/pt-br/features/map/).
 
 As cenas se ligam umas às outras **só por momentos**: as opções de uma escolha, os casos de um Se, um salto ou as zonas de uma exploração. Os momentos dentro de uma cena sempre tocam um depois do outro.
 

@@ -57,6 +57,15 @@ Mac では、しまう、拡大/縮小、すべてを手前に移動。Windows �
 | {ui.native.menu.reportABug} | お問い合わせフォームを開きます。[不具合を報告する](/novelworks-docs/ja/reference/report-a-bug/)を参照してください。 |
 | Novelworks について | Windows のみ：バージョン情報のウインドウ。 |
 
+## 公開メニュー(上部バー)
+
+このメニューはメニューバーにはありません。エディターの上部バーで「{ui.topBar.play}」の隣にある「{ui.workshop.menu.button}」ボタンから開きます。
+
+| 項目 | 内容 |
+|---|---|
+| {ui.workshop.menu.publish} | Steam 版のみ(フル版と体験版)。ストーリーを Steam ワークショップに公開します。公開したあとは、項目が「{ui.workshop.menu.update}」になります。Steam の体験版では、公開はフル版の機能だと表示されます。[Steam ワークショップで公開する](/novelworks-docs/ja/publish/steam-workshop/)を参照してください。 |
+| {ui.topBar.exportZip} | {ui.native.menu.file} → {ui.native.menu.exportForWeb} と同じです。[Web書き出し](/novelworks-docs/ja/publish/web-export/)を参照してください。 |
+
 ## プロジェクト一覧画面のメニュー
 
 プロジェクト一覧画面で働くメニューコマンドは、新規プロジェクト、プロジェクトを開く、バージョン情報、ショートカット、そして取り消す/やり直す（名前の入力欄用）だけです。

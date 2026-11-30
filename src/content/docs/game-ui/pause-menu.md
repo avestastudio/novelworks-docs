@@ -10,6 +10,8 @@ The **{ui.gameUI.pauseMenu}** is "opened with a right-click or Esc". On a touch 
 - **{ui.gameUIInspector.buttonStyle}**: "{tx.gameUIInspector.sameAsFontsColors}" by default.
 - **{ui.gameUIInspector.panelColor}**: "{tx.gameUIInspector.sameAsTheDialogueBox}" by default.
 - **{ui.gameUIInspector.textColor}**: "{tx.gameUIInspector.sameAsTheTextColor}" by default.
+- **{ui.gameUIInspector.skinChoiceButtons}**: by default, the button picture set in {ui.gameUI.fontsColors}, if any. You can give this screen its own picture, or keep its colors. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
+- **{ui.gameUIInspector.skinChoiceFrame}**: the same choice for the panel. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 
 ## The buttons
 

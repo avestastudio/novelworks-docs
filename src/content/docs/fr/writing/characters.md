@@ -26,6 +26,12 @@ Sous **{ui.characterInspector.expressions}**, ajoutez une image pour chaque hume
 - Cliquez sur l’image pour **{ui.characterInspector.changeImage}**. L’ancienne image reste dans vos ressources.
 - Cliquez sur la croix pour retirer l’expression. Si des moments l’utilisent, NovelWorks vous dit qu’ils utiliseront l’expression par défaut à la place. Si vous retirez celle par défaut, la première expression restante devient l’expression par défaut.
 
+## Expressions animées et en vidéo
+
+Une expression peut bouger. Utilisez un GIF, un WebP ou un PNG animé, ou transformez un dossier d’images PNG numérotées en image animée : voir [Animations : séquences PNG et Live2D](/novelworks-docs/fr/writing/animations/).
+
+Une expression peut aussi être une **vidéo WebM à fond transparent**, par exemple une animation Live2D exportée en vidéo. Elle tourne en boucle, sans son, dans le jeu. Un MP4 est refusé pour un personnage, car il ne peut pas garder le fond transparent. Les vêtements ne peuvent pas aller sur une expression en vidéo. Voir [Cinématiques et personnages en vidéo](/novelworks-docs/fr/writing/cinematics-and-video/).
+
 ## Tenues
 
 Sous {ui.outfits.heading}, {ui.wardrobe.open} ouvre la garde-robe, où vous combinez des pièces de vêtements pour créer des tenues. Voir [Tenues et garde-robe](/novelworks-docs/fr/writing/outfits/).
