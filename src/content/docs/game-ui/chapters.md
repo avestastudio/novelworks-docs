@@ -37,6 +37,6 @@ Go to **{ui.topBar.gameUI}** and choose **{ui.gameUI.chapters}** in the list of 
 
 ![The Chapters screen in Game UI, with its colors and a preview of the chapter list.](/novelworks-docs/screenshots/game-ui-chapters.png)
 
-You can set **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** and **{ui.gameUIInspector.buttonStyle}**. **{ui.gameUIInspector.resetToDefault}** puts this screen back as it was.
+You can set **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** and **{ui.gameUIInspector.buttonStyle}**. This screen also has a **{ui.gameUIInspector.skinChoiceButtons}** choice (by default, the button picture set in {ui.gameUI.fontsColors}, if any) and an optional **{ui.gameUIInspector.skinBackground}** that covers the whole screen. See [Picture skin](/novelworks-docs/game-ui/picture-skin/). **{ui.gameUIInspector.resetToDefault}** puts this screen back as it was.
 
 The preview shows your chapters, or three examples if you have none yet, with the last one still locked.

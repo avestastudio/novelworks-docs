@@ -9,7 +9,7 @@ description: What the NovelWorks Demo can and cannot do, and how it relates to t
 
 In the demo you can export your game **if it has 5 scenes or fewer** and stays within the limits below. The scenes counted are the ones listed in the **{ui.leftPanel.scenes}** tab. (The Map workspace's own hidden scene does not count.)
 
-If your project goes beyond that, **{ui.native.menu.exportForWeb}** (in the File menu) opens a window titled **{ui.demoExportDialog.exportYourGame}**. It says what is over the limit: the number of scenes, and anything else that goes beyond the demo. It offers two buttons:
+If your project goes beyond that, **{ui.native.menu.exportForWeb}** (in the File menu), or **{ui.topBar.exportZip}** (in the **{ui.workshop.menu.button}** menu of the top bar), opens a window titled **{ui.demoExportDialog.exportYourGame}**. It says what is over the limit: the number of scenes, and anything else that goes beyond the demo. It offers two buttons:
 
 - **{ui.demoExportDialog.getTheFullVersion}** opens the NovelWorks page where you can get the full version. In the Steam demo, this button is **{ui.demoLimit.wishlist}**.
 - **{ui.demoExportDialog.notNow}** closes the window.
@@ -43,6 +43,16 @@ A game exported from the demo is marked:
 - a small **NovelWorks Demo** logo stays in a corner while the game plays.
 
 Your project file itself never changes, and games exported from the full version carry neither mark.
+
+## The Steam Workshop in the demo
+
+Steam keeps the Workshop of a game for that game only, and the demo is a separate app on Steam. So the Workshop is in the full Steam version:
+
+- In the Steam demo, **{ui.workshop.menu.publish}** in the **{ui.workshop.menu.button}** menu opens a window titled **{ui.workshop.demo.title}**, with **{ui.demoLimit.continue}** and **{ui.demoLimit.wishlist}**.
+- The **{ui.library.title}** of the projects screen shows **{ui.library.demo.title}**, with **{ui.demoLimit.wishlist}**.
+- The itch.io demo has neither the Workshop item nor the Library.
+
+See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/) and [Library, Discover and My publications](/novelworks-docs/publish/workshop-library/).
 
 ## Demo and full version together
 

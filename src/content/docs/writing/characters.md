@@ -26,6 +26,12 @@ Under **{ui.characterInspector.expressions}**, add one picture for each mood (ha
 - Click the picture to **{ui.characterInspector.changeImage}**. The old picture stays in your images.
 - Click the X to remove the expression. If moments use it, NovelWorks tells you they will use the default expression instead. If you remove the default one, the first remaining expression becomes the default.
 
+## Animated and video expressions
+
+An expression can move. Use an animated GIF, WebP or PNG, or turn a folder of numbered PNG pictures into an animated picture: see [Animations: PNG sequences and Live2D](/novelworks-docs/writing/animations/).
+
+An expression can also be a **WebM video with a transparent background**, for example a Live2D animation exported as video. It loops without sound in the game. An MP4 is refused for a character, because it cannot keep the see-through background. Clothes cannot go on a video expression. See [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/).
+
 ## Outfits
 
 Under **{ui.outfits.heading}**, **{ui.wardrobe.open}** opens the wardrobe, where you combine clothing pieces into outfits. See [Outfits](/novelworks-docs/writing/outfits/).

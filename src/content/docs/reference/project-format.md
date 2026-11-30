@@ -15,7 +15,7 @@ Each time you save, NovelWorks writes the file safely (to a temporary file, then
 
 ## The format version
 
-`project.json` has a **format version**. This version of NovelWorks writes format **26**. Each time the format changed, NovelWorks gained an automatic upgrade, so every older project still opens. Among the changes:
+`project.json` has a **format version**. This version of NovelWorks writes format **29**. Each time the format changed, NovelWorks gained an automatic upgrade, so every older project still opens. Among the changes:
 
 | Format | What it added |
 |---|---|
@@ -41,6 +41,9 @@ Each time you save, NovelWorks writes the file safely (to a temporary file, then
 | 24 | [Rich text](/novelworks-docs/writing/rich-text/) in lines of dialogue, and the five colors of the words. |
 | 25 | [Effects](/novelworks-docs/writing/effects/) and particles. |
 | 26 | [Sound](/novelworks-docs/writing/sound/): music, ambient sound, sound effects and voices. |
+| 27 | The [Universe](/novelworks-docs/writing/universe/): your notes about the game's world (never exported). |
+| 28 | The [picture skin](/novelworks-docs/game-ui/picture-skin/): your own pictures for buttons and frames, and background pictures for menu screens. |
+| 29 | [Cinematics](/novelworks-docs/writing/cinematics-and-video/), and WebM videos as characters' expressions. |
 
 ## Opening an older project
 

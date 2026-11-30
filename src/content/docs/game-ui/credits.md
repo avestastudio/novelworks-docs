@@ -31,7 +31,7 @@ You can have up to 30 lines. The arrows change their order, and a line left empt
 
 ## The look
 
-You can set **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** and **{ui.gameUIInspector.buttonStyle}**. **{ui.gameUIInspector.resetToDefault}** resets the whole page, not only the look: your lines are removed and the credits are turned off. NovelWorks asks first, and {ui.topBar.undo} brings them back.
+You can set **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** and **{ui.gameUIInspector.buttonStyle}**. This screen also has a **{ui.gameUIInspector.skinChoiceButtons}** choice (by default, the button picture set in {ui.gameUI.fontsColors}, if any) and an optional **{ui.gameUIInspector.skinBackground}** that covers the whole screen. See [Picture skin](/novelworks-docs/game-ui/picture-skin/). **{ui.gameUIInspector.resetToDefault}** resets the whole page, not only the look: your lines are removed and the credits are turned off. NovelWorks asks first, and {ui.topBar.undo} brings them back.
 
 ## In the game
 

@@ -28,7 +28,7 @@ A small dot on a tab tells you there is something in it:
 
 On a dialogue moment you find **{ui.momentInspector.speaker}**, **{ui.momentInspector.text}** and the **{ui.richText.insert}** buttons. See [Styling your text](/novelworks-docs/writing/rich-text/).
 
-On the other kinds of moment, the top of the tab holds the settings of that kind.
+On the other kinds of moment, the top of the tab holds the settings of that kind: for a **{ui.moments.cinematic}**, the video, its volume, the music, skipping and the transition.
 
 In the Visual view, the tab then shows where the moment leads and, on the first moment of a scene, what leads to it. Below that come **{ui.momentInspector.note}** and **{ui.momentInspector.script}**, which shows how the moment is written in [Script mode](/novelworks-docs/writing/script-mode/).
 
@@ -59,7 +59,7 @@ The tab is explained in [Sound and music](/novelworks-docs/writing/sound/).
 ## Under the timeline
 
 - The button with a plus sign, **{ui.moments.dialogue}**, adds a line of dialogue after the selected moment in one click.
-- **{ui.timeline.addOther}** opens the list of the other kinds of moment, each with a sentence that says what it is for. Two of them appear only when the matching [feature](/novelworks-docs/features/features-panel/) is on: **{ui.moments.item}** (Inventory) and **{ui.moments.showMap}** (Map).
+- **{ui.timeline.addOther}** opens the list of the other kinds of moment, each with a sentence that says what it is for. Two of them appear only when the matching [feature](/novelworks-docs/features/features-panel/) is on: **{ui.moments.item}** (Inventory) and **{ui.moments.showMap}** (Map). The last one, **{ui.moments.cinematic}**, plays a full-screen video: see [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/).
 - Two icon buttons next to them duplicate and delete the selected moment. You can also right-click a moment for **{ui.contextMenus.duplicate}** and **{ui.contextMenus.delete}**.
 
 ## Above the game screen

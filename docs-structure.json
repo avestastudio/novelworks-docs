@@ -119,7 +119,7 @@
         {
           "slug": "getting-started/steam-deck",
           "title": "Steam Deck",
-          "status": "stub",
+          "status": "written",
           "translated": []
         },
         {
@@ -307,13 +307,13 @@
         {
           "slug": "writing/animations",
           "title": "Animations: PNG sequences and Live2D",
-          "status": "stub",
+          "status": "written",
           "translated": []
         },
         {
           "slug": "writing/cinematics-and-video",
           "title": "Cinematics and characters in video",
-          "status": "stub",
+          "status": "written",
           "translated": []
         },
         {
@@ -475,7 +475,7 @@
         {
           "slug": "writing/universe",
           "title": "The Universe: your game’s world",
-          "status": "stub",
+          "status": "written",
           "translated": []
         }
       ]
@@ -676,7 +676,7 @@
         {
           "slug": "game-ui/templates",
           "title": "Templates: a whole look in one click",
-          "status": "stub",
+          "status": "written",
           "translated": []
         },
         {
@@ -695,7 +695,7 @@
         {
           "slug": "game-ui/picture-skin",
           "title": "Picture skin",
-          "status": "stub",
+          "status": "written",
           "translated": []
         },
         {
@@ -1104,13 +1104,13 @@
         {
           "slug": "publish/steam-workshop",
           "title": "Publish on the Steam Workshop",
-          "status": "stub",
+          "status": "written",
           "translated": []
         },
         {
           "slug": "publish/workshop-library",
           "title": "Library, Discover and My publications",
-          "status": "stub",
+          "status": "written",
           "translated": []
         }
       ]

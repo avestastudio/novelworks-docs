@@ -7,8 +7,8 @@ Every picture of your game is an **image** in your project: backgrounds, charact
 
 ## Formats and limits
 
-- Pictures: **PNG, JPG, WebP and GIF** (also `.jpeg`). GIF and animated WebP files move in the game.
-- Videos: **MP4 and WebM**, accepted in the Assets tab, when you drop files on the window, and where you choose a moment's background.
+- Pictures: **PNG, JPG, WebP and GIF** (also `.jpeg`). Animated GIF, WebP and PNG files move in the game.
+- Videos: **MP4 and WebM**, accepted in the Assets tab, when you drop files on the window, where you choose a moment's background, for a [cinematic](/novelworks-docs/writing/cinematics-and-video/), and (WebM only) for a character's expression.
 - Sounds: **MP3, OGG and WAV**.
 - Up to **50 MB** per picture. Other files are skipped, and NovelWorks lists them. Videos and sounds are never refused for their size, but above 40 MB of video a message warns that a web game with video takes longer to load.
 - Nothing is resized or converted. A background smaller than the game screen is stretched and may look blurry, and the import window warns you.
@@ -21,9 +21,13 @@ Three ways:
 - **Drag files onto the editor window.** An overlay says "{tx.dropOverlay.dropYourImagesHere}". After a drop, the Assets tab opens.
 - Use the import shortcut of a picker, for example when you choose a background or an expression, or the import button of the [Sound tab](/novelworks-docs/writing/sound/).
 
-A window then asks you to check **{ui.importDialog.name}** and **{ui.importDialog.type}** for each picture. NovelWorks guesses the type to save you time: a picture with transparency is guessed as a sprite, a landscape or square picture as a background, a portrait picture as a sprite. A video starts as a background, and can only be a Background or a CG. A sound under 1 MB is guessed as a sound effect, a larger one as music. You can change every guess. **{ui.dialogs.cancel}** copies nothing.
+A window then asks you to check **{ui.importDialog.name}** and **{ui.importDialog.type}** for each picture. NovelWorks guesses the type to save you time: a picture with transparency is guessed as a sprite, a landscape or square picture as a background, a portrait picture as a sprite. A video starts as a background, and can be a Background, a CG or, for a WebM only, a Character sprite (an MP4 is refused for a character: see [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/)). A sound under 1 MB is guessed as a sound effect, a larger one as music. You can change every guess. **{ui.dialogs.cancel}** copies nothing.
 
 For a **character sprite** you can also choose **{ui.importDialog.addToCharacter}**: an existing character, or **{ui.importDialog.newCharacter}**, and the **{ui.importDialog.expressionName}**. If a file is named like `mia_happy` and a character is called Mia, NovelWorks proposes Mia and "happy" by itself. With several pictures, you can set the type or the character of all of them at once.
+
+## Import an animation
+
+The small clapperboard button next to **{ui.assetsTab.import}** imports an animation. It turns a folder of numbered PNG pictures, exported by Live2D or any other animation software, into one animated picture, at 24, 30 or 60 pictures per second. It also accepts a GIF or an animated WebP as it is. See [Animations: PNG sequences and Live2D](/novelworks-docs/writing/animations/).
 
 ## Image types
 

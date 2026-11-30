@@ -16,6 +16,7 @@ The **{ui.quickMenu.title}** is a small bar of "reading controls over the story"
 ## Appearance
 
 - **{ui.gameUIInspector.buttonStyle}**: Pill by default.
+- **{ui.gameUIInspector.skinChoiceButtons}**: by default, the button picture set in {ui.gameUI.fontsColors}, if any. You can give this screen its own picture, or keep its colors. See [Picture skin](/novelworks-docs/game-ui/picture-skin/).
 - **{ui.quickMenu.textSize}**: 60 to 140 % of the base text size (default 80).
 - **{ui.quickMenu.buttonColor}**: a translucent dark background by default. A link brings back the default.
 - **{ui.gameUIInspector.textColor}**: "{tx.gameUIInspector.sameAsTheTextColor}" by default.

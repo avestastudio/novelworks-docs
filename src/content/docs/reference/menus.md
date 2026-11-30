@@ -57,6 +57,15 @@ Minimize, Zoom and Bring All to Front on a Mac; Minimize and Close on Windows.
 | {ui.native.menu.reportABug} | Opens the contact form. See [Report a bug](/novelworks-docs/reference/report-a-bug/). |
 | About Novelworks | Windows only: the About window. |
 
+## The Publish menu (top bar)
+
+This menu is not in the menu bar: it opens from the **{ui.workshop.menu.button}** button of the editor's top bar, next to **{ui.topBar.play}**.
+
+| Item | What it does |
+|---|---|
+| {ui.workshop.menu.publish} | Steam version only. Publishes your story on the Steam Workshop. Once it is published, the item reads {ui.workshop.menu.update}. In the Steam demo, it says that publishing is in the full version. See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/). |
+| {ui.topBar.exportZip} | The same as {ui.native.menu.file} → {ui.native.menu.exportForWeb}. See [Web export](/novelworks-docs/publish/web-export/). |
+
 ## Menus of the projects screen
 
 On the projects screen, only the new project, open project, About, shortcuts, and Undo/Redo (for the name field) menu commands do anything.

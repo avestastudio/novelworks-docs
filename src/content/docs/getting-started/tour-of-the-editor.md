@@ -15,13 +15,15 @@ From left to right:
 - **The back arrow** returns to the [projects screen](/novelworks-docs/getting-started/projects-screen/). If you have unsaved changes it asks whether to save them first.
 - **The project title** (or "{tx.topBar.untitledProject}"). Click it to show the project settings in the inspector (see [Editor and project settings](/novelworks-docs/getting-started/editor-settings/)).
 - **The save indicator**: {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} or {ui.topBar.saved}.
-- **Three modes**:
+- **Four modes**:
   - **{ui.topBar.story}**: scenes, moments and characters. This is where you write.
   - **{ui.topBar.storyMap}**: every scene of your game and how choices, conditions and jumps link them.
+  - {ui.topBar.world}: everything you know about your game's world (character sheets, relationships, places, what happened before, ideas). It is never exported. See [The Universe](/novelworks-docs/writing/universe/).
   - **{ui.topBar.gameUI}**: how your game looks (title screen, dialogue box, menus).
 - **{ui.topBar.undo}** and **{ui.topBar.redo}** arrows.
 - **{ui.topBar.save}**.
 - **{ui.topBar.playFromHere}** plays from the selected moment. In the Map workspace it becomes **{ui.topBar.testMap}**.
+- {ui.workshop.menu.button} opens a small menu: {ui.topBar.exportZip} (see [Web export](/novelworks-docs/publish/web-export/)) and, in the Steam versions (full version and demo), {ui.workshop.menu.publish} ({ui.workshop.menu.update} once the story is published; see [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/)).
 - **{ui.topBar.play}** plays from the title screen.
 
 On a narrow window the mode names and the "{tx.leftPanel.playFromHere}" label shrink to icons.
