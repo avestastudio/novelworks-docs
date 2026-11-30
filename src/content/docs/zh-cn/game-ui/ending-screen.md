@@ -8,7 +8,8 @@ description: 故事讲完时显示的画面，以及它和“结局”片段有�
 ## 你可以修改什么
 
 - {ui.gameUIInspector.text}：用大号字显示的标题。默认是“完”。如果你把它清空，就不会显示标题。
-- {ui.gameUIInspector.backgroundColor}：一种纯色，默认是黑色。没有图片选项。
+- {ui.gameUIInspector.backgroundColor}：一种纯色，默认是黑色。
+- {ui.gameUIInspector.skinBackground}：可选。它会盖住整个画面，叠在背景颜色之上。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 - {ui.gameUIInspector.textColor}：默认是“{tx.gameUIInspector.sameAsTheTextColor}”。
 
 在标题下方，游戏会显示“{tx.game.returnToTitle}”。这行文字不能修改，点击一下就会把玩家带回标题画面。

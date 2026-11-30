@@ -13,6 +13,8 @@ description: よく聞かれる質問への、短い答え。
 
 **体験版でゲームを最後まで作れますか？** すべてを試して、エディターの中でプレイできます。ただし、キャラクターやサウンドの数など、体験版には一部の制限があり、書き出せるのは 5 シーン以下のゲームです。[無料体験版](/novelworks-docs/ja/getting-started/demo-edition/)と[ライセンスとエディション](/novelworks-docs/ja/reference/licenses-and-editions/)を参照してください。
 
+**Steam Deck で NovelWorks を使えますか？** はい、Steam 版なら使えます。どの画面も収まり、触れた入力欄の上に Steam のスクリーンキーボードが開きます。[Steam Deck](/novelworks-docs/ja/getting-started/steam-deck/)を参照してください。
+
 ## 作品について
 
 **プロジェクトはどこにありますか？** 作成するときに選んだフォルダの中です。プロジェクト設定の「{tx.projectSettings.savedIn}」に表示されます。プロジェクトをコピーするには、フォルダ全体をコピーしてください。
@@ -34,6 +36,8 @@ description: よく聞かれる質問への、短い答え。
 **音楽、効果音、ボイスを追加できますか？** はい。MP3、OGG、WAV のファイルを読み込みます。[サウンドと音楽](/novelworks-docs/ja/writing/sound/)を参照してください。
 
 **背景を動かせますか？** はい。アニメーション GIF と WebP の画像、MP4 と WebM の動画（ループ再生、音声なし）を使えます。[雰囲気とアニメーション背景](/novelworks-docs/ja/writing/ambience-and-animated-backgrounds/)を参照してください。
+
+**キャラクターの秘密や、世界についてのメモはどこに置けますか？** 「{ui.topBar.world}」モードです。プレイヤーには見えません。書き出しには含まれません。[世界観](/novelworks-docs/ja/writing/universe/)を参照してください。
 
 **キャラクターの服を着替えさせられますか？** はい。[衣装](/novelworks-docs/ja/writing/outfits/)を参照してください。
 

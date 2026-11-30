@@ -3,9 +3,9 @@ title: Export web
 description: Transformez votre jeu en un dossier et un .zip qui se jouent dans n’importe quel navigateur, sur ordinateur et sur téléphone.
 ---
 
-Choisissez **{ui.native.menu.file} → {ui.native.menu.exportForWeb}** (**Cmd+E** / **Ctrl+E**). NovelWorks crée une version de votre jeu qui se joue dans n’importe quel navigateur web, sur ordinateur et sur téléphone : **un dossier et un .zip** prêts à partager ou à téléverser. La commande a besoin d’un projet ouvert et n’est pas disponible pendant que vous jouez.
+Cliquez sur **{ui.workshop.menu.button}** dans la barre du haut, à côté de **{ui.topBar.play}**, et choisissez **{ui.topBar.exportZip}**. Vous pouvez aussi choisir **{ui.native.menu.file} → {ui.native.menu.exportForWeb}** (**Cmd+E** / **Ctrl+E**). Les deux ouvrent la même fenêtre. NovelWorks crée une version de votre jeu qui se joue dans n’importe quel navigateur web, sur ordinateur et sur téléphone : **un dossier et un .zip** prêts à partager ou à téléverser. La commande a besoin d’un projet ouvert et n’est pas disponible pendant que vous jouez.
 
-Dans la **démo**, vous pouvez exporter les jeux de 5 scènes ou moins qui restent dans les [limites de la démo](/novelworks-docs/fr/reference/licenses-and-editions/) : voir [La démo gratuite](/novelworks-docs/fr/getting-started/demo-edition/). Dans la version complète, NovelWorks vous demande de l’[activer](/novelworks-docs/fr/getting-started/install-and-activate/) à chaque export, tant que vous ne l’avez pas fait.
+Dans la **démo**, vous pouvez exporter les jeux de 5 scènes ou moins qui restent dans les [limites de la démo](/novelworks-docs/fr/reference/licenses-and-editions/) : voir [La démo gratuite](/novelworks-docs/fr/getting-started/demo-edition/). Dans la version complète itch.io, NovelWorks vous demande de l’[activer](/novelworks-docs/fr/getting-started/install-and-activate/) à chaque export, tant que vous ne l’avez pas fait. La version Steam ne le demande jamais.
 
 ## Les étapes
 
@@ -21,6 +21,8 @@ Dans la **démo**, vous pouvez exporter les jeux de 5 scènes ou moins qui reste
 
 Si certaines images sont introuvables dans le dossier assets de votre projet, la fenêtre les liste (« N images sont introuvables… et n’ont pas pu être incluses »). L’export réussit quand même.
 
+Seuls les fichiers qui sont vraiment dans le dossier `assets` de votre projet sont exportés. Un fichier qui n’est qu’un lien vers un fichier situé ailleurs sur votre ordinateur (un lien symbolique) compte comme introuvable. C’est vrai pour les images, les vidéos et les sons.
+
 La fenêtre vous indique aussi la **taille de jeu recommandée** (la résolution de votre projet), et vous invite à vérifier le jeu dans des navigateurs d’ordinateur et de mobile.
 
 ## Ce que vous obtenez
@@ -32,7 +34,12 @@ NovelWorks crée, dans le dossier que vous avez choisi :
 
 Les images, vidéos et sons sont copiés tels quels, sans redimensionnement ni conversion. Les expressions et les avatars d’un personnage sont tous inclus quand le personnage apparaît ou parle. Les pièces de la garde-robe ne sont incluses que si une tenue les porte.
 
-Si un dossier d’export du même nom existe déjà et qu’il s’agit d’un export précédent, il est remplacé. Si c’est autre chose, NovelWorks refuse et vous demande de choisir un autre dossier : il n’écrase donc jamais vos fichiers.
+Le nouvel export est d’abord créé à côté du précédent, dans un dossier temporaire. L’export précédent n’est remplacé qu’une fois le nouveau terminé : un export raté ne vous laisse donc jamais sans jeu jouable.
+
+Si un dossier du même nom est déjà là :
+
+- un export précédent de **ce même jeu** est remplacé ;
+- un dossier qui n’est pas un export, l’export d’**un autre jeu portant le même titre**, ou un export où **vous avez ajouté des fichiers** à côté de `index.html`, n’est jamais remplacé. NovelWorks refuse et vous demande de choisir un autre dossier : rien n’est perdu. (Les fichiers que votre ordinateur ajoute tout seul, comme `.DS_Store` ou `Thumbs.db`, ne comptent pas.)
 
 ### Vidéos et sons
 
@@ -64,7 +71,8 @@ Vos données d’écriture privées sont effacées avant l’export : les **note
 | NovelWorks n’a pas le droit d’enregistrer dans ce dossier. | Choisissez un autre dossier, par exemple Documents ou Bureau. |
 | Le disque est plein. | Libérez de la place, ou choisissez un dossier sur un autre disque. |
 | Ce dossier n’existe plus. | Choisissez un autre dossier. |
-| Un dossier nommé « … » est déjà présent et ne provient pas d’un export précédent. | Choisissez un autre dossier. |
+| Un dossier nommé « … » est déjà présent et ne provient pas d’un export précédent. Choisissez un autre dossier. | Choisissez un autre dossier. |
+| Un dossier nommé « … » est déjà présent avec un autre jeu ou des fichiers que vous avez ajoutés. Choisissez un autre dossier pour ne rien perdre. | Choisissez un autre dossier, ou sortez vos propres fichiers du dossier d’export. |
 | Activez NovelWorks pour exporter des jeux. | Ouvrez **{ui.native.role.help} → {ui.native.menu.activateNovelWorks}** |
 | La démo exporte des jeux de 5 scènes au plus, et votre projet en compte N. | Dans la démo seulement. Supprimez des scènes, ou procurez-vous la version complète. |
 | Ce projet dépasse ce que la démo peut exporter : … | Dans la démo seulement. Retirez ce que le message liste, ou procurez-vous la version complète. |
@@ -72,4 +80,4 @@ Vos données d’écriture privées sont effacées avant l’export : les **note
 
 ## Publier
 
-Pour mettre votre jeu en ligne, voir [Publier sur itch.io](/novelworks-docs/fr/publish/itch-io/), ou utilisez n’importe quel hébergeur web qui sert des jeux HTML.
+Pour mettre votre jeu en ligne, voir [Publier sur itch.io](/novelworks-docs/fr/publish/itch-io/), ou utilisez n’importe quel hébergeur web qui sert des jeux HTML. Dans la version Steam, vous pouvez aussi partager votre histoire sur le Steam Workshop : voir [Publier sur le Steam Workshop](/novelworks-docs/fr/publish/steam-workshop/).

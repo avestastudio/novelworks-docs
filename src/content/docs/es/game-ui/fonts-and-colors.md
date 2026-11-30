@@ -1,6 +1,6 @@
 ---
 title: Fuentes y colores
-description: La fuente, el color del texto, el color principal y el estilo de botón que usan todas las pantallas.
+description: La fuente, el color del texto, el color principal, el estilo de botón y el aspecto con imágenes que usan todas las pantallas.
 ---
 
 **{ui.gameUI.fontsColors}** reúne lo que comparten todas las pantallas. Cada una de las demás puede cambiar una parte.
@@ -38,6 +38,16 @@ Los jugadores que activan la fuente adaptada a la dislexia en las opciones del j
 - **{ui.gameUIInspector.buttonStyle}**: **{ui.gameUIInspector.pill}** (totalmente redondeado, el valor por defecto), **{ui.gameUIInspector.rounded}** (esquinas suaves), **{ui.gameUIInspector.square}** (esquinas afiladas) o **{ui.gameUIInspector.text}** (sin caja, solo las palabras). Se «usa en todos los menús y elecciones, salvo que una pantalla elija el suyo».
 
 No hay un color de fondo global: los fondos se definen en cada pantalla.
+
+## Aspecto con imágenes
+
+**{ui.gameUIInspector.skinTitle}**: tus propias imágenes para botones y marcos, en lugar de colores lisos. Todas las pantallas las usan, salvo las que tienen las suyas.
+
+- **{ui.gameUIInspector.skinButton}**, con un **{ui.gameUIInspector.skinButtonHover}** opcional.
+- **{ui.gameUIInspector.skinPanel}**: «{tx.gameUIInspector.skinPanelHelp}»
+- **{ui.gameUIInspector.skinKeepCorners}** (activado por defecto) y **{ui.gameUIInspector.skinCornerSize}**, para que las imágenes nunca se vean aplastadas.
+
+Sin imagen, los botones y los marcos usan los colores y el estilo de botón de arriba. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 
 ## La vista previa
 

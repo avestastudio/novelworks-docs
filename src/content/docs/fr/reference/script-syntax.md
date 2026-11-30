@@ -34,6 +34,7 @@ Les majuscules, les accents et les espaces en trop n’ont pas d’importance qu
 | Opens the map | `map` | `carte` | `mapa` | `mapa` | `地图` | `карта` | `マップ` |
 | An ending | `end` | `fin` | `fin` | `fim` | `结局` | `конец` | `終わり` |
 | An exploration moment | `exploration` | `exploration` | `exploración` | `exploração` | `探索` | `исследование` | `探索` |
+| A cinematic moment | `cinematic` | `cinématique` | `cinemática` | `cinemática` | `过场动画` | `видеоролик` | `ムービー` |
 | Yes (value of a Fact) | `true` | `vrai` | `verdadero` | `verdadeiro` | `真` | `да` | `真` |
 | No (value of a Fact) | `false` | `faux` | `falso` | `falso` | `假` | `ложь` | `偽` |
 <!-- script-kw:end -->

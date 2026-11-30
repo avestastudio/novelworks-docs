@@ -1,6 +1,6 @@
 ---
 title: 字体和颜色
-description: 所有画面共用的字体、文字颜色、主色和按钮样式。
+description: 所有画面共用的字体、文字颜色、主色、按钮样式和图片皮肤。
 ---
 
 {ui.gameUI.fontsColors} 保存所有画面共用的内容。其他每个画面都可以改掉其中一部分。
@@ -38,6 +38,16 @@ description: 所有画面共用的字体、文字颜色、主色和按钮样式�
 - {ui.gameUIInspector.buttonStyle}：{ui.gameUIInspector.pill}（完全圆角，默认）、{ui.gameUIInspector.rounded}（柔和的转角）、{ui.gameUIInspector.square}（尖角）或 {ui.gameUIInspector.text}（没有方框，只有文字）。除非某个画面自己选了样式，否则每个菜单和选择都会使用它。
 
 没有全局的背景颜色：背景是按画面分别设置的。
+
+## 图片皮肤
+
+{ui.gameUIInspector.skinTitle}：用你自己的图片代替纯色，做按钮和边框。所有画面都会使用它们，除非某个画面有自己的图片。
+
+- {ui.gameUIInspector.skinButton}，还可以加一张可选的 {ui.gameUIInspector.skinButtonHover}。
+- {ui.gameUIInspector.skinPanel}：“{tx.gameUIInspector.skinPanelHelp}”
+- {ui.gameUIInspector.skinKeepCorners}（默认打开）和 {ui.gameUIInspector.skinCornerSize}，让图片永远不会被压扁。
+
+没有图片时，按钮和边框使用上面的颜色和按钮样式。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 
 ## 预览
 

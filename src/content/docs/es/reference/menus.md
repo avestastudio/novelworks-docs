@@ -57,6 +57,15 @@ Minimizar, Zoom y Traer todo al frente en Mac; Minimizar y Cerrar en Windows.
 | {ui.native.menu.reportABug} | Abre el formulario de contacto. Mira [Informar de un error](/novelworks-docs/es/reference/report-a-bug/). |
 | Acerca de Novelworks | Solo en Windows: la ventana Acerca de. |
 
+## El menú Publicar (barra superior)
+
+Este menú no está en la barra de menús: se abre desde el botón **{ui.workshop.menu.button}** de la barra superior del editor, junto a **{ui.topBar.play}**.
+
+| Elemento | Qué hace |
+|---|---|
+| {ui.workshop.menu.publish} | Solo en las versiones de Steam (versión completa y demo). Publica tu historia en el Steam Workshop. Una vez publicada, el elemento dice {ui.workshop.menu.update}. En la demo de Steam, indica que publicar está en la versión completa. Mira [Publicar en el Steam Workshop](/novelworks-docs/es/publish/steam-workshop/). |
+| {ui.topBar.exportZip} | Lo mismo que {ui.native.menu.file} → {ui.native.menu.exportForWeb}. Mira [Exportación web](/novelworks-docs/es/publish/web-export/). |
+
 ## Menús de la pantalla de proyectos
 
 En la pantalla de proyectos, solo funcionan los comandos de menú de nuevo proyecto, abrir proyecto, Acerca de, atajos y Deshacer/Rehacer (para el campo de nombre).

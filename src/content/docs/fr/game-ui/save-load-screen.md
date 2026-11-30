@@ -16,6 +16,9 @@ Sous **{ui.gameUIInspector.screen}** :
 Sous **{ui.gameUIInspector.slots}** :
 
 - **{ui.gameUIInspector.slotColor}** : la couleur de la tuile de chaque emplacement (« {tx.gameUIInspector.sameAsTheDialogueBox} » par défaut).
+- **{ui.gameUIInspector.skinChoiceFrame}** : une image pour les tuiles des emplacements au lieu de leur couleur : l’image de cadre choisie dans {ui.gameUI.fontsColors} (par défaut), une image pour cet écran seulement, ou la couleur seule. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
+
+L’écran a aussi un choix **{ui.gameUIInspector.skinChoiceButtons}** pour ses boutons, et une **{ui.gameUIInspector.skinBackground}** facultative qui couvre tout l’écran, par-dessus la couleur de fond.
 
 ## Ce que les joueurs obtiennent
 

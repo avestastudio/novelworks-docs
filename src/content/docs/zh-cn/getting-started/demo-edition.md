@@ -9,7 +9,7 @@ description: NovelWorks 演示版能做什么、不能做什么，以及它与�
 
 在演示版里，**只要场景不超过 5 个**并且不超出下面的限制，你就可以导出游戏。统计的场景就是{ui.leftPanel.scenes}标签页里列出的那些。（地图工作区自带的隐藏场景不计算在内。）
 
-如果你的项目超出了这些限制，文件菜单里的{ui.native.menu.exportForWeb}会打开一个标题为{ui.demoExportDialog.exportYourGame}的窗口。它会说明哪里超出了限制：场景数量，以及其他超出演示版的内容。它提供两个按钮：
+如果你的项目超出了这些限制，文件菜单里的{ui.native.menu.exportForWeb}，或者顶栏 {ui.workshop.menu.button} 菜单里的 {ui.topBar.exportZip}，都会打开一个标题为{ui.demoExportDialog.exportYourGame}的窗口。它会说明哪里超出了限制：场景数量，以及其他超出演示版的内容。它提供两个按钮：
 
 - {ui.demoExportDialog.getTheFullVersion}会打开 NovelWorks 页面，你可以在那里获取完整版。在 Steam 演示版中，这个按钮是{ui.demoLimit.wishlist}。
 - {ui.demoExportDialog.notNow}会关闭窗口。
@@ -43,6 +43,16 @@ description: NovelWorks 演示版能做什么、不能做什么，以及它与�
 - 游戏运行时，角落里会一直显示一个小小的 **NovelWorks Demo** 标志。
 
 你的项目文件本身不会有任何变化，用完整版导出的游戏则没有这两种标记。
+
+## 演示版中的 Steam 创意工坊
+
+Steam 让每个游戏的创意工坊只属于这个游戏，而演示版在 Steam 上是一个单独的应用。所以创意工坊在 Steam 完整版里：
+
+- 在 Steam 演示版中，{ui.workshop.menu.button} 菜单里的 {ui.workshop.menu.publish} 会打开一个标题为 {ui.workshop.demo.title} 的窗口，里面有 {ui.demoLimit.continue} 和 {ui.demoLimit.wishlist}。
+- 项目界面的 {ui.library.title} 会显示 {ui.library.demo.title}，并带有 {ui.demoLimit.wishlist}。
+- itch.io 演示版既没有创意工坊这一项，也没有资料库。
+
+请看[发布到 Steam 创意工坊](/novelworks-docs/zh-cn/publish/steam-workshop/)和[资料库、发现和我的发布](/novelworks-docs/zh-cn/publish/workshop-library/)。
 
 ## 演示版和完整版一起用
 

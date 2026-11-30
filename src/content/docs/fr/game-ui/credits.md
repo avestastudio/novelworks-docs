@@ -31,7 +31,7 @@ Vous pouvez avoir jusqu’à 30 lignes. Les flèches changent leur ordre, et une
 
 ## L’apparence
 
-Vous pouvez régler {ui.gameUIInspector.backgroundColor}, {ui.gameUIInspector.textColor} et {ui.gameUIInspector.buttonStyle}. {ui.gameUIInspector.resetToDefault} réinitialise toute la page, pas seulement l’apparence : vos lignes sont supprimées et les crédits sont désactivés. NovelWorks demande d’abord, et {ui.topBar.undo} les ramène.
+Vous pouvez régler {ui.gameUIInspector.backgroundColor}, {ui.gameUIInspector.textColor} et {ui.gameUIInspector.buttonStyle}. Cet écran a aussi un choix {ui.gameUIInspector.skinChoiceButtons} (par défaut, l’image de bouton choisie dans {ui.gameUI.fontsColors}, s’il y en a une) et une {ui.gameUIInspector.skinBackground} facultative qui couvre tout l’écran. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/). {ui.gameUIInspector.resetToDefault} réinitialise toute la page, pas seulement l’apparence : vos lignes sont supprimées et les crédits sont désactivés. NovelWorks demande d’abord, et {ui.topBar.undo} les ramène.
 
 ## Dans le jeu
 

@@ -10,6 +10,8 @@ O **{ui.gameUI.pauseMenu}** “abre com o botão direito do mouse ou com Esc”.
 - **{ui.gameUIInspector.buttonStyle}**: “{tx.gameUIInspector.sameAsFontsColors}” por padrão.
 - **{ui.gameUIInspector.panelColor}**: “{tx.gameUIInspector.sameAsTheDialogueBox}” por padrão.
 - **{ui.gameUIInspector.textColor}**: “{tx.gameUIInspector.sameAsTheTextColor}” por padrão.
+- **{ui.gameUIInspector.skinChoiceButtons}**: por padrão, a imagem de botão escolhida em {ui.gameUI.fontsColors}, se houver. Você pode dar a esta tela uma imagem própria, ou manter as cores dela. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
+- **{ui.gameUIInspector.skinChoiceFrame}**: a mesma escolha para o painel. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
 
 ## Os botões
 

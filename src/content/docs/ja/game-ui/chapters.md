@@ -37,6 +37,6 @@ description: チャプターの始まりになるシーンに印を付け、到�
 
 ![ゲームUIのチャプター画面。色の設定と、チャプター一覧のプレビューがあります。](/novelworks-docs/screenshots/game-ui-chapters.png)
 
-「{ui.gameUIInspector.backgroundColor}」、「{ui.gameUIInspector.textColor}」、「{ui.gameUIInspector.buttonStyle}」を設定できます。「{ui.gameUIInspector.resetToDefault}」で、この画面を元の状態に戻します。
+「{ui.gameUIInspector.backgroundColor}」、「{ui.gameUIInspector.textColor}」、「{ui.gameUIInspector.buttonStyle}」を設定できます。この画面には「{ui.gameUIInspector.skinChoiceButtons}」の選択もあります(初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います)。画面全体をおおう「{ui.gameUIInspector.skinBackground}」も任意で設定できます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。「{ui.gameUIInspector.resetToDefault}」で、この画面を元の状態に戻します。
 
 プレビューにはチャプターが表示されます。まだチャプターがないときは3つの例が表示され、最後の1つはロックされたままです。

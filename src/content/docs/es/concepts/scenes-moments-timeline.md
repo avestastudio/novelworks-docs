@@ -5,7 +5,7 @@ description: Cómo se organiza una historia en NovelWorks, de las escenas a los 
 
 ## Escenas y momentos
 
-Una historia es un conjunto de **escenas**, como capítulos. Una escena es una serie de **momentos**, como diapositivas, que se reproducen en orden. La mayoría de los momentos son una línea de diálogo, pero hay ocho tipos.
+Una historia es un conjunto de **escenas**, como capítulos. Una escena es una serie de **momentos**, como diapositivas, que se reproducen en orden. La mayoría de los momentos son una línea de diálogo, pero hay nueve tipos.
 
 ![Una escena como una fila de momentos: dos diálogos, una elección, un Si, un salto y un final.](/novelworks-docs/diagrams/moments-strip.svg)
 
@@ -19,8 +19,9 @@ Una historia es un conjunto de **escenas**, como capítulos. Una escena es una s
 | **{ui.moments.exploration}** | Sin cuadro de texto: el jugador hace clic en zonas de la imagen para mirar alrededor, cambiar variables o ir a otra escena. | Sí |
 | **{ui.moments.item}** | Da objetos al jugador o se los quita, con un breve aviso. | Solo el aviso |
 | **{ui.moments.showMap}** | Abre el mapa de inmediato. | Solo el mapa |
+| **{ui.moments.cinematic}** | Reproduce un vídeo a pantalla completa con su sonido, y luego la historia sigue sola. | Sí |
 
-**{ui.moments.item}** y **{ui.moments.showMap}** están en la lista solo cuando las funciones Inventario y Mapa están activadas. Consulta [Exploración](/novelworks-docs/es/features/exploration/), [Inventario](/novelworks-docs/es/features/inventory/) y [Mapa](/novelworks-docs/es/features/map/).
+**{ui.moments.item}** y **{ui.moments.showMap}** están en la lista solo cuando las funciones Inventario y Mapa están activadas. Consulta [Exploración](/novelworks-docs/es/features/exploration/), [Cinemáticas y personajes en vídeo](/novelworks-docs/es/writing/cinematics-and-video/), [Inventario](/novelworks-docs/es/features/inventory/) y [Mapa](/novelworks-docs/es/features/map/).
 
 Las escenas se enlazan entre sí **solo mediante momentos**: las opciones de una elección, los casos de un Si, un salto o las zonas de una exploración. Los momentos dentro de una escena siempre se reproducen uno tras otro.
 

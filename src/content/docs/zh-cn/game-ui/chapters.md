@@ -37,6 +37,6 @@ description: 标记开始一个章节的场景，让玩家重玩已经到达过�
 
 ![游戏界面中的章节画面，上面有颜色设置和章节列表的预览。](/novelworks-docs/screenshots/game-ui-chapters.png)
 
-你可以设置{ui.gameUIInspector.backgroundColor}、{ui.gameUIInspector.textColor}和{ui.gameUIInspector.buttonStyle}。{ui.gameUIInspector.resetToDefault}会把这个画面恢复原样。
+你可以设置{ui.gameUIInspector.backgroundColor}、{ui.gameUIInspector.textColor}和{ui.gameUIInspector.buttonStyle}。这个画面还有一个 {ui.gameUIInspector.skinChoiceButtons} 选项（默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片，如果有的话），以及一张可选的 {ui.gameUIInspector.skinBackground}，它会盖住整个画面。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。{ui.gameUIInspector.resetToDefault}会把这个画面恢复原样。
 
 预览会显示你的章节；如果你还没有章节，就显示三个示例，其中最后一个仍是锁定状态。

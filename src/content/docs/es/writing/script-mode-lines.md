@@ -112,6 +112,14 @@ exploration : 3 zones
 
 El modo Guion muestra un momento de exploración como una sola línea con el número de zonas. Aquí no puedes crear ni editar zonas: una exploración se edita en el inspector, y un momento conserva sus zonas y sus objetos decorativos cuando editas el resto del texto. Una línea `exploration` nueva empieza vacía. Mira [Exploración](/novelworks-docs/es/features/exploration/).
 
+## Momentos de cinemática
+
+```
+cinematic : Hallway, time passing
+```
+
+El modo Guion muestra un momento de cinemática como una sola línea con el nombre de su vídeo. Como una exploración, aquí no puedes cambiarlo: el vídeo y sus ajustes se editan en el inspector, y el momento los conserva cuando editas el resto del texto. Una línea `cinematic` nueva empieza sin vídeo. Mira [Cinemáticas y personajes en vídeo](/novelworks-docs/es/writing/cinematics-and-video/).
+
 ## Encabezados (texto de todo el juego)
 
 ```

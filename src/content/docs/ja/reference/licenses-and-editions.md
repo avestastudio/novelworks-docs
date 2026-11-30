@@ -14,8 +14,9 @@ NovelWorks のバージョン情報のウインドウには、こう書かれて
 | エディター全体、プレイモード、スクリプトモード、ゲームUI | 使える（下の制限あり） | 使える |
 | ウェブ向けの書き出し | 最大 5 シーンまで、かつ下の制限の範囲内。書き出したゲームにマークが入ります | 大きさの制限なし、マークなし |
 | ダウンロードキーが必要 | いいえ | はい。書き出しに必要（itch.io のフル版）。Steam 版には不要です。 |
+| Steam ワークショップ：公開、ライブラリ、見つける、自分の公開作品 | いいえ(Steam の体験版では、フル版の機能だと表示されます) | Steam 版のみ。Steam を起動している必要があります |
 
-[無料体験版](/novelworks-docs/ja/getting-started/demo-edition/)と[インストールと認証](/novelworks-docs/ja/getting-started/install-and-activate/)を参照してください。どちらのエディションも、同じプロジェクト形式を読み書きします。
+[無料体験版](/novelworks-docs/ja/getting-started/demo-edition/)と[インストールと認証](/novelworks-docs/ja/getting-started/install-and-activate/)を参照してください。どちらのエディションも、同じプロジェクト形式を読み書きします。ワークショップについては、[Steam ワークショップで公開する](/novelworks-docs/ja/publish/steam-workshop/)を参照してください。
 
 ## 体験版の制限
 

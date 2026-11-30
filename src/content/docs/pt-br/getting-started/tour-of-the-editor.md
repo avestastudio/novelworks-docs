@@ -15,16 +15,18 @@ Da esquerda para a direita:
 - **A seta de voltar** leva de volta à [tela de projetos](/novelworks-docs/pt-br/getting-started/projects-screen/). Se houver alterações não salvas, ela pergunta se você quer salvá-las antes.
 - **O título do projeto** (ou “{tx.topBar.untitledProject}”). Clique nele para mostrar as configurações do projeto no inspetor (veja [Configurações do editor e do projeto](/novelworks-docs/pt-br/getting-started/editor-settings/)).
 - **O indicador de salvamento**: {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} ou {ui.topBar.saved}.
-- **Três modos**:
+- **Quatro modos**:
   - **{ui.topBar.story}**: cenas, momentos e personagens. É aqui que você escreve.
   - **{ui.topBar.storyMap}**: todas as cenas do seu jogo e como escolhas, condições e saltos as ligam.
+  - {ui.topBar.world}: tudo o que você sabe sobre o mundo do seu jogo (fichas de personagens, relações, lugares, o que aconteceu antes, ideias). Ele nunca é exportado. Veja [O Universo](/novelworks-docs/pt-br/writing/universe/).
   - **{ui.topBar.gameUI}**: a aparência do seu jogo (tela de título, caixa de diálogo, menus).
 - As setas **{ui.topBar.undo}** e **{ui.topBar.redo}**.
 - **{ui.topBar.save}**.
 - **{ui.topBar.playFromHere}** joga a partir do momento selecionado. No espaço de trabalho do Mapa, ele vira **{ui.topBar.testMap}**.
+- {ui.workshop.menu.button} abre um pequeno menu. Nas versões Steam (versão completa e demo), ele começa com {ui.workshop.menu.publish} ({ui.workshop.menu.update} depois que a história é publicada; veja [Publicar no Steam Workshop](/novelworks-docs/pt-br/publish/steam-workshop/)). Depois vem {ui.topBar.exportZip}, em todas as versões (veja [Exportação para web](/novelworks-docs/pt-br/publish/web-export/)).
 - **{ui.topBar.play}** joga a partir da tela de título.
 
-Em uma janela estreita, os nomes dos modos e o texto “{tx.leftPanel.playFromHere}” encolhem e viram ícones.
+Em uma janela estreita, os nomes dos modos e os textos “{tx.leftPanel.playFromHere}” e “{tx.workshop.menu.button}” encolhem e viram ícones. Aponte para um ícone para ver o que ele faz.
 
 ## O painel esquerdo
 

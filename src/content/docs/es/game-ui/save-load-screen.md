@@ -16,6 +16,9 @@ En **{ui.gameUIInspector.screen}**:
 En **{ui.gameUIInspector.slots}**:
 
 - **{ui.gameUIInspector.slotColor}**: el color de cada casilla de ranura («{tx.gameUIInspector.sameAsTheDialogueBox}» por defecto).
+- **{ui.gameUIInspector.skinChoiceFrame}**: una imagen para las casillas de ranura en lugar de su color: la imagen de marco elegida en {ui.gameUI.fontsColors} (por defecto), una imagen solo para esta pantalla, o solo el color. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
+
+La pantalla también tiene una opción **{ui.gameUIInspector.skinChoiceButtons}** para sus botones, y una **{ui.gameUIInspector.skinBackground}** opcional que cubre toda la pantalla, por encima del color de fondo.
 
 ## Qué obtienen los jugadores
 

@@ -8,7 +8,8 @@ description: Экран, который показывается, когда и�
 ## Что можно изменить
 
 - **{ui.gameUIInspector.text}**: заголовок, написанный крупными буквами. По умолчанию это «Конец». Если вы его сотрёте, заголовок не показывается.
-- **{ui.gameUIInspector.backgroundColor}**: простой цвет, по умолчанию чёрный. Картинку выбрать нельзя.
+- **{ui.gameUIInspector.backgroundColor}**: простой цвет, по умолчанию чёрный.
+- **{ui.gameUIInspector.skinBackground}**: необязательно. Она закрывает весь экран поверх цвета фона. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 - **{ui.gameUIInspector.textColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheTextColor}».
 
 Под заголовком игра показывает «{tx.game.returnToTitle}». Этот текст изменить нельзя, а щелчок возвращает игрока на титульный экран.

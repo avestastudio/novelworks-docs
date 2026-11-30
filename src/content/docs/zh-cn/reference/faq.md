@@ -13,6 +13,8 @@ description: 对大家最常问的问题的快速解答。
 
 **我能用演示版做一个完整的游戏吗？** 你可以在编辑器里试用并试玩所有内容，但演示版对某些内容有限制，比如角色和声音的数量，而且只能导出 5 个场景或更少的游戏。见[免费演示版](/novelworks-docs/zh-cn/getting-started/demo-edition/)和[许可证与版本](/novelworks-docs/zh-cn/reference/licenses-and-editions/)。
 
+**我能在 Steam Deck 上使用 NovelWorks 吗？** 可以，用 Steam 版：每个画面都能完整显示，你点一下文本框，Steam 的屏幕键盘就会弹出来。见[Steam Deck](/novelworks-docs/zh-cn/getting-started/steam-deck/)。
+
 ## 你的作品
 
 **我的项目在哪里？** 在你创建它时选择的文件夹里。项目设置会在“{tx.projectSettings.savedIn}”下显示它。要复制项目，请复制整个文件夹。
@@ -34,6 +36,8 @@ description: 对大家最常问的问题的快速解答。
 **我可以添加音乐、音效或配音吗？** 可以：导入 MP3、OGG 或 WAV 文件。见[声音和音乐](/novelworks-docs/zh-cn/writing/sound/)。
 
 **背景可以动吗？** 可以：动态 GIF 和 WebP 图片，以及 MP4 或 WebM 视频（循环播放，没有声音）。见[氛围与动态背景](/novelworks-docs/zh-cn/writing/ambience-and-animated-backgrounds/)。
+
+**我可以在哪里记下角色的秘密和关于世界的笔记？** 在 {ui.topBar.world} 模式里。玩家永远看不到它：它不会被导出。见[世界观](/novelworks-docs/zh-cn/writing/universe/)。
 
 **我的角色可以换衣服吗？** 可以。见[服装](/novelworks-docs/zh-cn/writing/outfits/)。
 

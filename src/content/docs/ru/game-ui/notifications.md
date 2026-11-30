@@ -10,6 +10,7 @@ description: "Короткие сообщения вроде «Вы получи
 - **{ui.gameUIInspector.position}**: вверху (по умолчанию), по центру или внизу.
 - **{ui.gameUIInspector.backgroundColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheDialogueBox}».
 - **{ui.gameUIInspector.textColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheTextColor}».
+- **{ui.gameUIInspector.skinChoiceFrame}**: по умолчанию картинка рамки, заданная в «{ui.gameUI.fontsColors}», если она есть. Можно дать уведомлениям свою картинку или оставить их цвета. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 - **{ui.gameUIInspector.shownFor}**: как долго «Вы получили: …» и «Вы потеряли: …» остаются на экране, от 1 до 10 секунд (по умолчанию 2,5).
 
 ## Что в них написано

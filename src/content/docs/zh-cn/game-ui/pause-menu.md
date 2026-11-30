@@ -10,6 +10,8 @@ description: 玩家在游戏中用鼠标右键或 Esc 打开的菜单。
 - {ui.gameUIInspector.buttonStyle}：默认是“{tx.gameUIInspector.sameAsFontsColors}”。
 - {ui.gameUIInspector.panelColor}：默认是“{tx.gameUIInspector.sameAsTheDialogueBox}”。
 - {ui.gameUIInspector.textColor}：默认是“{tx.gameUIInspector.sameAsTheTextColor}”。
+- {ui.gameUIInspector.skinChoiceButtons}：默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片（如果有的话）。你可以给这个画面单独设置一张图片，或者保留它的颜色。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
+- {ui.gameUIInspector.skinChoiceFrame}：面板也有同样的选项。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 
 ## 按钮
 

@@ -25,7 +25,7 @@ description: Предупредите игроков о чувствительн
 
 ## Внешний вид
 
-В разделе **{ui.gameUIInspector.screen}**: **{ui.gameUIInspector.backgroundColor}** (по умолчанию как у титульного экрана), **{ui.gameUIInspector.textColor}** и **{ui.gameUIInspector.buttonStyle}**.
+В разделе **{ui.gameUIInspector.screen}**: **{ui.gameUIInspector.backgroundColor}** (по умолчанию как у титульного экрана), **{ui.gameUIInspector.textColor}** и **{ui.gameUIInspector.buttonStyle}**. У этого экрана также есть выбор «{ui.gameUIInspector.skinChoiceButtons}» (по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть) и необязательная «{ui.gameUIInspector.skinBackground}», которая закрывает весь экран. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 
 ## Что делают игроки
 

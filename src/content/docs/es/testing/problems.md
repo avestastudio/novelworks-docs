@@ -88,6 +88,13 @@ Recuerda que el juego se salta un Si… con una condición rota. Mira [Condicion
 | Los jugadores nunca podrán abrir el mapa: el juego no tiene escena inicial. | Define una escena inicial. |
 | Los jugadores nunca podrán abrir el mapa: el botón Mapa está desactivado / esperando un momento «{tx.moments.showMap}», y no se puede llegar a ningún momento «{tx.moments.showMap}». Añade uno, o haz que el mapa esté siempre disponible. | Añade un momento «{tx.moments.showMap}», o cambia la disponibilidad del mapa. |
 
+## Cinemática
+
+| Aviso | Qué hacer |
+|---|---|
+| {tx.shared.problems.pickCinematicVideo} | Elige un vídeo. Mientras tanto, el juego se salta este momento. |
+| {tx.shared.problems.cinematicVideoDeleted} | Elige otro vídeo. Mira [Cinemáticas y personajes en vídeo](/novelworks-docs/es/writing/cinematics-and-video/). |
+
 ## Juego entero (ventana de exportación)
 
 | Aviso | Qué hacer |

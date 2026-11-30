@@ -112,6 +112,14 @@ exploration : 3 zones
 
 O modo Roteiro mostra um momento de exploração como uma linha com o número de zonas. Você não pode criar nem editar zonas aqui: uma exploração se edita no inspetor, e um momento mantém suas zonas e objetos quando você edita o resto do texto. Uma nova linha `exploration` começa vazia. Veja [Exploração](/novelworks-docs/pt-br/features/exploration/).
 
+## Momentos de cinemática
+
+```
+cinematic : Hallway, time passing
+```
+
+O modo Roteiro mostra um momento de cinemática como uma linha com o nome do vídeo dele. Como em uma exploração, você não pode mudá-lo aqui: o vídeo e as configurações dele se editam no inspetor, e o momento os mantém quando você edita o resto do texto. Uma nova linha `cinematic` começa sem vídeo. Veja [Cinemáticas e personagens em vídeo](/novelworks-docs/pt-br/writing/cinematics-and-video/).
+
 ## Títulos (texto do jogo inteiro)
 
 ```

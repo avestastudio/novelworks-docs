@@ -12,6 +12,8 @@ description: Список реплик, которые игрок уже про�
 - **{ui.gameUIInspector.backgroundColor}**: по умолчанию цвет фона титульного экрана, слегка прозрачный, так что история слабо просвечивает.
 - **{ui.gameUIInspector.textColor}**: по умолчанию «{tx.gameUIInspector.sameAsTheTextColor}».
 - **{ui.gameUIInspector.buttonStyle}**: стиль кнопки «Назад».
+- **{ui.gameUIInspector.skinChoiceButtons}**: по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть. Можно дать этому экрану свою картинку или оставить его цвета. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
+- **{ui.gameUIInspector.skinBackground}**: необязательно. Она закрывает весь экран поверх цвета фона. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 
 ## Как этим пользуются игроки
 

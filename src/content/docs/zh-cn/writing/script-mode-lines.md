@@ -112,6 +112,14 @@ exploration : 3 zones
 
 剧本模式把探索片段显示为一行，带有区域数量。你不能在这里创建或编辑区域：探索要在检查器中编辑，而且你编辑其余文字时，片段会保留它的区域和道具。新写的 `exploration` 行一开始是空的。请看[探索](/novelworks-docs/zh-cn/features/exploration/)。
 
+## 过场动画片段
+
+```
+cinematic : Hallway, time passing
+```
+
+剧本模式把过场动画片段显示为一行，带有它的视频名称。和探索一样，你不能在这里修改它：视频和它的设置要在检查器中编辑，你编辑其余文字时，片段会保留它们。新写的 `cinematic` 行一开始没有视频。请看[过场动画和视频角色](/novelworks-docs/zh-cn/writing/cinematics-and-video/)。
+
 ## 标题（整个游戏的文字）
 
 ```

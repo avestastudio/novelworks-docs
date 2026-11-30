@@ -16,6 +16,9 @@ description: "セーブ画面とロード画面です。スロット、すばや
 「{ui.gameUIInspector.slots}」の下:
 
 - 「{ui.gameUIInspector.slotColor}」:各スロットのタイルの色です(初期設定は「{tx.gameUIInspector.sameAsTheDialogueBox}」)。
+- 「{ui.gameUIInspector.skinChoiceFrame}」:スロットのタイルに、色の代わりに画像を使います。「{ui.gameUI.fontsColors}」で選んだ枠の画像(初期設定)、この画面だけの画像、または色だけから選びます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
+
+この画面には、ボタン用の「{ui.gameUIInspector.skinChoiceButtons}」の選択もあります。背景色の上から画面全体をおおう「{ui.gameUIInspector.skinBackground}」も任意で設定できます。
 
 ## プレイヤーが使えるもの
 

@@ -15,16 +15,18 @@ description: Области окна NovelWorks и что делает кажд�
 - **Стрелка назад** возвращает на [экран проектов](/novelworks-docs/ru/getting-started/projects-screen/). Если есть несохранённые изменения, редактор сначала спросит, сохранить ли их.
 - Название проекта (или «{tx.topBar.untitledProject}»). Щёлкните его, чтобы показать настройки проекта в инспекторе (смотрите [Настройки редактора и проекта](/novelworks-docs/ru/getting-started/editor-settings/)).
 - **Индикатор сохранения**: «{ui.topBar.unsavedChanges}», «{ui.topBar.savedAuto}» или «{ui.topBar.saved}».
-- **Три режима**:
+- **Четыре режима**:
   - «{ui.topBar.story}»: сцены, моменты и персонажи. Здесь вы пишете.
   - «{ui.topBar.storyMap}»: все сцены вашей игры и то, как их связывают выборы, условия и переходы.
+  - «{ui.topBar.world}»: всё, что вы знаете о мире своей игры (анкеты персонажей, отношения, места, предыстория, идеи). Он никогда не экспортируется. Смотрите [Вселенная](/novelworks-docs/ru/writing/universe/).
   - «{ui.topBar.gameUI}»: внешний вид игры (титульный экран, текстовое окно, меню).
 - Стрелки «{ui.topBar.undo}» и «{ui.topBar.redo}».
 - Кнопка «{ui.topBar.save}».
 - Кнопка «{ui.topBar.playFromHere}» запускает игру с выбранного момента. В рабочей области карты она превращается в «{ui.topBar.testMap}».
+- Кнопка «{ui.workshop.menu.button}» открывает небольшое меню. В версиях для Steam (полной и демо) первым идёт пункт «{ui.workshop.menu.publish}» («{ui.workshop.menu.update}», когда история уже опубликована; смотрите [Публикация в Steam Workshop](/novelworks-docs/ru/publish/steam-workshop/)). Затем идёт «{ui.topBar.exportZip}», во всех версиях (смотрите [Веб-экспорт](/novelworks-docs/ru/publish/web-export/)).
 - Кнопка «{ui.topBar.play}» запускает игру с титульного экрана.
 
-В узком окне названия режимов и подпись «{tx.leftPanel.playFromHere}» сворачиваются в значки.
+В узком окне названия режимов и подписи «{tx.leftPanel.playFromHere}» и «{tx.workshop.menu.button}» сворачиваются в значки. Наведите указатель на значок, чтобы увидеть, что он делает.
 
 ## Левая панель
 

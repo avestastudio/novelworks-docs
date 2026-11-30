@@ -16,6 +16,9 @@ Em **{ui.gameUIInspector.screen}**:
 Em **{ui.gameUIInspector.slots}**:
 
 - **{ui.gameUIInspector.slotColor}**: a cor de cada bloco de espaço (“{tx.gameUIInspector.sameAsTheDialogueBox}” por padrão).
+- **{ui.gameUIInspector.skinChoiceFrame}**: uma imagem para os blocos de espaço em vez da cor deles: a imagem de moldura escolhida em {ui.gameUI.fontsColors} (o padrão), uma imagem só para esta tela, ou só a cor. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
+
+A tela também tem uma escolha **{ui.gameUIInspector.skinChoiceButtons}** para os botões, e uma **{ui.gameUIInspector.skinBackground}** opcional, que cobre a tela inteira, por cima da cor de fundo.
 
 ## O que os jogadores têm
 

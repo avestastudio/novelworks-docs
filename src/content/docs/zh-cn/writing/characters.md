@@ -26,6 +26,12 @@ description: "创建角色，给他们设置表情和头像，并了解删除角
 - 点击图片来{ui.characterInspector.changeImage}。旧图片仍然保留在你的素材里。
 - 点击 X 来移除这个表情。如果有片段用到了它，NovelWorks 会告诉你它们将改用默认表情。如果你移除的是默认表情，剩下的第一个表情会成为默认表情。
 
+## 动态表情和视频表情
+
+表情可以动。使用动态 GIF、WebP 或 PNG，或者把一个装着编号 PNG 图片的文件夹变成一张动图：请看[动画：PNG 序列和 Live2D](/novelworks-docs/zh-cn/writing/animations/)。
+
+表情也可以是一段**透明背景的 WebM 视频**，例如导出成视频的 Live2D 动画。它在游戏里无声循环播放。MP4 不能用于角色，因为它无法保留透明背景。视频表情不能穿服装。请看[过场动画和视频角色](/novelworks-docs/zh-cn/writing/cinematics-and-video/)。
+
 ## 服装
 
 在{ui.outfits.heading}下，{ui.wardrobe.open}会打开衣橱，你可以在那里把服饰单品组合成服装。请看[服装](/novelworks-docs/zh-cn/writing/outfits/)。

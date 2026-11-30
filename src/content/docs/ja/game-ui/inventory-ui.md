@@ -20,6 +20,8 @@ description: インベントリのボタンとアイテムのパネルです。
 - 「{ui.gameUIInspector.panelColor}」:初期設定は「{tx.gameUIInspector.sameAsTheDialogueBox}」です(ボタンスタイルが「{tx.gameUIInspector.text}」のときは、ボタンに背景はありません)。
 - 「{ui.gameUIInspector.textColor}」:初期設定は「{tx.gameUIInspector.sameAsTheTextColor}」です。
 
+ボタンとパネルには、色の代わりに画像も使えます。「{ui.gameUIInspector.skinChoiceButtons}」と「{ui.gameUIInspector.skinChoiceFrame}」です。初期設定では、「{ui.gameUI.fontsColors}」で選んだ画像があれば、それを使います。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
+
 ## プレイヤーが使えるもの
 
 プレイヤーは、ボタン、ポーズメニュー、または **I** キーで開きます。ゲームの中央に表示されるパネルで、持っているアイテムがグリッドで並びます。画像と名前があり、積み重ねられるアイテムには「×3」のような個数が付きます。アイテムを選ぶと、その説明(説明がなければ名前)が表示されます。空のときは「まだ何もありません。」と表示されます。Esc、**I**、×ボタン、またはパネルの外のクリックで閉じます。開いている間、ストーリーは止まります。

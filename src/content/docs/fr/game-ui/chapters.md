@@ -37,6 +37,6 @@ Allez dans {ui.topBar.gameUI} et choisissez {ui.gameUI.chapters} dans la liste d
 
 ![L’écran Chapitres dans l’interface du jeu, avec ses couleurs et un aperçu de la liste des chapitres.](/novelworks-docs/screenshots/game-ui-chapters.png)
 
-Vous pouvez régler {ui.gameUIInspector.backgroundColor}, {ui.gameUIInspector.textColor} et {ui.gameUIInspector.buttonStyle}. {ui.gameUIInspector.resetToDefault} remet cet écran comme il était.
+Vous pouvez régler {ui.gameUIInspector.backgroundColor}, {ui.gameUIInspector.textColor} et {ui.gameUIInspector.buttonStyle}. Cet écran a aussi un choix {ui.gameUIInspector.skinChoiceButtons} (par défaut, l’image de bouton choisie dans {ui.gameUI.fontsColors}, s’il y en a une) et une {ui.gameUIInspector.skinBackground} facultative qui couvre tout l’écran. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/). {ui.gameUIInspector.resetToDefault} remet cet écran comme il était.
 
 L’aperçu montre vos chapitres, ou trois exemples si vous n’en avez encore aucun, le dernier restant verrouillé.

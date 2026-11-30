@@ -8,6 +8,8 @@ description: ゲーム中に右クリックまたは Esc で開くメニュー�
 ## 変更できること
 
 - 「{ui.gameUIInspector.buttonStyle}」:初期設定は「{tx.gameUIInspector.sameAsFontsColors}」です。
+- 「{ui.gameUIInspector.skinChoiceButtons}」:初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います。この画面だけの画像にすることも、色のままにすることもできます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
+- 「{ui.gameUIInspector.skinChoiceFrame}」:パネルについての同じ選択です。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 - 「{ui.gameUIInspector.panelColor}」:初期設定は「{tx.gameUIInspector.sameAsTheDialogueBox}」です。
 - 「{ui.gameUIInspector.textColor}」:初期設定は「{tx.gameUIInspector.sameAsTheTextColor}」です。
 

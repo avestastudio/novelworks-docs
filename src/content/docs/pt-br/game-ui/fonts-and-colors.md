@@ -1,6 +1,6 @@
 ---
 title: Fontes e cores
-description: A fonte, a cor do texto, a cor principal e o estilo de botão que todas as telas usam.
+description: A fonte, a cor do texto, a cor principal, o estilo de botão e o visual com imagens que todas as telas usam.
 ---
 
 **{ui.gameUI.fontsColors}** reúne o que todas as telas compartilham. Cada uma das outras telas pode trocar uma parte disso.
@@ -38,6 +38,16 @@ Os jogadores que ativam a fonte adaptada para dislexia nas opções do jogador r
 - **{ui.gameUIInspector.buttonStyle}**: **{ui.gameUIInspector.pill}** (totalmente arredondado, o padrão), **{ui.gameUIInspector.rounded}** (cantos suaves), **{ui.gameUIInspector.square}** (cantos retos) ou **{ui.gameUIInspector.text}** (sem caixa, só as palavras). Ele é “usado por todos os menus e escolhas, a menos que uma tela escolha o seu próprio”.
 
 Não existe uma cor de fundo global: os fundos são definidos em cada tela.
+
+## Visual com imagens
+
+**{ui.gameUIInspector.skinTitle}**: suas próprias imagens para botões e molduras, em vez de cores lisas. Todas as telas as usam, a menos que uma tela tenha as suas.
+
+- **{ui.gameUIInspector.skinButton}**, com um **{ui.gameUIInspector.skinButtonHover}** opcional.
+- **{ui.gameUIInspector.skinPanel}**: “{tx.gameUIInspector.skinPanelHelp}”
+- **{ui.gameUIInspector.skinKeepCorners}** (ligado por padrão) e **{ui.gameUIInspector.skinCornerSize}**, para que as imagens nunca fiquem deformadas.
+
+Sem imagem, botões e molduras usam as cores e o estilo de botão acima. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
 
 ## A prévia
 

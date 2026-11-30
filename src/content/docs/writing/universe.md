@@ -89,7 +89,7 @@ In the panel of a link:
 
 ## Places
 
-The {ui.world.tabPlaces} tab has a card for each background you imported, made for you. You can also add a place that has no picture yet with {ui.world.addIdeaPlace}: its card says {ui.world.noBackgroundYet}.
+The {ui.world.tabPlaces} tab has a card for each background you imported: NovelWorks makes these cards by itself. You can also add a place that has no picture yet with {ui.world.addIdeaPlace}: its card says {ui.world.noBackgroundYet}.
 
 Click a card to open the place. You can write:
 

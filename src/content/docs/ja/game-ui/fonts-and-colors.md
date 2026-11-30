@@ -1,6 +1,6 @@
 ---
 title: フォントとカラー
-description: すべての画面で使うフォント、文字色、メインカラー、ボタンスタイルです。
+description: すべての画面で使うフォント、文字色、メインカラー、ボタンスタイル、画像スキンです。
 ---
 
 「{ui.gameUI.fontsColors}」では、すべての画面で共通の設定を行います。ほかの画面では、その一部を個別に上書きできます。
@@ -38,6 +38,16 @@ description: すべての画面で使うフォント、文字色、メインカ�
 - 「{ui.gameUIInspector.buttonStyle}」:「{ui.gameUIInspector.pill}」(完全に丸い形、初期設定)、「{ui.gameUIInspector.rounded}」(やわらかい角)、「{ui.gameUIInspector.square}」(とがった角)、「{ui.gameUIInspector.text}」(ボックスなし、文字だけ)から選びます。「すべてのメニューと選択肢で使われます(画面ごとに個別指定した場合を除く)。」
 
 全体の背景色はありません。背景は画面ごとに設定します。
+
+## 画像スキン
+
+「{ui.gameUIInspector.skinTitle}」:ボタンと枠に、単色の代わりに自分の画像を使います。専用の画像がある画面以外、すべての画面で使われます。
+
+- 「{ui.gameUIInspector.skinButton}」と、任意の「{ui.gameUIInspector.skinButtonHover}」。
+- 「{ui.gameUIInspector.skinPanel}」:「{tx.gameUIInspector.skinPanelHelp}」
+- 「{ui.gameUIInspector.skinKeepCorners}」(初期設定はオン)と「{ui.gameUIInspector.skinCornerSize}」。画像がつぶれて見えることはありません。
+
+画像がないとき、ボタンと枠は上の色とボタンスタイルを使います。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 
 ## プレビュー
 

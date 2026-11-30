@@ -31,7 +31,7 @@ Você pode ter até 30 linhas. As setas mudam a ordem delas, e uma linha deixada
 
 ## A aparência
 
-Você pode definir **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** e **{ui.gameUIInspector.buttonStyle}**. **{ui.gameUIInspector.resetToDefault}** redefine a página inteira, não só a aparência: as suas linhas são removidas e os créditos são desativados. O NovelWorks pergunta antes, e {ui.topBar.undo} traz tudo de volta.
+Você pode definir **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** e **{ui.gameUIInspector.buttonStyle}**. Esta tela também tem uma escolha **{ui.gameUIInspector.skinChoiceButtons}** (por padrão, a imagem de botão escolhida em {ui.gameUI.fontsColors}, se houver) e uma **{ui.gameUIInspector.skinBackground}** opcional, que cobre a tela inteira. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/). **{ui.gameUIInspector.resetToDefault}** redefine a página inteira, não só a aparência: as suas linhas são removidas e os créditos são desativados. O NovelWorks pergunta antes, e {ui.topBar.undo} traz tudo de volta.
 
 ## No jogo
 

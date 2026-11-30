@@ -57,6 +57,15 @@ NovelWorks использует обычные меню вашего компь�
 | {ui.native.menu.reportABug} | Открывает форму обратной связи. См. [Сообщить об ошибке](/novelworks-docs/ru/reference/report-a-bug/). |
 | О программе Novelworks | Только в Windows: окно «О программе». |
 
+## Меню «Опубликовать» (верхняя панель)
+
+Этого меню нет в строке меню: оно открывается кнопкой **{ui.workshop.menu.button}** на верхней панели редактора, рядом с **{ui.topBar.play}**.
+
+| Пункт | Что он делает |
+|---|---|
+| {ui.workshop.menu.publish} | Только в версиях для Steam (полной и демо). Публикует вашу историю в Steam Workshop. После публикации пункт называется «{ui.workshop.menu.update}». В демоверсии для Steam он сообщает, что публикация доступна в полной версии. См. [Публикация в Steam Workshop](/novelworks-docs/ru/publish/steam-workshop/). |
+| {ui.topBar.exportZip} | То же, что {ui.native.menu.file} → {ui.native.menu.exportForWeb}. См. [Веб-экспорт](/novelworks-docs/ru/publish/web-export/). |
+
 ## Меню экрана проектов
 
 На экране проектов работают только команды меню «новый проект», «открыть проект», About, сочетания клавиш и «Отменить»/«Повторить» (для поля названия).

@@ -15,16 +15,18 @@ De izquierda a derecha:
 - **La flecha atrás** vuelve a la [pantalla de proyectos](/novelworks-docs/es/getting-started/projects-screen/). Si tienes cambios sin guardar, pregunta antes si quieres guardarlos.
 - **El título del proyecto** (o «{tx.topBar.untitledProject}»). Haz clic para mostrar los ajustes del proyecto en el inspector (consulta [Ajustes del editor y del proyecto](/novelworks-docs/es/getting-started/editor-settings/)).
 - **El indicador de guardado**: {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} o {ui.topBar.saved}.
-- **Tres modos**:
+- **Cuatro modos**:
   - **{ui.topBar.story}**: escenas, momentos y personajes. Aquí es donde escribes.
   - **{ui.topBar.storyMap}**: todas las escenas de tu juego y cómo las unen las elecciones, las condiciones y los saltos.
+  - {ui.topBar.world}: todo lo que sabes sobre el mundo de tu juego (fichas de personajes, relaciones, lugares, lo que pasó antes, ideas). Nunca se exporta. Consulta [El Universo](/novelworks-docs/es/writing/universe/).
   - **{ui.topBar.gameUI}**: el aspecto de tu juego (pantalla de título, cuadro de diálogo, menús).
 - Las flechas **{ui.topBar.undo}** y **{ui.topBar.redo}**.
 - **{ui.topBar.save}**.
 - **{ui.topBar.playFromHere}** juega desde el momento seleccionado. En el espacio de trabajo del mapa pasa a ser **{ui.topBar.testMap}**.
+- {ui.workshop.menu.button} abre un pequeño menú. En las versiones de Steam (versión completa y demo), empieza con {ui.workshop.menu.publish} ({ui.workshop.menu.update} una vez publicada la historia; consulta [Publicar en el Steam Workshop](/novelworks-docs/es/publish/steam-workshop/)). Luego viene {ui.topBar.exportZip}, en todas las versiones (consulta [Exportación web](/novelworks-docs/es/publish/web-export/)).
 - **{ui.topBar.play}** juega desde la pantalla de título.
 
-En una ventana estrecha, los nombres de los modos y la etiqueta «{tx.leftPanel.playFromHere}» se reducen a iconos.
+En una ventana estrecha, los nombres de los modos y las etiquetas «{tx.leftPanel.playFromHere}» y «{tx.workshop.menu.button}» se reducen a iconos. Apunta a un icono para ver qué hace.
 
 ## El panel izquierdo
 

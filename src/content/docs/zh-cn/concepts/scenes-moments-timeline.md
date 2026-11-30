@@ -5,7 +5,7 @@ description: NovelWorks 如何组织一个故事，从场景到片段。
 
 ## 场景和片段
 
-一个故事由一组**场景**组成，就像章节。一个场景是一连串按顺序播放的**片段**，就像幻灯片。大多数片段是一句对话，但一共有八种。
+一个故事由一组**场景**组成，就像章节。一个场景是一连串按顺序播放的**片段**，就像幻灯片。大多数片段是一句对话，但一共有九种。
 
 ![以一排片段表示的场景：两句对话、一个选择、一个如果、一个跳转和一个结局。](/novelworks-docs/diagrams/moments-strip.svg)
 
@@ -19,8 +19,9 @@ description: NovelWorks 如何组织一个故事，从场景到片段。
 | {ui.moments.exploration} | 没有文本框：玩家点击图片上的区域来四处查看、改变变量或前往另一个场景。 | 能 |
 | {ui.moments.item} | 给玩家物品或收走物品，并显示一条简短的提示。 | 只能看到提示 |
 | {ui.moments.showMap} | 立刻打开地图。 | 只能看到地图 |
+| {ui.moments.cinematic} | 全屏播放一段带声音的视频，然后故事自动继续。 | 是 |
 
-只有在打开物品栏和地图功能时，{ui.moments.item}和{ui.moments.showMap}才会出现在列表里。请看[探索](/novelworks-docs/zh-cn/features/exploration/)、[物品栏](/novelworks-docs/zh-cn/features/inventory/)和[地图](/novelworks-docs/zh-cn/features/map/)。
+只有在打开物品栏和地图功能时，{ui.moments.item}和{ui.moments.showMap}才会出现在列表里。请看[探索](/novelworks-docs/zh-cn/features/exploration/)、[过场动画和视频角色](/novelworks-docs/zh-cn/writing/cinematics-and-video/)、[物品栏](/novelworks-docs/zh-cn/features/inventory/)和[地图](/novelworks-docs/zh-cn/features/map/)。
 
 场景之间**只通过片段**相互连接：选择的选项、如果的各种情况、跳转，或者探索的区域。一个场景里的片段总是一个接一个地播放。
 

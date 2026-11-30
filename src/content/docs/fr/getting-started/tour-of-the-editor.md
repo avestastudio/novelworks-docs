@@ -15,16 +15,18 @@ De gauche à droite :
 - **La flèche de retour** ramène à l’[écran des projets](/novelworks-docs/fr/getting-started/projects-screen/). Si vous avez des changements non enregistrés, elle demande d’abord s’il faut les enregistrer.
 - **Le titre du projet** (ou « {tx.topBar.untitledProject} »). Cliquez dessus pour afficher les réglages du projet dans l’inspecteur (voir [Réglages de l’éditeur et du projet](/novelworks-docs/fr/getting-started/editor-settings/)).
 - **L’indicateur d’enregistrement** : {ui.topBar.unsavedChanges}, {ui.topBar.savedAuto} ou {ui.topBar.saved}.
-- **Trois modes** :
+- **Quatre modes** :
   - {ui.topBar.story} : les scènes, les moments et les personnages. C’est ici que vous écrivez.
   - {ui.topBar.storyMap} : toutes les scènes de votre jeu et la façon dont les choix, les conditions et les sauts les relient.
+  - {ui.topBar.world} : tout ce que vous savez du monde de votre jeu (fiches de personnages, relations, lieux, ce qui s’est passé avant, idées). Il n’est jamais exporté. Voir [L’Univers](/novelworks-docs/fr/writing/universe/).
   - {ui.topBar.gameUI} : l’apparence de votre jeu (écran-titre, boîte de dialogue, menus).
 - Les flèches {ui.topBar.undo} et {ui.topBar.redo}.
 - {ui.topBar.save}.
 - {ui.topBar.playFromHere} joue à partir du moment sélectionné. Dans l’espace de travail Carte, il devient {ui.topBar.testMap}.
+- {ui.workshop.menu.button} ouvre un petit menu. Dans les versions Steam (version complète et démo), il commence par {ui.workshop.menu.publish} ({ui.workshop.menu.update} une fois l’histoire publiée ; voir [Publier sur le Steam Workshop](/novelworks-docs/fr/publish/steam-workshop/)). Vient ensuite {ui.topBar.exportZip}, dans toutes les versions (voir [Export web](/novelworks-docs/fr/publish/web-export/)).
 - {ui.topBar.play} joue depuis l’écran-titre.
 
-Quand la fenêtre est étroite, les noms des modes et l’étiquette « {tx.leftPanel.playFromHere} » se réduisent à des icônes.
+Quand la fenêtre est étroite, les noms des modes et les étiquettes « {tx.leftPanel.playFromHere} » et « {tx.workshop.menu.button} » se réduisent à des icônes. Pointez une icône pour voir ce qu’elle fait.
 
 ## Le panneau de gauche
 

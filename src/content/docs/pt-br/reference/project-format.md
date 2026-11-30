@@ -15,7 +15,7 @@ Cada vez que você salva, o NovelWorks grava o arquivo com segurança (em um arq
 
 ## A versão do formato
 
-O `project.json` tem uma **versão de formato**. Esta versão do NovelWorks grava o formato **26**. Cada vez que o formato mudou, o NovelWorks ganhou uma atualização automática, então todo projeto antigo ainda abre. Entre as mudanças:
+O `project.json` tem uma **versão de formato**. Esta versão do NovelWorks grava o formato **29**. Cada vez que o formato mudou, o NovelWorks ganhou uma atualização automática, então todo projeto antigo ainda abre. Entre as mudanças:
 
 | Formato | O que ele acrescentou |
 |---|---|
@@ -41,6 +41,9 @@ O `project.json` tem uma **versão de formato**. Esta versão do NovelWorks grav
 | 24 | [Texto formatado](/novelworks-docs/pt-br/writing/rich-text/) nas falas, e as cinco cores das palavras. |
 | 25 | [Efeitos](/novelworks-docs/pt-br/writing/effects/) e partículas. |
 | 26 | [Som](/novelworks-docs/pt-br/writing/sound/): música, som ambiente, efeitos sonoros e vozes. |
+| 27 | O [Universo](/novelworks-docs/pt-br/writing/universe/): as suas notas sobre o mundo do jogo (nunca exportadas). |
+| 28 | O [visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/): as suas próprias imagens para botões e molduras, e imagens de fundo para as telas de menu. |
+| 29 | [Cinemáticas](/novelworks-docs/pt-br/writing/cinematics-and-video/), e vídeos WebM como expressões dos personagens. |
 
 ## Abrir um projeto antigo
 

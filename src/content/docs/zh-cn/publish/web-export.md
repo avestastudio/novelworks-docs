@@ -3,9 +3,9 @@ title: 网页导出
 description: 把你的游戏变成一个文件夹和一个 .zip，可在任何浏览器中玩，电脑和手机都行。
 ---
 
-选择**{ui.native.menu.file} → {ui.native.menu.exportForWeb}**（**Cmd+E** / **Ctrl+E**）。NovelWorks 会生成一个可在任何网页浏览器中玩的游戏版本，电脑和手机都能玩：**一个文件夹，和一个 .zip**，可以直接分享或上传。这个命令需要先打开一个项目，试玩期间不可用。
+点击顶栏中 {ui.topBar.play} 旁边的 {ui.workshop.menu.button}，然后选择 {ui.topBar.exportZip}。你也可以选择**{ui.native.menu.file} → {ui.native.menu.exportForWeb}**（**Cmd+E** / **Ctrl+E**）。两者打开的是同一个窗口。NovelWorks 会生成一个可在任何网页浏览器中玩的游戏版本，电脑和手机都能玩：**一个文件夹，和一个 .zip**，可以直接分享或上传。这个命令需要先打开一个项目，试玩期间不可用。
 
-在**演示版**中，你可以导出 5 个场景或更少、并且不超出[演示版限制](/novelworks-docs/zh-cn/reference/licenses-and-editions/)的游戏：见[免费演示版](/novelworks-docs/zh-cn/getting-started/demo-edition/)。在完整版中，每次导出时 NovelWorks 都会要求你[激活](/novelworks-docs/zh-cn/getting-started/install-and-activate/)，直到你激活为止。
+在**演示版**中，你可以导出 5 个场景或更少、并且不超出[演示版限制](/novelworks-docs/zh-cn/reference/licenses-and-editions/)的游戏：见[免费演示版](/novelworks-docs/zh-cn/getting-started/demo-edition/)。在 itch.io 完整版中，每次导出时 NovelWorks 都会要求你[激活](/novelworks-docs/zh-cn/getting-started/install-and-activate/)，直到你激活为止。Steam 版从不要求激活。
 
 ## 步骤
 
@@ -21,6 +21,8 @@ description: 把你的游戏变成一个文件夹和一个 .zip，可在任何�
 
 如果项目的素材文件夹里找不到某些图片，窗口会把它们列出来（“有 N 张图片在项目的素材文件夹中找不到，因此未能包含…”）。导出仍然会成功。
 
+只有真正放在你项目 `assets` 文件夹里的文件才会被导出。如果一个文件只是指向电脑上别处某个文件的链接（符号链接），它会被当作找不到。图片、视频和声音都是这样。
+
 窗口还会告诉你**推荐的游戏尺寸**（你项目的分辨率），并提醒你在电脑和手机浏览器中检查游戏。
 
 ## 你会得到什么
@@ -32,7 +34,12 @@ NovelWorks 会在你选择的文件夹中创建：
 
 图片、视频和声音会原样复制，不会缩放或转换。角色出现或说话时，他的所有表情和头像都会被包含进去。衣橱单品只有被某套服装穿戴时才会被包含。
 
-如果已经有一个同名的导出文件夹，并且它是之前的导出结果，就会被替换。如果它是别的东西，NovelWorks 会拒绝，并请你另选一个文件夹，所以绝不会覆盖你的文件。
+新的导出会先在旧导出旁边的一个临时文件夹里生成。只有新的导出完整生成后，旧的导出才会被替换，所以导出失败时，你手上永远还有一个能玩的游戏。
+
+如果已经有一个同名的文件夹：
+
+- **同一个游戏**之前的导出会被替换；
+- 不是导出结果的文件夹、**另一个同名游戏**的导出，或者**你在** `index.html` 旁边**添加过文件**的导出，都绝不会被替换。NovelWorks 会拒绝，并请你另选一个文件夹，所以什么都不会丢失。（电脑自己添加的文件，例如 `.DS_Store` 或 `Thumbs.db`，不算在内。）
 
 ### 视频和声音
 
@@ -64,7 +71,8 @@ NovelWorks 会在你选择的文件夹中创建：
 | Novelworks 没有权限保存到此文件夹。请选择另一个，例如“文稿”或“桌面”。 | 选择另一个文件夹，例如“文稿”或“桌面”。 |
 | 磁盘已满。请释放一些空间，或选择另一个磁盘上的文件夹。 | 释放一些空间，或选择另一个磁盘上的文件夹。 |
 | 此文件夹已不存在，请选择另一个。 | 选择另一个文件夹。 |
-| 那里已有名为“…”的文件夹，而且它不是之前的导出结果。 | 选择另一个文件夹。 |
+| 那里已有名为“…”的文件夹，而且它不是之前的导出结果。请选择另一个文件夹。 | 选择另一个文件夹。 |
+| 已存在名为“…”的文件夹，其中有另一个游戏或你添加的文件。请选择其他文件夹，以免丢失内容。 | 选择另一个文件夹，或者把你自己的文件移出导出文件夹。 |
 | 激活 NovelWorks 后才能导出游戏。 | 打开{ui.native.role.help} → {ui.native.menu.activateNovelWorks} |
 | 演示版最多导出 5 个场景的游戏，而你的项目有 N 个。 | 仅限演示版。删除一些场景，或购买完整版。 |
 | 此项目超出了演示版的导出范围：…。 | 仅限演示版。删除消息中列出的内容，或者获取完整版。 |
@@ -72,4 +80,4 @@ NovelWorks 会在你选择的文件夹中创建：
 
 ## 发布
 
-想把你的游戏放到网上，请见[在 itch.io 上发布](/novelworks-docs/zh-cn/publish/itch-io/)，或者使用任何能提供 HTML 游戏的网站空间。
+想把你的游戏放到网上，请见[在 itch.io 上发布](/novelworks-docs/zh-cn/publish/itch-io/)，或者使用任何能提供 HTML 游戏的网站空间。在 Steam 版中，你还可以把故事分享到 Steam 创意工坊：请看[发布到 Steam 创意工坊](/novelworks-docs/zh-cn/publish/steam-workshop/)。

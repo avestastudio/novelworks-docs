@@ -26,6 +26,7 @@ description: "名前とセリフが表示される場所です。位置、サイ
 「{ui.gameUIInspector.color}」または「{ui.gameUIInspector.image}」を選びます。
 
 - 「{ui.gameUIInspector.color}」:色と「{ui.gameUIInspector.opacity}」(0〜100 %、初期設定は80)を決めます。この色は、選択肢のボタン、ポーズメニュー、そのほかのパネル(「{tx.gameUIInspector.sameAsTheDialogueBox}」)、そして名前のタブの初期設定の色にもなります。ボックス自体に画像を使っている場合も同じです。そのときは色と不透明度はボックスには表示されませんが、ボタンやパネルの色には使われます。
+  「{ui.gameUI.fontsColors}」に枠の画像があると、ボックスもその画像を使い、ここに「{ui.gameUIInspector.skinChoiceFrame}」の選択が表示されます。「{ui.gameUIInspector.skinGeneral}」か「{ui.gameUIInspector.skinNone}」(色だけ)を選びます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 - 「{ui.gameUIInspector.image}」:どんな画像でも使えます。透明な部分は透明のままなので、吹き出しや巻物など、好きな形にできます。ボックスへの合わせ方を選びます。
   - 「{ui.gameUIInspector.stretch}」:ボックス全体に広げます(画像がつぶれて見えることがあります)。
   - 「{ui.gameUIInspector.fit}」:形を保ったまま、画像全体を表示します。

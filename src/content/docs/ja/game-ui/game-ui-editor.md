@@ -9,9 +9,15 @@ description: 画面ごとにゲームの見た目を変えます。ライブプ�
 
 ## ウインドウの3つの部分
 
-- **左:画面の一覧。** クリックすると、その画面を編集できます。
+- **左:画面の一覧。** クリックすると、その画面を編集できます。一覧の上に「{ui.uiTemplates.open}」ボタンと「{ui.uiTemplates.new}」ボタンがあります(下を参照)。
 - **中央:プレビュー。** 設定を反映した実際のゲームの画面です。小さなサンプル(最初の背景と最初のキャラクター、またはサンプルのキャラクター)で表示されます。操作はできません。この設定でゲームを試すには「{ui.topBar.play}」ボタンを押してください。その旨がプレビューの下にも書かれています。
 - **右:画面の設定。** どの画面にも、最後に「{ui.gameUIInspector.resetToDefault}」ボタンがあります。
+
+## テンプレート
+
+「{ui.uiTemplates.open}」を押すと、用意された見た目のウインドウが開きます。NovelWorks の見た目、自分のテンプレート、そして Steam 版ではワークショップのテンプレートです。1つクリックすると、それを使ったゲームが見られます。そのまま1クリックで適用できます。取り消しを1回行うと、以前の見た目に戻ります。
+
+「{ui.uiTemplates.new}」は、ゲームの見た目を画像ごとテンプレートとして保存し、すべてのプロジェクトで使えるようにします。[テンプレート](/novelworks-docs/ja/game-ui/templates/)を参照してください。
 
 ## 画面の一覧
 
@@ -45,6 +51,7 @@ description: 画面ごとにゲームの見た目を変えます。ライブプ�
 - **ボタンスタイル。** ドロップダウンには、「{ui.gameUIInspector.sameAsFontsColors}」、「{ui.gameUIInspector.pill}」、「{ui.gameUIInspector.rounded}」、「{ui.gameUIInspector.square}」、「{ui.gameUIInspector.text}」(ボックスなし、文字だけ)があります。「{tx.gameUIInspector.sameAsFontsColors}」は全体のスタイルに従います。
 - **スライダー**は、値を単位つきで表示します。たいていは % です。パーセントは画面に対する割合なので、どんなサイズでもデザインが崩れません。
 - **画像。** 画像の欄にはサムネイルと、「{ui.gameUIInspector.choose_c7f937}」または「{ui.gameUIInspector.change}」ボタン、削除するための X が表示されます。たいていは、手持ちの素材から選ぶか、その場で新しい画像を読み込めます。(タイトル画面の背景には、背景、CG、UI画像だけを選べます。)画像を削除した場合、ゲームは単色またはテキストの表示に戻ります。
+- **画像スキン。** ボタンや枠のある画面には「{ui.gameUIInspector.skinChoiceButtons}」の選択があり、一部の画面には「{ui.gameUIInspector.skinChoiceFrame}」の選択もあります。「{ui.gameUIInspector.skinGeneral}」(「{ui.gameUI.fontsColors}」で選んだ画像)、「{ui.gameUIInspector.skinOwn}」、「{ui.gameUIInspector.skinNone}」から選びます(ダイアログボックスの枠では、最初と最後だけです)。いくつかのメニュー画面には「{ui.gameUIInspector.skinBackground}」も設定できます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 - **「{ui.gameUIInspector.resetToDefault}」。** 画面の最後にあるボタンです。確認のあと、**その画面だけ**を新しいゲームの状態に戻します。ほかの画面は変わりません。
 
 ## 取り消し

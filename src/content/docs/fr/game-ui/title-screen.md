@@ -30,7 +30,9 @@ Les navigateurs n’autorisent aucun son avant le premier clic ou la première t
 
 ## Menu
 
-Seul le **{ui.gameUIInspector.buttonStyle}** peut être changé. Les boutons et leurs mots sont fixes :
+Vous pouvez changer le **{ui.gameUIInspector.buttonStyle}** et l’**{ui.gameUIInspector.skinChoiceButtons}** : par défaut, l’image de bouton choisie dans {ui.gameUI.fontsColors}, s’il y en a une. Vous pouvez aussi donner à cet écran sa propre image, ou garder ses couleurs. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
+
+Les boutons et leurs mots sont fixes :
 
 - **{rt.game.continue}** : affiché seulement quand le joueur a une sauvegarde, et charge la plus récente ;
 - **{rt.game.newGame}** ;

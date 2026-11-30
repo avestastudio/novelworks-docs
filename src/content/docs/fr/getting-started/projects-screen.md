@@ -19,28 +19,43 @@ Au-dessus de la liste :
 
 - {ui.projectHub.open} ouvre un dossier de projet de votre ordinateur. Le raccourci est **Cmd+O** sur Mac et **Ctrl+O** sur Windows.
 - {ui.projectHub.newProject} démarre un nouveau projet (**Cmd+N** / **Ctrl+N**).
+- {ui.uiTemplates.new} garde l’apparence d’un de vos projets comme modèle, pour tous vos projets. Ce bouton apparaît dès que vous avez au moins un projet. Vous choisissez le projet ; il n’est ni ouvert ni modifié. Voir [Modèles](/novelworks-docs/fr/game-ui/templates/).
 - La zone de recherche ({ui.projectHub.searchProjects}) filtre par nom ou par dossier. **Échap** l’efface et la flèche vers le bas saute au premier résultat.
 
 Le bouton **…** d’une ligne (ou un clic droit dessus) ouvre un menu :
 
 - {ui.projectHub.open_ed077f} ;
 - {ui.projectHub.showInFinder} sur Mac, {ui.projectHub.showInExplorer} sur Windows ;
+- dans les versions Steam, {ui.workshop.menu.publish} : ouvre la fenêtre de publication pour la version enregistrée du projet, sans ouvrir le projet. Rien n’est envoyé avant que vous ayez rempli la fenêtre et confirmé. Dans la démo Steam, elle indique que la publication est dans la version complète. L’élément est grisé quand le dossier du projet est introuvable. Voir [Publier sur le Steam Workshop](/novelworks-docs/fr/publish/steam-workshop/) ;
 - {ui.projectHub.removeFromList} : retire le projet de cette liste seulement.
 
 Si vous avez déplacé ou supprimé un dossier de projet, sa ligne devient grise et affiche {ui.projectHub.folderNotFound}. Cliquez sur {ui.projectHub.locate} et choisissez le nouvel emplacement du dossier.
 
-Le côté gauche de l’écran contient aussi {ui.projectHub.reportABug}, le numéro de version et, dans la version complète avant l’activation, {ui.projectHub.activateNovelWorks}.
+Le côté gauche de l’écran contient aussi {ui.projectHub.reportABug}, le numéro de version et, dans la version complète itch.io avant l’activation, {ui.projectHub.activateNovelWorks}.
+
+## La Bibliothèque (version Steam)
+
+Dans la version Steam, la colonne de gauche a une deuxième section sous {ui.projectHub.projects} : la {ui.library.title}. Un nombre à côté compte les nouveaux éléments du Workshop publiés depuis votre dernière visite. La Bibliothèque a trois onglets :
+
+- {ui.discover.tab} : les histoires et les modèles les plus récents du Steam Workshop, à ajouter en un clic ;
+- {ui.library.mineTab} : les histoires que vous avez ajoutées, que vous lisez dans leur propre fenêtre, en lecture seule, et les modèles que vous avez ajoutés ;
+- {ui.myPublications.tab} : tout ce que vous avez publié, avec un bouton {ui.myPublications.edit} pour chaque élément.
+
+Voir [Bibliothèque, Découvrir et Mes publications](/novelworks-docs/fr/publish/workshop-library/). Dans la démo Steam, la Bibliothèque indique seulement qu’elle est dans la version complète. La version itch.io n’a pas de Bibliothèque.
 
 ## Créer un nouveau projet
 
 Cliquez sur {ui.projectHub.newProject}.
 
+![La fenêtre Nouveau projet : les looks à choisir à gauche, avec vos propres modèles en dessous, les fonctionnalités, puis le nom et l’emplacement du projet à droite.](/novelworks-docs/screenshots/new-project-look.png)
+
 1. Tapez le {ui.newProjectScreen.projectName}. NovelWorks retire les caractères qu’un nom de dossier ne peut pas contenir (`/ \ : * ? " < > |`) et vous prévient si le nom est vide ou déjà pris.
 2. Vérifiez l’{ui.newProjectScreen.location}. Elle commence au dernier endroit utilisé, ou dans Documents → NovelWorks. Cliquez sur {ui.newProjectScreen.browse} pour choisir un autre endroit. La ligne {ui.newProjectScreen.willBeCreatedIn} montre le dossier final.
-3. Si vous voulez, cochez les {ui.newProjectScreen.features} dont votre jeu a besoin : {ui.shared.features.inventory} et {ui.shared.features.map}. Elles sont toutes désactivées par défaut et vous pourrez les activer ou les désactiver plus tard sans rien perdre.
-4. Cliquez sur {ui.newProjectScreen.createProject} (ou appuyez sur **Entrée**). **Échap** annule.
+3. Choisissez un {ui.newProjectScreen.look} : le style des menus et de la boîte de dialogue. Prenez un des looks de NovelWorks ({ui.uiTemplates.look.classic}, {ui.uiTemplates.look.darkNight}, {ui.uiTemplates.look.soft} ou {ui.uiTemplates.look.minimal}), ou, sous {ui.uiTemplates.tabMineLoading}, un des modèles que vous avez enregistrés. {ui.uiTemplates.look.classic} est sélectionné au départ. Avec un de vos modèles, ses images sont copiées dans le dossier `assets` du nouveau projet. Vous pourrez changer le look plus tard dans Interface du jeu. Voir [Modèles](/novelworks-docs/fr/game-ui/templates/). Si un modèle enregistré ne peut pas être lu, NovelWorks affiche « {tx.native.ipc.lookNotUsable} » et ne crée rien.
+4. Si vous voulez, cochez les {ui.newProjectScreen.features} dont votre jeu a besoin : {ui.shared.features.inventory} et {ui.shared.features.map}. Elles sont toutes désactivées par défaut et vous pourrez les activer ou les désactiver plus tard sans rien perdre.
+5. Cliquez sur {ui.newProjectScreen.createProject} (ou appuyez sur **Entrée**). **Échap** annule.
 
-NovelWorks crée le dossier, avec un fichier `project.json` et un dossier `assets` vide, et ouvre le projet avec une scène, « {tx.shared.project.firstScene} », qui contient une ligne de dialogue vide. Un dossier `backups` apparaît la première fois qu’une sauvegarde de secours est faite.
+NovelWorks crée le dossier, avec un fichier `project.json` et un dossier `assets` (vide, sauf si le look choisi a apporté des images), et ouvre le projet avec une scène, « {tx.shared.project.firstScene} », qui contient une ligne de dialogue vide. Un dossier `backups` apparaît la première fois qu’une sauvegarde de secours est faite.
 
 ## Ce que contient un dossier de projet
 

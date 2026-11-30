@@ -10,6 +10,7 @@ description: Кнопка, которая открывает карту, и ка
 - **{ui.gameUIInspector.label}**: текст кнопки и пункта меню паузы. По умолчанию «{tx.theme.map}».
 - **{ui.gameUIInspector.cornerOfTheScreen}**: вверху слева (по умолчанию), вверху справа, внизу слева или внизу справа.
 - **{ui.gameUIInspector.buttonStyle}**: по умолчанию «{tx.gameUIInspector.sameAsFontsColors}».
+- **{ui.gameUIInspector.skinChoiceButtons}**: по умолчанию картинка кнопок, заданная в «{ui.gameUI.fontsColors}», если она есть. Можно дать этому экрану свою картинку или оставить его цвета. Смотрите [Оформление картинками](/novelworks-docs/ru/game-ui/picture-skin/).
 
 Кнопка использует цвета текстового окна, и её цвет нельзя задать отдельно.
 

@@ -24,7 +24,7 @@ description: セリフを書き、カットを追加し、並べ替え、カッ�
 
 ## カットを追加する
 
-タイムラインのヘッダー、カードの上にある「{ui.moments.dialogue}」は、**選んだカットのあとに** セリフを 1 行追加します。「{ui.timeline.addOther}」には、ほかの種類が、それぞれを説明する文とともに並びます: {ui.moments.choice}、{ui.moments.condition}、{ui.moments.jump}、{ui.moments.ending}、{ui.moments.exploration}、そして、機能がオンのときは {ui.moments.item} と {ui.moments.showMap}。列の最後にある **+** は、セリフを 1 行追加します。空のシーンでは、「{ui.timeline.writeTheFirstLine}」が同じことをします。
+タイムラインのヘッダー、カードの上にある「{ui.moments.dialogue}」は、**選んだカットのあとに** セリフを 1 行追加します。「{ui.timeline.addOther}」には、ほかの種類が、それぞれを説明する文とともに並びます: {ui.moments.choice}、{ui.moments.condition}、{ui.moments.jump}、{ui.moments.ending}、{ui.moments.exploration}、{ui.moments.cinematic}(全画面の動画。[ムービーと動画の中のキャラクター](/novelworks-docs/ja/writing/cinematics-and-video/)を見てください)、そして、インベントリ機能とマップ機能がオンのときは {ui.moments.item} と {ui.moments.showMap}。列の最後にある **+** は、セリフを 1 行追加します。空のシーンでは、「{ui.timeline.writeTheFirstLine}」が同じことをします。
 
 新しいカットは、画面を何も変えません。直前のカットが表示していたものを、そのまま表示します([ステージ](/novelworks-docs/ja/concepts/stage/)を見てください)。
 

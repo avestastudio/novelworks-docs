@@ -24,7 +24,7 @@ Une nouvelle ligne garde le personnage de la ligne précédente. Si vous supprim
 
 ## Ajouter des moments
 
-Dans l’en-tête de la chronologie, au-dessus des cartes, **{ui.moments.dialogue}** ajoute une ligne de dialogue **après le moment sélectionné**. **{ui.timeline.addOther}** liste les autres sortes de moments, chacune avec une phrase qui l’explique : {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration} et, quand ces fonctionnalités sont activées, {ui.moments.item} et {ui.moments.showMap}. Le **+** au bout de la bande ajoute une réplique. Dans une scène vide, **{ui.timeline.writeTheFirstLine}** fait la même chose.
+Dans l’en-tête de la chronologie, au-dessus des cartes, **{ui.moments.dialogue}** ajoute une ligne de dialogue **après le moment sélectionné**. **{ui.timeline.addOther}** liste les autres sortes de moments, chacune avec une phrase qui l’explique : {ui.moments.choice}, {ui.moments.condition}, {ui.moments.jump}, {ui.moments.ending}, {ui.moments.exploration}, {ui.moments.cinematic} (une vidéo en plein écran, voir [Cinématiques et personnages en vidéo](/novelworks-docs/fr/writing/cinematics-and-video/)) et, quand les fonctionnalités Inventaire et Carte sont activées, {ui.moments.item} et {ui.moments.showMap}. Le **+** au bout de la bande ajoute une réplique. Dans une scène vide, **{ui.timeline.writeTheFirstLine}** fait la même chose.
 
 Un nouveau moment ne change rien à l’écran : il montre ce que montrait le moment précédent (voir [Le plateau](/novelworks-docs/fr/concepts/stage/)).
 

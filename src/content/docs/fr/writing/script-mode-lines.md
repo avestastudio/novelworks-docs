@@ -112,6 +112,14 @@ exploration : 3 zones
 
 Le mode Script montre un moment d’exploration sous la forme d’une ligne avec le nombre de zones. Vous ne pouvez pas créer ni modifier de zones ici : une exploration se modifie dans l’inspecteur, et un moment garde ses zones et ses accessoires quand vous modifiez le reste du texte. Une nouvelle ligne `exploration` commence vide. Voir [Exploration](/novelworks-docs/fr/features/exploration/).
 
+## Moments cinématiques
+
+```
+cinematic : Hallway, time passing
+```
+
+Le mode Script montre un moment cinématique sous la forme d’une ligne avec le nom de sa vidéo. Comme pour une exploration, vous ne pouvez pas le modifier ici : la vidéo et ses réglages se modifient dans l’inspecteur, et le moment les garde quand vous modifiez le reste du texte. Une nouvelle ligne `cinematic` commence sans vidéo. Voir [Cinématiques et personnages en vidéo](/novelworks-docs/fr/writing/cinematics-and-video/).
+
 ## Titres (texte de tout le jeu)
 
 ```

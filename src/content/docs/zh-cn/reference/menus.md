@@ -57,6 +57,15 @@ Mac 上有最小化、缩放和全部置于最前；Windows 上有最小化和�
 | {ui.native.menu.reportABug} | 打开联系表单。见[报告问题](/novelworks-docs/zh-cn/reference/report-a-bug/)。 |
 | 关于 Novelworks | 仅限 Windows：打开“关于”窗口。 |
 
+## “发布”菜单（顶栏）
+
+这个菜单不在菜单栏里：它从编辑器顶栏中 {ui.topBar.play} 旁边的 {ui.workshop.menu.button} 按钮打开。
+
+| 菜单项 | 作用 |
+|---|---|
+| {ui.workshop.menu.publish} | 仅限 Steam 版（完整版和演示版）。把你的故事发布到 Steam 创意工坊。发布之后，这一项会变成 {ui.workshop.menu.update}。在 Steam 演示版中，它会说明发布功能在完整版里。见[发布到 Steam 创意工坊](/novelworks-docs/zh-cn/publish/steam-workshop/)。 |
+| {ui.topBar.exportZip} | 和 {ui.native.menu.file} → {ui.native.menu.exportForWeb} 一样。见[网页导出](/novelworks-docs/zh-cn/publish/web-export/)。 |
+
 ## 项目画面的菜单
 
 在项目画面上，只有新建项目、打开项目、关于、快捷键，以及撤销/重做（用于名称输入框）这几个菜单命令有作用。

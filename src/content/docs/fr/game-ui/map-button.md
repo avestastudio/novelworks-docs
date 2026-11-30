@@ -10,6 +10,7 @@ L’écran **{ui.gameUI.mapButton}** règle l’apparence du bouton qui ouvre la
 - **{ui.gameUIInspector.label}** : le texte du bouton et de l’entrée du menu pause. « {tx.theme.map} » par défaut.
 - **{ui.gameUIInspector.cornerOfTheScreen}** : en haut à gauche (par défaut), en haut à droite, en bas à gauche ou en bas à droite.
 - **{ui.gameUIInspector.buttonStyle}** : « {tx.gameUIInspector.sameAsFontsColors} » par défaut.
+- **{ui.gameUIInspector.skinChoiceButtons}** : par défaut, l’image de bouton choisie dans {ui.gameUI.fontsColors}, s’il y en a une. Vous pouvez donner à cet écran sa propre image, ou garder ses couleurs. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
 
 Le bouton utilise les couleurs de la boîte de dialogue, et sa couleur ne peut pas être réglée séparément.
 

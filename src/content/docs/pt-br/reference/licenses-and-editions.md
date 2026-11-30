@@ -14,8 +14,9 @@ A janela Sobre do NovelWorks diz: “{tx.aboutDialog.makeVisualNovelsWithoutCode
 | O editor inteiro, modo Jogar, modo Roteiro, Interface do jogo | sim, com os limites abaixo | sim |
 | Exportação para a web | até 5 cenas e dentro dos limites abaixo, com uma marca no jogo exportado | qualquer tamanho, sem marca |
 | Precisa de uma chave de download | não | sim, para exportar (versão completa do itch.io). A edição da Steam não precisa de chave. |
+| Steam Workshop: publicar, Biblioteca, Descobrir, Minhas publicações | não (a demo do Steam avisa que está na versão completa) | só na versão Steam, com o Steam aberto |
 
-Veja [A demo gratuita](/novelworks-docs/pt-br/getting-started/demo-edition/) e [Instalar e ativar](/novelworks-docs/pt-br/getting-started/install-and-activate/). As duas edições leem e gravam o mesmo formato de projeto.
+Veja [A demo gratuita](/novelworks-docs/pt-br/getting-started/demo-edition/) e [Instalar e ativar](/novelworks-docs/pt-br/getting-started/install-and-activate/). As duas edições leem e gravam o mesmo formato de projeto. Para o Workshop, veja [Publicar no Steam Workshop](/novelworks-docs/pt-br/publish/steam-workshop/).
 
 ## Limites da demo
 

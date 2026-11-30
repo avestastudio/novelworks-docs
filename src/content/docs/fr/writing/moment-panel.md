@@ -28,7 +28,7 @@ Un petit point sur un onglet vous indique qu’il contient quelque chose :
 
 Sur un moment de dialogue, vous trouvez {ui.momentInspector.speaker}, {ui.momentInspector.text} et les boutons {ui.richText.insert}. Voir [Mettre en forme votre texte](/novelworks-docs/fr/writing/rich-text/).
 
-Sur les autres sortes de moments, le haut de l’onglet contient les réglages de cette sorte.
+Sur les autres sortes de moments, le haut de l’onglet contient les réglages de cette sorte : pour une **{ui.moments.cinematic}**, la vidéo, son volume, la musique, la possibilité de la passer et l’enchaînement.
 
 En vue Visuel, l’onglet montre ensuite où mène le moment et, sur le premier moment d’une scène, ce qui y mène. En dessous viennent {ui.momentInspector.note} et {ui.momentInspector.script}, qui montre comment le moment s’écrit en [mode Script](/novelworks-docs/fr/writing/script-mode/).
 
@@ -59,7 +59,7 @@ L’onglet est expliqué dans [Son et musique](/novelworks-docs/fr/writing/sound
 ## Sous la chronologie
 
 - Le bouton avec un signe plus, {ui.moments.dialogue}, ajoute en un clic une ligne de dialogue après le moment sélectionné.
-- {ui.timeline.addOther} ouvre la liste des autres sortes de moments, chacune avec une phrase qui dit à quoi elle sert. Deux d’entre elles n’apparaissent que si la [fonctionnalité](/novelworks-docs/fr/features/features-panel/) correspondante est activée : {ui.moments.item} (Inventaire) et {ui.moments.showMap} (Carte).
+- {ui.timeline.addOther} ouvre la liste des autres sortes de moments, chacune avec une phrase qui dit à quoi elle sert. Deux d’entre elles n’apparaissent que si la [fonctionnalité](/novelworks-docs/fr/features/features-panel/) correspondante est activée : {ui.moments.item} (Inventaire) et {ui.moments.showMap} (Carte). La dernière, {ui.moments.cinematic}, joue une vidéo en plein écran : voir [Cinématiques et personnages en vidéo](/novelworks-docs/fr/writing/cinematics-and-video/).
 - Deux boutons à icône, juste à côté, dupliquent et suppriment le moment sélectionné. Vous pouvez aussi faire un clic droit sur un moment pour {ui.contextMenus.duplicate} et {ui.contextMenus.delete}.
 
 ## Au-dessus de l’écran du jeu

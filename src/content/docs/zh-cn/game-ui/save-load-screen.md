@@ -16,6 +16,9 @@ description: "存档和读档画面：存档位、快速存档、自动存档和
 在 {ui.gameUIInspector.slots} 下：
 
 - {ui.gameUIInspector.slotColor}：每个存档位方块的颜色（默认是“{tx.gameUIInspector.sameAsTheDialogueBox}”）。
+- {ui.gameUIInspector.skinChoiceFrame}：用一张图片代替存档位方块的颜色：可以用 {ui.gameUI.fontsColors} 中设置的边框图片（默认），也可以用只属于这个画面的图片，或者只用颜色。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
+
+这个画面还有一个用于按钮的 {ui.gameUIInspector.skinChoiceButtons} 选项，以及一张可选的 {ui.gameUIInspector.skinBackground}，它会盖住整个画面，叠在背景颜色之上。
 
 ## 玩家能得到什么
 

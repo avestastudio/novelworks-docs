@@ -8,7 +8,8 @@ description: A tela mostrada quando a história acaba, e como ela difere de um m
 ## O que você pode mudar
 
 - **{ui.gameUIInspector.text}**: o título mostrado em letras grandes. O padrão é “Fim”. Se você o esvaziar, nenhum título aparece.
-- **{ui.gameUIInspector.backgroundColor}**: uma cor lisa, preta por padrão. Não há opção de imagem.
+- **{ui.gameUIInspector.backgroundColor}**: uma cor lisa, preta por padrão.
+- **{ui.gameUIInspector.skinBackground}**: opcional. Ela cobre a tela inteira, por cima da cor de fundo. Veja [Visual com imagens](/novelworks-docs/pt-br/game-ui/picture-skin/).
 - **{ui.gameUIInspector.textColor}**: “{tx.gameUIInspector.sameAsTheTextColor}” por padrão.
 
 Embaixo do título, o jogo mostra “{tx.game.returnToTitle}”. Esse texto não pode ser mudado, e um clique leva o jogador de volta à tela de título.

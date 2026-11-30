@@ -57,6 +57,15 @@ Réduire, Zoom et Tout ramener au premier plan sur Mac ; Réduire et Fermer sou
 | {ui.native.menu.reportABug} | Ouvre le formulaire de contact. Voir [Signaler un bug](/novelworks-docs/fr/reference/report-a-bug/). |
 | À propos de Novelworks | Windows uniquement : la fenêtre À propos. |
 
+## Le menu Publier (barre du haut)
+
+Ce menu n’est pas dans la barre des menus : il s’ouvre depuis le bouton **{ui.workshop.menu.button}** de la barre du haut de l’éditeur, à côté de **{ui.topBar.play}**.
+
+| Élément | Ce qu’il fait |
+|---|---|
+| {ui.workshop.menu.publish} | Versions Steam seulement (version complète et démo). Publie votre histoire sur le Steam Workshop. Une fois l’histoire publiée, l’élément devient {ui.workshop.menu.update}. Dans la démo Steam, il indique que la publication est dans la version complète. Voir [Publier sur le Steam Workshop](/novelworks-docs/fr/publish/steam-workshop/). |
+| {ui.topBar.exportZip} | La même chose que {ui.native.menu.file} → {ui.native.menu.exportForWeb}. Voir [Export web](/novelworks-docs/fr/publish/web-export/). |
+
 ## Menus de l’écran des projets
 
 Sur l’écran des projets, seules les commandes de menu nouveau projet, ouvrir un projet, À propos, raccourcis, et Annuler/Rétablir (pour le champ du nom) font quelque chose.

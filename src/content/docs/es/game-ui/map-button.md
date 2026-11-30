@@ -10,6 +10,7 @@ La pantalla **{ui.gameUI.mapButton}** es el aspecto del botón que abre el [mapa
 - **{ui.gameUIInspector.label}**: el texto del botón y de la entrada del menú de pausa. Por defecto «{tx.theme.map}».
 - **{ui.gameUIInspector.cornerOfTheScreen}**: arriba a la izquierda (por defecto), arriba a la derecha, abajo a la izquierda o abajo a la derecha.
 - **{ui.gameUIInspector.buttonStyle}**: «{tx.gameUIInspector.sameAsFontsColors}» por defecto.
+- **{ui.gameUIInspector.skinChoiceButtons}**: por defecto, la imagen de botón elegida en {ui.gameUI.fontsColors}, si la hay. Puedes darle a esta pantalla su propia imagen, o mantener sus colores. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 
 El botón usa los colores del cuadro de diálogo, y su color no se puede definir por separado.
 

@@ -30,7 +30,9 @@ description: "ゲームの最初の画面です。背景、ロゴ、メニュー
 
 ## メニュー
 
-変えられるのは「{ui.gameUIInspector.buttonStyle}」だけです。ボタンとその文言は固定です。
+「{ui.gameUIInspector.buttonStyle}」と「{ui.gameUIInspector.skinChoiceButtons}」を変えられます。ボタンの画像は、初期設定では「{ui.gameUI.fontsColors}」で選んだものがあれば、それを使います。この画面だけの画像にすることも、色のままにすることもできます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
+
+ボタンとその文言は固定です。
 
 - 「{rt.game.continue}」:セーブがあるときだけ表示され、最新のセーブを読み込みます。
 - {rt.game.newGame}。

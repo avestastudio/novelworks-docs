@@ -16,6 +16,7 @@ El **{ui.quickMenu.title}** es una pequeña barra de «controles de lectura sobr
 ## Aspecto
 
 - **{ui.gameUIInspector.buttonStyle}**: Píldora por defecto.
+- **{ui.gameUIInspector.skinChoiceButtons}**: por defecto, la imagen de botón elegida en {ui.gameUI.fontsColors}, si la hay. Puedes darle a esta pantalla su propia imagen, o mantener sus colores. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/).
 - **{ui.quickMenu.textSize}**: de 60 a 140 % del tamaño de texto base (por defecto 80).
 - **{ui.quickMenu.buttonColor}**: por defecto, un fondo oscuro translúcido. Un enlace recupera el valor por defecto.
 - **{ui.gameUIInspector.textColor}**: «{tx.gameUIInspector.sameAsTheTextColor}» por defecto.

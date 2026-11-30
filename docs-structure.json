@@ -120,7 +120,14 @@
           "slug": "getting-started/steam-deck",
           "title": "Steam Deck",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         },
         {
           "slug": "getting-started/guided-tour",
@@ -308,13 +315,27 @@
           "slug": "writing/animations",
           "title": "Animations: PNG sequences and Live2D",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         },
         {
           "slug": "writing/cinematics-and-video",
           "title": "Cinematics and characters in video",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         },
         {
           "slug": "writing/staging",
@@ -476,7 +497,14 @@
           "slug": "writing/universe",
           "title": "The Universe: your game’s world",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         }
       ]
     },
@@ -677,7 +705,14 @@
           "slug": "game-ui/templates",
           "title": "Templates: a whole look in one click",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         },
         {
           "slug": "game-ui/fonts-and-colors",
@@ -696,7 +731,14 @@
           "slug": "game-ui/picture-skin",
           "title": "Picture skin",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         },
         {
           "slug": "game-ui/title-screen",
@@ -1105,13 +1147,27 @@
           "slug": "publish/steam-workshop",
           "title": "Publish on the Steam Workshop",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         },
         {
           "slug": "publish/workshop-library",
           "title": "Library, Discover and My publications",
           "status": "written",
-          "translated": []
+          "translated": [
+            "fr",
+            "es",
+            "pt-BR",
+            "zh-CN",
+            "ru",
+            "ja"
+          ]
         }
       ]
     },

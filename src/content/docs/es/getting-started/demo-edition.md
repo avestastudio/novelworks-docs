@@ -9,7 +9,7 @@ description: Qué puede y qué no puede hacer NovelWorks Demo, y cómo se relaci
 
 En la demo puedes exportar tu juego **si tiene 5 escenas o menos** y no supera los límites que se indican más abajo. Las escenas que cuentan son las de la pestaña **{ui.leftPanel.scenes}**. (La escena oculta propia del espacio de trabajo del mapa no cuenta.)
 
-Si tu proyecto va más allá, **{ui.native.menu.exportForWeb}** (en el menú Archivo) abre una ventana titulada **{ui.demoExportDialog.exportYourGame}**. Te dice qué supera el límite: el número de escenas y cualquier otra cosa que vaya más allá de la demo. Ofrece dos botones:
+Si tu proyecto va más allá, **{ui.native.menu.exportForWeb}** (en el menú Archivo), o **{ui.topBar.exportZip}** (en el menú **{ui.workshop.menu.button}** de la barra superior), abre una ventana titulada **{ui.demoExportDialog.exportYourGame}**. Te dice qué supera el límite: el número de escenas y cualquier otra cosa que vaya más allá de la demo. Ofrece dos botones:
 
 - **{ui.demoExportDialog.getTheFullVersion}** abre la página de NovelWorks donde puedes conseguir la versión completa. En la demo de Steam, este botón es **{ui.demoLimit.wishlist}**.
 - **{ui.demoExportDialog.notNow}** cierra la ventana.
@@ -43,6 +43,16 @@ Un juego exportado desde la demo lleva marcas:
 - un pequeño logotipo de **NovelWorks Demo** se queda en una esquina mientras se juega.
 
 El archivo de tu proyecto nunca cambia, y los juegos exportados desde la versión completa no llevan ninguna de las dos marcas.
+
+## El Steam Workshop en la demo
+
+Steam reserva el Workshop de un juego solo para ese juego, y la demo es una aplicación aparte en Steam. Por eso el Workshop está en la versión completa de Steam:
+
+- En la demo de Steam, **{ui.workshop.menu.publish}** en el menú **{ui.workshop.menu.button}** abre una ventana titulada **{ui.workshop.demo.title}**, con **{ui.demoLimit.continue}** y **{ui.demoLimit.wishlist}**.
+- La **{ui.library.title}** de la pantalla de proyectos muestra **{ui.library.demo.title}**, con **{ui.demoLimit.wishlist}**.
+- La demo de itch.io no tiene ni el elemento del Workshop ni la Biblioteca.
+
+Mira [Publicar en el Steam Workshop](/novelworks-docs/es/publish/steam-workshop/) y [Biblioteca, Descubrir y Mis publicaciones](/novelworks-docs/es/publish/workshop-library/).
 
 ## La demo y la versión completa juntas
 

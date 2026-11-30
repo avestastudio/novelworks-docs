@@ -9,7 +9,7 @@ description: NovelWorks 体験版でできること、できないこと、製�
 
 体験版でも、**シーンが5つ以下**で、下の制限に収まっていれば、ゲームを書き出せます。数えられるのは、「{ui.leftPanel.scenes}」タブに並んでいるシーンです。（マップのワークスペース専用の隠しシーンは数えません。）
 
-プロジェクトがそれを超えていると、ファイルメニューの「{ui.native.menu.exportForWeb}」が「{ui.demoExportDialog.exportYourGame}」というウインドウを開きます。どこが制限を超えているかが表示されます。シーンの数と、ほかに体験版の範囲を超えているものです。2つのボタンがあります。
+プロジェクトがそれを超えていると、ファイルメニューの「{ui.native.menu.exportForWeb}」、または上部バーの「{ui.workshop.menu.button}」メニューにある「{ui.topBar.exportZip}」が、「{ui.demoExportDialog.exportYourGame}」というウインドウを開きます。どこが制限を超えているかが表示されます。シーンの数と、ほかに体験版の範囲を超えているものです。2つのボタンがあります。
 
 - 「{ui.demoExportDialog.getTheFullVersion}」を押すと、製品版を入手できる NovelWorks のページが開きます。Steam の体験版では、このボタンは「{ui.demoLimit.wishlist}」になります。
 - 「{ui.demoExportDialog.notNow}」を押すと、ウインドウが閉じます。
@@ -43,6 +43,16 @@ description: NovelWorks 体験版でできること、できないこと、製�
 - ゲームのプレイ中、画面の隅に小さな **NovelWorks Demo** のロゴが表示されたままになります。
 
 プロジェクトのファイル自体は変わりません。製品版から書き出したゲームには、どちらの目印も付きません。
+
+## 体験版での Steam ワークショップ
+
+Steam では、ゲームのワークショップはそのゲーム専用です。体験版は Steam 上では別のアプリです。そのため、ワークショップは Steam の製品版の機能です。
+
+- Steam の体験版では、「{ui.workshop.menu.button}」メニューの「{ui.workshop.menu.publish}」を押すと、「{ui.workshop.demo.title}」というウインドウが開きます。「{ui.demoLimit.continue}」と「{ui.demoLimit.wishlist}」のボタンがあります。
+- プロジェクト画面の「{ui.library.title}」には「{ui.library.demo.title}」と表示され、「{ui.demoLimit.wishlist}」ボタンがあります。
+- itch.io の体験版には、ワークショップの項目もライブラリもありません。
+
+[Steam ワークショップで公開する](/novelworks-docs/ja/publish/steam-workshop/)と[ライブラリ、見つける、自分の公開作品](/novelworks-docs/ja/publish/workshop-library/)をご覧ください。
 
 ## 体験版と製品版を一緒に使う
 

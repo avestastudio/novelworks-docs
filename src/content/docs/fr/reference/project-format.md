@@ -15,7 +15,7 @@ Un projet est un **dossier** que vous pouvez copier, déplacer ou sauvegarder co
 
 ## La version du format
 
-`project.json` porte une **version de format**. Cette version de NovelWorks écrit le format **26**. Chaque fois que le format a changé, NovelWorks a gagné une mise à niveau automatique : tous les anciens projets s’ouvrent donc encore. Parmi les changements :
+`project.json` porte une **version de format**. Cette version de NovelWorks écrit le format **29**. Chaque fois que le format a changé, NovelWorks a gagné une mise à niveau automatique : tous les anciens projets s’ouvrent donc encore. Parmi les changements :
 
 | Format | Ce qu’il a ajouté |
 |---|---|
@@ -41,6 +41,9 @@ Un projet est un **dossier** que vous pouvez copier, déplacer ou sauvegarder co
 | 24 | [Texte enrichi](/novelworks-docs/fr/writing/rich-text/) dans les lignes de dialogue, et les cinq couleurs des mots. |
 | 25 | [Effets](/novelworks-docs/fr/writing/effects/) et particules. |
 | 26 | [Son](/novelworks-docs/fr/writing/sound/) : musique, ambiance sonore, bruitages et voix. |
+| 27 | L’[Univers](/novelworks-docs/fr/writing/universe/) : vos notes sur le monde du jeu (jamais exportées). |
+| 28 | L’[habillage en images](/novelworks-docs/fr/game-ui/picture-skin/) : vos propres images pour les boutons et les cadres, et des images de fond pour les écrans de menu. |
+| 29 | Les [cinématiques](/novelworks-docs/fr/writing/cinematics-and-video/), et les vidéos WebM comme expressions des personnages. |
 
 ## Ouvrir un projet plus ancien
 

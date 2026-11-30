@@ -3,9 +3,9 @@ title: Exportação para web
 description: Transforme seu jogo em uma pasta e um .zip que rodam em qualquer navegador, no computador e no celular.
 ---
 
-Escolha **{ui.native.menu.file} → {ui.native.menu.exportForWeb}** (**Cmd+E** / **Ctrl+E**). O NovelWorks cria uma versão do seu jogo que roda em qualquer navegador, no computador e no celular: **uma pasta e um .zip** prontos para compartilhar ou enviar. O comando precisa de um projeto aberto e não está disponível enquanto você joga.
+Clique em **{ui.workshop.menu.button}** na barra superior, ao lado de **{ui.topBar.play}**, e escolha **{ui.topBar.exportZip}**. Você também pode escolher **{ui.native.menu.file} → {ui.native.menu.exportForWeb}** (**Cmd+E** / **Ctrl+E**). Os dois abrem a mesma janela. O NovelWorks cria uma versão do seu jogo que roda em qualquer navegador, no computador e no celular: **uma pasta e um .zip** prontos para compartilhar ou enviar. O comando precisa de um projeto aberto e não está disponível enquanto você joga.
 
-Na **demo**, você pode exportar jogos de 5 cenas ou menos que fiquem dentro dos [limites da demo](/novelworks-docs/pt-br/reference/licenses-and-editions/): veja [A demo gratuita](/novelworks-docs/pt-br/getting-started/demo-edition/). Na versão completa, o NovelWorks pede que você [a ative](/novelworks-docs/pt-br/getting-started/install-and-activate/) a cada exportação, até você ativar.
+Na **demo**, você pode exportar jogos de 5 cenas ou menos que fiquem dentro dos [limites da demo](/novelworks-docs/pt-br/reference/licenses-and-editions/): veja [A demo gratuita](/novelworks-docs/pt-br/getting-started/demo-edition/). Na versão completa do itch.io, o NovelWorks pede que você [a ative](/novelworks-docs/pt-br/getting-started/install-and-activate/) a cada exportação, até você ativar. A versão Steam nunca pede.
 
 ## Os passos
 
@@ -21,6 +21,8 @@ Na **demo**, você pode exportar jogos de 5 cenas ou menos que fiquem dentro dos
 
 Se algumas imagens não foram encontradas na pasta de assets do seu projeto, a janela as lista (“N imagens não foram encontradas… e não puderam ser incluídas”). A exportação continua dando certo.
 
+Só são exportados os arquivos que estão de verdade dentro da pasta `assets` do seu projeto. Um arquivo que é só um atalho para um arquivo em outro lugar do computador (um link simbólico) conta como não encontrado. Isso vale para imagens, vídeos e sons.
+
 A janela também informa o **tamanho de jogo recomendado** (a resolução do seu projeto) e lembra de testar o jogo em navegadores de computador e de celular.
 
 ## O que você recebe
@@ -32,7 +34,12 @@ O NovelWorks cria, dentro da pasta que você escolheu:
 
 As imagens, os vídeos e os sons são copiados como estão, sem redimensionar nem converter. As expressões e os avatares de um personagem são todos incluídos quando o personagem aparece ou fala. As peças do guarda-roupa só são incluídas se alguma roupa as usar.
 
-Se já existe uma pasta de exportação com o mesmo nome e ela é uma exportação anterior, ela é substituída. Se for outra coisa, o NovelWorks recusa e pede que você escolha outra pasta, para nunca sobrescrever seus arquivos.
+A nova exportação é feita primeiro ao lado da anterior, em uma pasta temporária. A exportação anterior só é substituída quando a nova está completa, então uma exportação que falha nunca deixa você sem um jogo que funcione.
+
+Se já existe uma pasta com o mesmo nome:
+
+- uma exportação anterior **deste mesmo jogo** é substituída;
+- uma pasta que não é uma exportação, a exportação de **outro jogo com o mesmo título**, ou uma exportação em que **você adicionou arquivos** ao lado do `index.html`, nunca é substituída. O NovelWorks recusa e pede que você escolha outra pasta, para não perder nada. (Arquivos que o seu computador cria sozinho, como `.DS_Store` ou `Thumbs.db`, não contam.)
 
 ### Vídeos e sons
 
@@ -64,7 +71,8 @@ Seus dados de escrita privados são apagados antes da exportação: as **notas**
 | O Novelworks não tem permissão para salvar nesta pasta. | Escolha outra pasta, como Documentos ou Mesa. |
 | O disco está cheio. | Libere espaço ou escolha uma pasta em outro disco. |
 | Esta pasta não existe mais. | Escolha outra pasta. |
-| Já existe uma pasta chamada “…” aí e ela não é uma exportação anterior. | Escolha outra pasta. |
+| Já existe uma pasta chamada “…” aí e ela não é uma exportação anterior. Escolha outra pasta. | Escolha outra pasta. |
+| Já existe uma pasta chamada “…” com outro jogo ou com arquivos que você adicionou. Escolha outra pasta para não perder nada. | Escolha outra pasta, ou tire os seus próprios arquivos da pasta de exportação. |
 | Ative o NovelWorks para exportar jogos. | Abra **{ui.native.role.help} → {ui.native.menu.activateNovelWorks}** |
 | A demo exporta jogos de até 5 cenas, e o seu projeto tem N. | Só na demo. Exclua cenas ou adquira a versão completa. |
 | Este projeto ultrapassa o que a demo pode exportar: … | Só na demo. Remova o que a mensagem lista, ou obtenha a versão completa. |
@@ -72,4 +80,4 @@ Seus dados de escrita privados são apagados antes da exportação: as **notas**
 
 ## Publicar
 
-Para colocar seu jogo on-line, veja [Publicar no itch.io](/novelworks-docs/pt-br/publish/itch-io/), ou use qualquer hospedagem web que sirva jogos em HTML.
+Para colocar seu jogo on-line, veja [Publicar no itch.io](/novelworks-docs/pt-br/publish/itch-io/), ou use qualquer hospedagem web que sirva jogos em HTML. Na versão Steam, você também pode compartilhar sua história no Steam Workshop: veja [Publicar no Steam Workshop](/novelworks-docs/pt-br/publish/steam-workshop/).

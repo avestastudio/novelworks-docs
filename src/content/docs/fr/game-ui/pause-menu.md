@@ -10,6 +10,8 @@ Le **{ui.gameUI.pauseMenu}** « s’ouvre par un clic droit ou Échap ». Sur 
 - **{ui.gameUIInspector.buttonStyle}** : « {tx.gameUIInspector.sameAsFontsColors} » par défaut.
 - **{ui.gameUIInspector.panelColor}** : « {tx.gameUIInspector.sameAsTheDialogueBox} » par défaut.
 - **{ui.gameUIInspector.textColor}** : « {tx.gameUIInspector.sameAsTheTextColor} » par défaut.
+- **{ui.gameUIInspector.skinChoiceButtons}** : par défaut, l’image de bouton choisie dans {ui.gameUI.fontsColors}, s’il y en a une. Vous pouvez donner à cet écran sa propre image, ou garder ses couleurs. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
+- **{ui.gameUIInspector.skinChoiceFrame}** : le même choix pour le panneau. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
 
 ## Les boutons
 

@@ -31,7 +31,7 @@ description: 为你的游戏添加滚动的制作人员名单，可以放在标�
 
 ## 外观
 
-你可以设置{ui.gameUIInspector.backgroundColor}、{ui.gameUIInspector.textColor}和{ui.gameUIInspector.buttonStyle}。{ui.gameUIInspector.resetToDefault}会重置整个页面，而不仅仅是外观：你的内容会被移除，名单也会关闭。NovelWorks 会先询问你，{ui.topBar.undo}可以把它们恢复回来。
+你可以设置{ui.gameUIInspector.backgroundColor}、{ui.gameUIInspector.textColor}和{ui.gameUIInspector.buttonStyle}。这个画面还有一个 {ui.gameUIInspector.skinChoiceButtons} 选项（默认使用在 {ui.gameUI.fontsColors} 中设置的按钮图片，如果有的话），以及一张可选的 {ui.gameUIInspector.skinBackground}，它会盖住整个画面。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。{ui.gameUIInspector.resetToDefault}会重置整个页面，而不仅仅是外观：你的内容会被移除，名单也会关闭。NovelWorks 会先询问你，{ui.topBar.undo}可以把它们恢复回来。
 
 ## 在游戏中
 

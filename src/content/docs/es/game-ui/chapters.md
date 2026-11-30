@@ -37,6 +37,6 @@ Ve a **{ui.topBar.gameUI}** y elige **{ui.gameUI.chapters}** en la lista de pant
 
 ![La pantalla Capítulos en la Interfaz del juego, con sus colores y una vista previa de la lista de capítulos.](/novelworks-docs/screenshots/game-ui-chapters.png)
 
-Puedes definir **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** y **{ui.gameUIInspector.buttonStyle}**. **{ui.gameUIInspector.resetToDefault}** deja esta pantalla como estaba.
+Puedes definir **{ui.gameUIInspector.backgroundColor}**, **{ui.gameUIInspector.textColor}** y **{ui.gameUIInspector.buttonStyle}**. Esta pantalla también tiene una opción **{ui.gameUIInspector.skinChoiceButtons}** (por defecto, la imagen de botón elegida en {ui.gameUI.fontsColors}, si la hay) y una **{ui.gameUIInspector.skinBackground}** opcional que cubre toda la pantalla. Consulta [Aspecto con imágenes](/novelworks-docs/es/game-ui/picture-skin/). **{ui.gameUIInspector.resetToDefault}** deja esta pantalla como estaba.
 
 La vista previa muestra tus capítulos, o tres ejemplos si todavía no tienes ninguno, con el último aún bloqueado.

@@ -88,6 +88,13 @@ description: 编辑器会在哪些地方提醒你出了问题，以及完整的�
 | 玩家永远无法打开地图：游戏没有起始场景。 | 设置一个起始场景。 |
 | 玩家永远无法打开地图：地图按钮已关闭 / 正在等待“{tx.moments.showMap}”片段，而且无法到达任何“{tx.moments.showMap}”片段。请添加一个，或设为始终可用。 | 添加一个“{tx.moments.showMap}”片段，或更改地图的可用时机。 |
 
+## 过场动画
+
+| 警告 | 应对办法 |
+|---|---|
+| {tx.shared.problems.pickCinematicVideo} | 选择一个视频。在此之前，游戏会跳过这个片段。 |
+| {tx.shared.problems.cinematicVideoDeleted} | 另选一个视频。请看[过场动画和视频角色](/novelworks-docs/zh-cn/writing/cinematics-and-video/)。 |
+
 ## 整个游戏（导出窗口）
 
 | 警告 | 应对办法 |

@@ -19,6 +19,7 @@ description: "ストーリー上に表示される読み進めの操作です。
 - 「{ui.quickMenu.textSize}」:基本の文字サイズの60〜140 %です(初期設定は80)。
 - 「{ui.quickMenu.buttonColor}」:初期設定は半透明の暗い背景です。リンクをクリックすると初期設定に戻ります。
 - 「{ui.gameUIInspector.textColor}」:初期設定は「{tx.gameUIInspector.sameAsTheTextColor}」です。
+- 「{ui.gameUIInspector.skinChoiceButtons}」:初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います。この画面だけの画像にすることも、色のままにすることもできます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 
 ## 表示するボタン
 

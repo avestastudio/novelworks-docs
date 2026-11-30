@@ -26,6 +26,7 @@ description: "名字和台词出现的地方：位置、大小、背景、文字
 选择 {ui.gameUIInspector.color} 或 {ui.gameUIInspector.image}。
 
 - {ui.gameUIInspector.color}：一种颜色和一个 {ui.gameUIInspector.opacity}（0 到 100 %，默认 80）。这个颜色也是选择按钮、暂停菜单和其他面板（“{tx.gameUIInspector.sameAsTheDialogueBox}”）以及名字标签的默认颜色。即使方框本身用了图片，这一点也不变：这时颜色和不透明度不再显示在方框上，但仍然会给那些按钮和面板上色。
+  如果 {ui.gameUI.fontsColors} 里有边框图片，方框也会使用它，这里还会出现一个 {ui.gameUIInspector.skinChoiceFrame} 选项：{ui.gameUIInspector.skinGeneral} 或 {ui.gameUIInspector.skinNone}（只用颜色）。请看[图片皮肤](/novelworks-docs/zh-cn/game-ui/picture-skin/)。
 - {ui.gameUIInspector.image}：任意一张图片。透明的部分仍然保持透明，所以你可以用气泡、卷轴或任何形状。选择它的适配方式：
   - {ui.gameUIInspector.stretch}：铺满整个方框（图片可能看起来被压扁）；
   - {ui.gameUIInspector.fit}：显示完整的图片，保持它的形状；

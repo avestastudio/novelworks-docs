@@ -26,6 +26,7 @@ La carte du modèle actuel est mise en évidence jusqu’à ce que vous changiez
 Choisissez **{ui.gameUIInspector.color}** ou **{ui.gameUIInspector.image}**.
 
 - **{ui.gameUIInspector.color}** : une couleur et une **{ui.gameUIInspector.opacity}** (de 0 à 100 %, 80 par défaut). Cette couleur est aussi la couleur par défaut des boutons de choix, du menu pause et d’autres panneaux (« {tx.gameUIInspector.sameAsTheDialogueBox} »), ainsi que de l’onglet du nom. C’est toujours vrai quand la boîte elle-même utilise une image : la couleur et l’opacité ne se voient alors plus sur la boîte, mais elles colorent encore ces boutons et ces panneaux.
+  Si {ui.gameUI.fontsColors} a une image de cadre, la boîte l’utilise aussi, et un choix **{ui.gameUIInspector.skinChoiceFrame}** apparaît ici : **{ui.gameUIInspector.skinGeneral}** ou **{ui.gameUIInspector.skinNone}** (la couleur seule). Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
 - **{ui.gameUIInspector.image}** : n’importe quelle image. Les parties transparentes restent transparentes, donc vous pouvez utiliser des bulles, des parchemins ou n’importe quelle forme. Choisissez comment elle s’adapte :
   - **{ui.gameUIInspector.stretch}** : remplit toute la boîte (l’image peut paraître écrasée) ;
   - **{ui.gameUIInspector.fit}** : l’image entière, en gardant sa forme ;

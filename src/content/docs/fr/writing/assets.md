@@ -7,8 +7,8 @@ Chaque image de votre jeu est une **image** de votre projet : décors, images d
 
 ## Formats et limites
 
-- Images : **PNG, JPG, WebP et GIF** (aussi `.jpeg`). Les fichiers GIF et WebP animés bougent dans le jeu.
-- Vidéos : **MP4 et WebM**, acceptés dans l’onglet Ressources, quand vous déposez des fichiers sur la fenêtre, et là où vous choisissez le décor d’un moment.
+- Images : **PNG, JPG, WebP et GIF** (aussi `.jpeg`). Les fichiers GIF, WebP et PNG animés bougent dans le jeu.
+- Vidéos : **MP4 et WebM**, acceptés dans l’onglet Ressources, quand vous déposez des fichiers sur la fenêtre, là où vous choisissez le décor d’un moment, pour une [cinématique](/novelworks-docs/fr/writing/cinematics-and-video/), et (WebM seulement) pour l’expression d’un personnage.
 - Sons : **MP3, OGG et WAV**.
 - Jusqu’à **50 Mo** par image. Les autres fichiers sont ignorés, et NovelWorks les liste. Les vidéos et les sons ne sont jamais refusés à cause de leur taille, mais au-delà de 40 Mo de vidéo, un message prévient qu’un jeu web avec de la vidéo met plus de temps à charger.
 - Rien n’est redimensionné ni converti. Un décor plus petit que l’écran du jeu est étiré et peut paraître flou, et la fenêtre d’importation vous en avertit.
@@ -21,9 +21,13 @@ Trois façons :
 - **Faites glisser des fichiers sur la fenêtre de l’éditeur.** Une surcouche affiche « {tx.dropOverlay.dropYourImagesHere} ». Après un dépôt, l’onglet Ressources s’ouvre.
 - Utilisez le raccourci d’importation d’un sélecteur, par exemple quand vous choisissez un décor ou une expression, ou le bouton d’importation de l’[onglet Son](/novelworks-docs/fr/writing/sound/).
 
-Une fenêtre vous demande alors de vérifier **{ui.importDialog.name}** et **{ui.importDialog.type}** pour chaque image. NovelWorks devine le type pour vous faire gagner du temps : une image avec de la transparence est devinée comme un sprite, une image en paysage ou carrée comme un décor, une image en portrait comme un sprite. Une vidéo commence comme un décor, et ne peut être qu’un Décor ou une CG. Un son de moins de 1 Mo est deviné comme un bruitage, un son plus lourd comme une musique. Vous pouvez changer chaque choix. **{ui.dialogs.cancel}** ne copie rien.
+Une fenêtre vous demande alors de vérifier **{ui.importDialog.name}** et **{ui.importDialog.type}** pour chaque image. NovelWorks devine le type pour vous faire gagner du temps : une image avec de la transparence est devinée comme un sprite, une image en paysage ou carrée comme un décor, une image en portrait comme un sprite. Une vidéo commence comme un décor, et peut être un Décor, une CG ou, pour un WebM seulement, un Sprite de personnage (un MP4 est refusé pour un personnage : voir [Cinématiques et personnages en vidéo](/novelworks-docs/fr/writing/cinematics-and-video/)). Un son de moins de 1 Mo est deviné comme un bruitage, un son plus lourd comme une musique. Vous pouvez changer chaque choix. **{ui.dialogs.cancel}** ne copie rien.
 
 Pour un **sprite de personnage**, vous pouvez aussi choisir **{ui.importDialog.addToCharacter}** : un personnage existant, ou **{ui.importDialog.newCharacter}**, et le **{ui.importDialog.expressionName}**. Si un fichier s’appelle par exemple `mia_happy` et qu’un personnage s’appelle Mia, NovelWorks propose de lui-même Mia et « happy ». Avec plusieurs images, vous pouvez régler le type ou le personnage de toutes en une fois.
+
+## Importer une animation
+
+Le petit bouton en forme de clap à côté de **{ui.assetsTab.import}** importe une animation. Il transforme un dossier d’images PNG numérotées, exportées par Live2D ou par un autre logiciel d’animation, en une seule image animée, à 24, 30 ou 60 images par seconde. Il accepte aussi un GIF ou un WebP animé tel quel. Voir [Animations : séquences PNG et Live2D](/novelworks-docs/fr/writing/animations/).
 
 ## Types d’images
 
@@ -53,7 +57,7 @@ Des pastilles filtrent la liste par type, avec le nombre de fichiers de chacun. 
 
 Faites un clic droit sur une image pour **{ui.contextMenus.rename}**, **{ui.contextMenus.showUsages}** et **{ui.contextMenus.delete}**.
 
-Les noms de fichiers sont nettoyés (les caractères qu’un nom de fichier ne peut pas contenir sont retirés), et si un nom est déjà pris, le nouveau fichier devient `name-2.png`, `name-3.png`… Un fichier existant n’est jamais écrasé.
+Les noms de fichiers sont nettoyés (les caractères qu’un nom de fichier ne peut pas contenir sont retirés), et si un nom est déjà pris, le nouveau fichier devient `name-2.png`, `name-3.png`… Un nom compte aussi comme pris quand une image que vous avez supprimée l’utilise encore dans les sauvegardes de secours du projet. Un fichier existant n’est jamais écrasé : restaurer une sauvegarde de secours ramène donc toujours la bonne image.
 
 ## Remplacer une image
 

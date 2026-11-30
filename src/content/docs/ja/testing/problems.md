@@ -88,6 +88,13 @@ description: ストーリーのおかしな点をエディターが知らせる�
 | プレイヤーはマップを開けません。ゲームに開始シーンがありません。 | 開始シーンを設定してください。 |
 | プレイヤーはマップを開けません。マップボタンはオフ / 「{tx.moments.showMap}」カットを待っていて、「{tx.moments.showMap}」カットに到達できません。カットを追加するか、マップを常に使えるようにしてください。 | 「{tx.moments.showMap}」カットを追加するか、マップの使える条件を変えてください。 |
 
+## ムービー
+
+| 警告 | 対処 |
+|---|---|
+| {tx.shared.problems.pickCinematicVideo} | 動画を選んでください。それまで、ゲームはこのカットを飛ばします。 |
+| {tx.shared.problems.cinematicVideoDeleted} | 別の動画を選んでください。[ムービーと動画の中のキャラクター](/novelworks-docs/ja/writing/cinematics-and-video/)を見てください。 |
+
 ## ゲーム全体（書き出しウインドウ）
 
 | 警告 | 対処 |

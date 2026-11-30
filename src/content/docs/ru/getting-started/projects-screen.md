@@ -19,28 +19,43 @@ description: Как открывать, находить и создавать �
 
 - Кнопка «{ui.projectHub.open}» открывает папку проекта с вашего компьютера. Сочетание клавиш: **Cmd+O** на Mac и **Ctrl+O** в Windows.
 - Кнопка «{ui.projectHub.newProject}» начинает новый проект (**Cmd+N** / **Ctrl+N**).
+- Кнопка «{ui.uiTemplates.new}» сохраняет вид одного из ваших проектов как шаблон для всех ваших проектов. Она появляется, когда у вас есть хотя бы один проект. Вы выбираете проект, а он при этом не открывается и не меняется. Смотрите [Шаблоны](/novelworks-docs/ru/game-ui/templates/).
 - Поле поиска («{ui.projectHub.searchProjects}») фильтрует по названию или папке. Клавиша **Esc** очищает его, а стрелка вниз переходит к первому результату.
 
 Кнопка **…** в строке (или щелчок по строке правой кнопкой мыши) открывает меню:
 
 - «{ui.projectHub.open_ed077f}»;
 - «{ui.projectHub.showInFinder}» на Mac, «{ui.projectHub.showInExplorer}» в Windows;
+- в версиях для Steam — «{ui.workshop.menu.publish}»: открывает окно публикации для сохранённой версии проекта, не открывая сам проект. Ничего не отправляется, пока вы не заполните окно и не подтвердите. В демоверсии для Steam здесь сказано, что публикация доступна в полной версии. Пункт неактивен, если папку проекта не удаётся найти. Смотрите [Публикация в Steam Workshop](/novelworks-docs/ru/publish/steam-workshop/);
 - «{ui.projectHub.removeFromList}»: убирает проект только из этого списка.
 
 Если вы переместили или удалили папку проекта, его строка становится серой и в ней написано «{ui.projectHub.folderNotFound}». Нажмите «{ui.projectHub.locate}» и выберите новое место папки.
 
-В левой части экрана также есть «{ui.projectHub.reportABug}», номер версии и, в полной версии до активации, «{ui.projectHub.activateNovelWorks}».
+В левой части экрана также есть «{ui.projectHub.reportABug}», номер версии и, в полной версии с itch.io до активации, «{ui.projectHub.activateNovelWorks}».
+
+## Библиотека (версия для Steam)
+
+В версии для Steam в левой колонке под разделом «{ui.projectHub.projects}» есть второй раздел: «{ui.library.title}». Число рядом с ним показывает, сколько новых публикаций появилось в Workshop с вашего последнего визита. В Библиотеке три вкладки:
+
+- «{ui.discover.tab}»: новейшие истории и шаблоны из Steam Workshop, которые можно добавить одним нажатием;
+- «{ui.library.mineTab}»: истории, которые вы добавили (вы читаете их в отдельном окне, только для чтения), и добавленные шаблоны;
+- «{ui.myPublications.tab}»: всё, что вы опубликовали, с кнопкой «{ui.myPublications.edit}» у каждой публикации.
+
+Смотрите [Библиотека, Обзор и Мои публикации](/novelworks-docs/ru/publish/workshop-library/). В демоверсии для Steam Библиотека только сообщает, что она доступна в полной версии. В версии с itch.io Библиотеки нет.
 
 ## Создание нового проекта
 
 Нажмите кнопку «{ui.projectHub.newProject}».
 
+![Окно «Новый проект»: слева стили на выбор, под ними ваши собственные шаблоны, функции, а справа название и расположение проекта.](/novelworks-docs/screenshots/new-project-look.png)
+
 1. Введите «{ui.newProjectScreen.projectName}». NovelWorks убирает символы, которых не может быть в названии папки (`/ \ : * ? " < > |`), и сообщает, если название пустое или уже занято.
 2. Проверьте поле «{ui.newProjectScreen.location}». Сначала там стоит место, которое вы использовали в последний раз, или Документы → NovelWorks. Нажмите «{ui.newProjectScreen.browse}», чтобы выбрать другое место. Строка «{ui.newProjectScreen.willBeCreatedIn}» показывает итоговую папку.
-3. При желании отметьте «{ui.newProjectScreen.features}», которые нужны вашей игре: «{ui.shared.features.inventory}» и «{ui.shared.features.map}». По умолчанию все они выключены, и позже их можно включать и выключать, ничего не теряя.
-4. Нажмите «{ui.newProjectScreen.createProject}» (или клавишу **Enter**). Клавиша **Esc** отменяет создание.
+3. Выберите «{ui.newProjectScreen.look}»: оформление меню и текстового окна. Выберите один из стилей NovelWorks ({ui.uiTemplates.look.classic}, {ui.uiTemplates.look.darkNight}, {ui.uiTemplates.look.soft} или {ui.uiTemplates.look.minimal}) или, в разделе «{ui.uiTemplates.tabMineLoading}», один из сохранённых вами шаблонов. Сначала выбран стиль «{ui.uiTemplates.look.classic}». Если вы выбрали свой шаблон, его картинки копируются в папку `assets` нового проекта. Стиль можно поменять позже в режиме «Интерфейс игры». Смотрите [Шаблоны](/novelworks-docs/ru/game-ui/templates/). Если сохранённый шаблон не удаётся прочитать, NovelWorks сообщает «{tx.native.ipc.lookNotUsable}» и ничего не создаёт.
+4. При желании отметьте «{ui.newProjectScreen.features}», которые нужны вашей игре: «{ui.shared.features.inventory}» и «{ui.shared.features.map}». По умолчанию все они выключены, и позже их можно включать и выключать, ничего не теряя.
+5. Нажмите «{ui.newProjectScreen.createProject}» (или клавишу **Enter**). Клавиша **Esc** отменяет создание.
 
-NovelWorks создаёт папку с файлом `project.json` и пустой папкой `assets` и открывает проект с одной сценой «{tx.shared.project.firstScene}», в которой одна пустая реплика диалога. Папка `backups` появляется при первом создании резервной копии.
+NovelWorks создаёт папку с файлом `project.json` и папкой `assets` (пустой, если выбранный стиль не принёс картинок) и открывает проект с одной сценой «{tx.shared.project.firstScene}», в которой одна пустая реплика диалога. Папка `backups` появляется при первом создании резервной копии.
 
 ## Что лежит в папке проекта
 

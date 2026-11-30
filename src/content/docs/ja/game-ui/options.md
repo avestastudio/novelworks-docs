@@ -3,7 +3,7 @@ title: プレイヤーオプション
 description: プレイヤーが文字サイズ、速度、フォント、コントラストを選ぶ画面と、制作者が決められることです。
 ---
 
-「{ui.gameUI.options}」画面では、プレイヤーがゲームを自分に合わせて調整します。制作者が決められるのは**見た目**です。オプションの項目はどのゲームでも同じで、非表示にすることはできません。3つの音量は、ゲームにサウンドがあるときだけ表示されます。
+「{ui.gameUI.options}」画面では、プレイヤーがゲームを自分に合わせて調整します。制作者が決められるのは見た目です。オプションの項目はどのゲームでも同じで、非表示にすることはできません。3つの音量は、ゲームにサウンドがあるときだけ表示されます。
 
 ## 変更できること
 
@@ -12,6 +12,8 @@ description: プレイヤーが文字サイズ、速度、フォント、コン�
 - 「{ui.gameUIInspector.backgroundColor}」:初期設定はタイトル画面の色で、少し透けています。
 - 「{ui.gameUIInspector.textColor}」:初期設定は「{tx.gameUIInspector.sameAsTheTextColor}」です。
 - 「{ui.gameUIInspector.buttonStyle}」:ボタンのスタイルです。
+- 「{ui.gameUIInspector.skinChoiceButtons}」:初期設定では、「{ui.gameUI.fontsColors}」で選んだボタンの画像があれば、それを使います。この画面だけの画像にすることも、色のままにすることもできます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
+- 「{ui.gameUIInspector.skinBackground}」:任意です。背景色の上から、画面全体をおおいます。[画像スキン](/novelworks-docs/ja/game-ui/picture-skin/)を参照してください。
 
 ## プレイヤーが選べること
 

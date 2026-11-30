@@ -7,8 +7,8 @@ Cada imagen de tu juego es un **recurso** de tu proyecto: fondos, imágenes de p
 
 ## Formatos y límites
 
-- Imágenes: **PNG, JPG, WebP y GIF** (también `.jpeg`). Los archivos GIF y WebP animados se mueven en el juego.
-- Vídeos: **MP4 y WebM**, aceptados en la pestaña Recursos, al soltar archivos en la ventana y donde eliges el fondo de un momento.
+- Imágenes: **PNG, JPG, WebP y GIF** (también `.jpeg`). Los archivos GIF, WebP y PNG animados se mueven en el juego.
+- Vídeos: **MP4 y WebM**, aceptados en la pestaña Recursos, al soltar archivos en la ventana, donde eliges el fondo de un momento, para una [cinemática](/novelworks-docs/es/writing/cinematics-and-video/) y (solo WebM) para la expresión de un personaje.
 - Sonidos: **MP3, OGG y WAV**.
 - Hasta **50 MB** por imagen. Los demás archivos se omiten y NovelWorks te los enumera. Los vídeos y los sonidos nunca se rechazan por su tamaño, pero por encima de 40 MB de vídeo un mensaje avisa de que un juego web con vídeo tarda más en cargar.
 - No se redimensiona ni se convierte nada. Un fondo más pequeño que la pantalla del juego se estira y puede verse borroso, y la ventana de importación te avisa.
@@ -21,9 +21,13 @@ Tres formas:
 - **Arrastra archivos a la ventana del editor.** Una capa dice «{tx.dropOverlay.dropYourImagesHere}». Después de soltarlos, se abre la pestaña Recursos.
 - Usa el atajo de importación de un selector, por ejemplo cuando eliges un fondo o una expresión, o el botón de importación de la [pestaña Sonido](/novelworks-docs/es/writing/sound/).
 
-Una ventana te pide entonces que revises **{ui.importDialog.name}** y **{ui.importDialog.type}** de cada imagen. NovelWorks adivina el tipo para ahorrarte tiempo: una imagen con transparencia se supone un sprite, una imagen apaisada o cuadrada se supone un fondo y una imagen vertical se supone un sprite. Un vídeo empieza como fondo, y solo puede ser un Fondo o un CG. Un sonido de menos de 1 MB se supone un efecto de sonido, y uno más grande, música. Puedes cambiar cada suposición. **{ui.dialogs.cancel}** no copia nada.
+Una ventana te pide entonces que revises **{ui.importDialog.name}** y **{ui.importDialog.type}** de cada imagen. NovelWorks adivina el tipo para ahorrarte tiempo: una imagen con transparencia se supone un sprite, una imagen apaisada o cuadrada se supone un fondo y una imagen vertical se supone un sprite. Un vídeo empieza como fondo, y puede ser un Fondo, un CG o, solo si es WebM, un Sprite de personaje (un MP4 se rechaza para un personaje: mira [Cinemáticas y personajes en vídeo](/novelworks-docs/es/writing/cinematics-and-video/)). Un sonido de menos de 1 MB se supone un efecto de sonido, y uno más grande, música. Puedes cambiar cada suposición. **{ui.dialogs.cancel}** no copia nada.
 
 Para un **sprite de personaje** también puedes elegir **{ui.importDialog.addToCharacter}**: un personaje existente, o **{ui.importDialog.newCharacter}**, y el **{ui.importDialog.expressionName}**. Si un archivo se llama como `mia_happy` y hay un personaje que se llama Mia, NovelWorks propone por sí solo Mia y «happy». Con varias imágenes, puedes definir el tipo o el personaje de todas a la vez.
+
+## Importar una animación
+
+El pequeño botón de claqueta junto a **{ui.assetsTab.import}** importa una animación. Convierte una carpeta de imágenes PNG numeradas, exportada por Live2D o cualquier otro programa de animación, en una sola imagen animada, a 24, 30 o 60 imágenes por segundo. También acepta un GIF o un WebP animado tal cual. Mira [Animaciones: secuencias PNG y Live2D](/novelworks-docs/es/writing/animations/).
 
 ## Tipos de imagen
 
@@ -53,7 +57,7 @@ Unas fichas filtran la lista por tipo, con el número de archivos de cada uno. T
 
 Haz clic derecho en una imagen para ver **{ui.contextMenus.rename}**, **{ui.contextMenus.showUsages}** y **{ui.contextMenus.delete}**.
 
-Los nombres de archivo se limpian (se quitan los caracteres que un nombre de archivo no puede contener) y, si un nombre ya está ocupado, el archivo nuevo pasa a ser `name-2.png`, `name-3.png`… Nunca se sobrescribe un archivo existente.
+Los nombres de archivo se limpian (se quitan los caracteres que un nombre de archivo no puede contener) y, si un nombre ya está ocupado, el archivo nuevo pasa a ser `name-2.png`, `name-3.png`… Un nombre también cuenta como ocupado cuando una imagen que borraste todavía lo usa en las copias de seguridad del proyecto. Nunca se sobrescribe un archivo existente, así que restaurar una copia de seguridad siempre recupera la imagen correcta.
 
 ## Reemplazar una imagen
 

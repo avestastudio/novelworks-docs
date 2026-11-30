@@ -10,6 +10,7 @@ Les **{ui.gameUI.notices}** sont des messages courts comme « Vous avez obtenu�
 - **{ui.gameUIInspector.position}** : en haut (par défaut), au centre ou en bas.
 - **{ui.gameUIInspector.backgroundColor}** : « {tx.gameUIInspector.sameAsTheDialogueBox} » par défaut.
 - **{ui.gameUIInspector.textColor}** : « {tx.gameUIInspector.sameAsTheTextColor} » par défaut.
+- **{ui.gameUIInspector.skinChoiceFrame}** : par défaut, l’image de cadre choisie dans {ui.gameUI.fontsColors}, s’il y en a une. Vous pouvez donner aux notifications leur propre image, ou garder leurs couleurs. Voir [Habillage en images](/novelworks-docs/fr/game-ui/picture-skin/).
 - **{ui.gameUIInspector.shownFor}** : le temps que « Vous avez obtenu : … » et « Vous avez perdu : … » restent à l’écran, de 1 à 10 secondes (2,5 par défaut).
 
 ## Ce qu’elles disent
