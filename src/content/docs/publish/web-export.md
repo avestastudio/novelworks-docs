@@ -21,7 +21,7 @@ In the **demo**, you can export games of 5 scenes or fewer that stay within the 
 
 If some pictures were not found in your project's assets folder, the window lists them ("N pictures were not found… and could not be included"). The export still succeeds.
 
-Only files that are really inside your project's `assets` folder are exported. A file that is only a link (a shortcut or alias) to a picture somewhere else on your computer counts as not found.
+Only files that are really inside your project's `assets` folder are exported. A file that is only a link to a file somewhere else on your computer (a symbolic link) counts as not found. This is true for pictures, videos and sounds.
 
 The window also tells you the **recommended game size** (the resolution of your project), and to check the game in desktop and mobile browsers.
 

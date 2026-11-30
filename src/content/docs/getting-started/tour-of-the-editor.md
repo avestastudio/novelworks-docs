@@ -23,10 +23,10 @@ From left to right:
 - **{ui.topBar.undo}** and **{ui.topBar.redo}** arrows.
 - **{ui.topBar.save}**.
 - **{ui.topBar.playFromHere}** plays from the selected moment. In the Map workspace it becomes **{ui.topBar.testMap}**.
-- {ui.workshop.menu.button} opens a small menu: {ui.topBar.exportZip} (see [Web export](/novelworks-docs/publish/web-export/)) and, in the Steam versions (full version and demo), {ui.workshop.menu.publish} ({ui.workshop.menu.update} once the story is published; see [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/)).
+- {ui.workshop.menu.button} opens a small menu. In the Steam versions (full version and demo), it starts with {ui.workshop.menu.publish} ({ui.workshop.menu.update} once the story is published; see [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/)). Then comes {ui.topBar.exportZip}, in every version (see [Web export](/novelworks-docs/publish/web-export/)).
 - **{ui.topBar.play}** plays from the title screen.
 
-On a narrow window the mode names and the "{tx.leftPanel.playFromHere}" label shrink to icons.
+On a narrow window the mode names and the "{tx.leftPanel.playFromHere}" and "{tx.workshop.menu.button}" labels shrink to icons. Point at an icon to see its name.
 
 ## The left panel
 

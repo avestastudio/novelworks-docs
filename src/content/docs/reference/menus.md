@@ -63,7 +63,7 @@ This menu is not in the menu bar: it opens from the **{ui.workshop.menu.button}*
 
 | Item | What it does |
 |---|---|
-| {ui.workshop.menu.publish} | Steam version only. Publishes your story on the Steam Workshop. Once it is published, the item reads {ui.workshop.menu.update}. In the Steam demo, it says that publishing is in the full version. See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/). |
+| {ui.workshop.menu.publish} | Steam versions only (full version and demo). Publishes your story on the Steam Workshop. Once it is published, the item reads {ui.workshop.menu.update}. In the Steam demo, it says that publishing is in the full version. See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/). |
 | {ui.topBar.exportZip} | The same as {ui.native.menu.file} → {ui.native.menu.exportForWeb}. See [Web export](/novelworks-docs/publish/web-export/). |
 
 ## Menus of the projects screen

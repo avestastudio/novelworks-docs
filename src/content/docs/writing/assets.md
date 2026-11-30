@@ -57,7 +57,7 @@ Chips filter the list by type, with the number of files in each. All sounds are 
 
 Right-click a picture for **{ui.contextMenus.rename}**, **{ui.contextMenus.showUsages}** and **{ui.contextMenus.delete}**.
 
-File names are cleaned up (characters that a file name cannot contain are removed), and if a name is already taken the new file becomes `name-2.png`, `name-3.png`… An existing file is never overwritten.
+File names are cleaned up (characters that a file name cannot contain are removed), and if a name is already taken the new file becomes `name-2.png`, `name-3.png`… A name counts as taken also when a picture you deleted still uses it in the project's backups. An existing file is never overwritten, so restoring a backup always brings back the right picture.
 
 ## Replace a picture
 

@@ -19,14 +19,14 @@ Above the list:
 
 - **{ui.projectHub.open}** opens a project folder from your computer. The shortcut is **Cmd+O** on a Mac and **Ctrl+O** on Windows.
 - **{ui.projectHub.newProject}** starts a new project (**Cmd+N** / **Ctrl+N**).
-- **{ui.uiTemplates.new}** keeps the look of one of your projects as a template, for all your projects. You choose the project; it is not opened or changed. See [Templates](/novelworks-docs/game-ui/templates/).
+- **{ui.uiTemplates.new}** keeps the look of one of your projects as a template, for all your projects. It shows once you have at least one project. You choose the project; it is not opened or changed. See [Templates](/novelworks-docs/game-ui/templates/).
 - The search box (**{ui.projectHub.searchProjects}**) filters by name or folder. **Esc** clears it and the down arrow jumps to the first result.
 
 The **…** button on a row (or a right-click on it) opens a menu:
 
 - **{ui.projectHub.open_ed077f}**;
 - **{ui.projectHub.showInFinder}** on a Mac, **{ui.projectHub.showInExplorer}** on Windows;
-- in the Steam version, **{ui.workshop.menu.publish}**: publishes the saved version of the project without opening it. See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/);
+- in the Steam versions, **{ui.workshop.menu.publish}**: opens the publish window for the saved version of the project, without opening the project. Nothing is sent before you fill in the window and confirm. In the Steam demo, it says that publishing is in the full version. The item is grayed out when the project folder cannot be found. See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/);
 - **{ui.projectHub.removeFromList}**: removes the project from this list only.
 
 If you moved or deleted a project folder, its row turns grey and says **{ui.projectHub.folderNotFound}**. Click **{ui.projectHub.locate}** and choose the folder's new place.

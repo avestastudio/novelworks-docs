@@ -39,7 +39,7 @@ description: The words used in NovelWorks and in this documentation.
 | {ui.gameUI.credits} | The rolling list of who made the game. |
 | {ui.gameUI.chapters} | Scenes marked as starts of chapters, which players can replay from the title screen. |
 | {ui.uiTemplates.open} | A whole look for your game (fonts, colors, picture skin, dialogue box, title screen, menus), applied in one click from the {ui.uiTemplates.open} button of {ui.topBar.gameUI}. See [Templates](/novelworks-docs/game-ui/templates/). |
-| {ui.templates.heading} | In the title screen and dialogue box settings: ready-made looks for the title screen and ready-made places for the dialogue box. |
+| {ui.templates.heading} (title screen, dialogue box) | In the title screen and dialogue box settings: ready-made looks for the title screen and ready-made places for the dialogue box. |
 | {ui.gameUIInspector.skinTitle} | Your own pictures for the buttons and frames of your game, used by every screen. See [Picture skin](/novelworks-docs/game-ui/picture-skin/). |
 | {ui.moments.cinematic} | A moment that plays a full-screen video with its sound, then goes on by itself. See [Cinematics and characters in video](/novelworks-docs/writing/cinematics-and-video/). |
 | PNG sequence | A folder of numbered PNG pictures, exported from animation software such as Live2D, that NovelWorks turns into one animated picture. See [Animations: PNG sequences and Live2D](/novelworks-docs/writing/animations/). |

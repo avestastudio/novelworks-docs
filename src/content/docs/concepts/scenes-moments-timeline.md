@@ -5,7 +5,7 @@ description: How a story is organized in NovelWorks, from scenes to moments.
 
 ## Scenes and moments
 
-A story is a set of **scenes**, like chapters. A scene is a series of **moments**, like slides, played in order. Most moments are a line of dialogue, but there are eight kinds.
+A story is a set of **scenes**, like chapters. A scene is a series of **moments**, like slides, played in order. Most moments are a line of dialogue, but there are nine kinds.
 
 ![A scene as a row of moments: two dialogues, a choice, an If, a jump and an ending.](/novelworks-docs/diagrams/moments-strip.svg)
 
