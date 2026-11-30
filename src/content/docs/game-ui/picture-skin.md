@@ -9,7 +9,7 @@ The picture skin lets you draw the buttons and frames of your game with your own
 
 1. In the **{ui.topBar.gameUI}** mode, click **{ui.gameUI.fontsColors}** in the list of screens.
 2. Find the **{ui.gameUIInspector.skinTitle}** section.
-3. Under **{ui.gameUIInspector.skinButton}**, click **{ui.gameUIInspector.choose_c7f937}** and pick a picture, or import a new one.
+3. Under **{ui.gameUIInspector.skinButton}**, click **{ui.gameUIInspector.choose_c7f937}** and pick a picture of the type {ui.assetTypes.uI}, or import a new one (it gets that type).
 4. Under **{ui.gameUIInspector.skinPanel}**, do the same for frames.
 
 ![The Picture skin section of Fonts & colors, with a button picture and a frame picture, and the preview using them.](/novelworks-docs/screenshots/picture-skin-fonts-colors.png)
@@ -39,7 +39,6 @@ The screens with buttons or frames have a **{ui.gameUIInspector.skinChoiceButton
 - **{ui.gameUIInspector.skinGeneral}** (the default): the picture set in **{ui.gameUI.fontsColors}**. If there is none yet, the screen uses its colors.
 - **{ui.gameUIInspector.skinOwn}**: a picture for this screen only. Pick it in the fields that appear. They work like the ones in **{ui.gameUI.fontsColors}**: a picture under the pointer for buttons, and the corner settings.
 
-![The Pause menu screen: its buttons and its frame use the general skin, and the right panel shows the three choices.](/novelworks-docs/screenshots/picture-skin-pause-menu.png)
 - **{ui.gameUIInspector.skinNone}**: no picture on this screen. It uses the colors set below.
 
 | Screen | Buttons | Frame |
@@ -59,6 +58,8 @@ The screens with buttons or frames have a **{ui.gameUIInspector.skinChoiceButton
 | {ui.gameUI.chapters} | yes | |
 
 If you choose **{ui.gameUIInspector.skinOwn}** but do not pick a picture yet, the screen does not change.
+
+![The Pause menu screen: its buttons and its frame use the general skin, and the right panel shows the three choices.](/novelworks-docs/screenshots/picture-skin-pause-menu.png)
 
 ### The dialogue box
 

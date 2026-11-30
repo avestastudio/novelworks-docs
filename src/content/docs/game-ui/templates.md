@@ -52,13 +52,13 @@ When you like the look of your game, keep it for your other games:
    - **{ui.uiTemplates.part.menus}**: the colors and button styles of the other screens, the quick menu and the notices.
 4. Click **{ui.uiTemplates.save}**.
 
+![The window Save my look as a template: the name, and the five parts the template can keep.](/novelworks-docs/screenshots/templates-save-my-look.png)
+
 The pictures the template uses are copied into it. Your template is then in **{ui.uiTemplates.tabMineLoading}**, in all your projects.
 
 A template never keeps your story: no logo, no title music, no credits lines, no button names.
 
 You can also make a template from the projects screen, without opening the project: click **{ui.uiTemplates.new}** there, then choose the project whose look you want to keep. See [The projects screen](/novelworks-docs/getting-started/projects-screen/).
-
-![The window Save my look as a template: the name, and the five parts the template can keep.](/novelworks-docs/screenshots/templates-save-my-look.png)
 
 ## Delete a template
 
@@ -76,7 +76,7 @@ The Workshop is in the Steam version of NovelWorks only. In the itch.io version 
 
 In the Steam version, the **{ui.uiTemplates.tabWorkshopSteam}** tab shows:
 
-- **{ui.uiTemplates.newOnWorkshop}**: up to three of the newest templates on the Workshop that you have not added yet. Click **{ui.discover.add}** on one. Steam downloads it, then it shows up in the list below. Click its picture to open its page.
+- **{ui.uiTemplates.newOnWorkshop}**: up to three of the newest templates on the Workshop that you have not added yet. Click **{ui.discover.add}** on one. Steam downloads it, then it shows up in the list below. Click its picture to open its page in Steam.
 - **{ui.uiTemplates.addedOnWorkshop}**: the templates you added (subscribed to). You try and apply them like your own templates.
 - **{ui.uiTemplates.findTemplates}** opens the Workshop in Steam, to look for more.
 
@@ -97,17 +97,17 @@ See [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/) fo
 
 - A template made with a newer NovelWorks shows "{tx.uiTemplates.tooNew}" and cannot be applied.
 - A picture that is missing from a template is left out: the template is applied without it.
-- The preview shows up to 50 pictures of a template, and no picture bigger than 8 MB. A picture missing from the preview is still applied.
+- The preview shows up to 50 pictures of a template, 20 MB in all, and no picture bigger than 8 MB. A picture missing from the preview is still applied.
 
 ## Messages
 
 - "{tx.uiTemplates.couldNotApply}": the template file is damaged. Your project is not changed.
 - "{tx.uiTemplates.listError}": NovelWorks could not read the folder of your templates.
-- "{tx.uiTemplates.workshopNeedsSteam}": shown on the greyed-out Workshop tab of the itch.io version.
-- "{tx.uiTemplates.workshopNeedsFull}": shown on the greyed-out Workshop tab of the Steam demo.
+- "{tx.uiTemplates.workshopNeedsSteam}": shown when you point at the greyed-out Workshop tab in the itch.io versions (full version and demo).
+- "{tx.uiTemplates.workshopNeedsFull}": shown when you point at the greyed-out Workshop tab in the Steam demo.
 
 ## Related pages
 
 - [Picture skin](/novelworks-docs/game-ui/picture-skin/)
 - [Game UI overview](/novelworks-docs/game-ui/game-ui-editor/)
-- [Workshop library](/novelworks-docs/publish/workshop-library/)
+- [Library, Discover and My publications](/novelworks-docs/publish/workshop-library/)

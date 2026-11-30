@@ -39,14 +39,15 @@ The settings are in the **{ui.inspectorTabs.text}** tab of the panel on the righ
 - The video always starts from the beginning. When it ends, the story goes on with the next moment, without a click.
 - If players can skip it, a **{rt.game.skipCinematic}** button shows. They can also click, or press **Esc**, **Space** or **Enter**.
 
-![A cinematic playing in Play mode: the video fills the screen, with the Skip button at the bottom right.](/novelworks-docs/screenshots/cinematic-playing.png)
 - The sound of the video follows the **{rt.optionsScreen.musicVolume}** volume of the game's options, times the volume you chose.
 - The quick menu, and the Inventory and Map buttons, are hidden during a cinematic.
-- The pause menu pauses the video. If the video ended behind the pause menu, the story goes on when players come back.
+- On a cinematic that players cannot skip, **Esc** opens the pause menu, which pauses the video. If the video ended behind the pause menu, the story goes on when players come back.
 - In **{rt.game.auto}** mode, the game waits for the end of the video. In **{rt.game.skip}** mode, a cinematic players can skip is passed; **{rt.game.skip}** stops on one they cannot skip.
 - In a web browser, sound is not allowed before the player's first click or key press. If a cinematic comes before that, it plays without sound rather than not at all.
 
 **{ui.topBar.play}** in the editor plays cinematics as your players will see them. See [Play your game](/novelworks-docs/testing/play/).
+
+![A cinematic playing in Play mode: the video fills the screen, with the Skip button at the bottom right.](/novelworks-docs/screenshots/cinematic-playing.png)
 
 ## A cinematic without a video
 
@@ -69,7 +70,7 @@ A character's expression can be a video instead of a picture. This is the way to
 The video must be a **WebM with a transparent background** (an "alpha channel"). Only a WebM can keep the see-through space around the character.
 
 1. Export your animation from your animation software as a WebM video with transparency. Each program does this in its own way: see its help.
-2. In the **{ui.leftPanel.characters}** tab, select the character and click **{ui.characterInspector.addExpression}**, or click the picture of an expression and choose **{ui.characterInspector.changeImage}**.
+2. In the **{ui.leftPanel.characters}** tab, select the character and click **{ui.characterInspector.addExpression}**, or click the picture of an expression to replace it (its tooltip says **{ui.characterInspector.changeImage}**).
 3. Pick the video, or import it from the picker. You can also import it with **{ui.assetsTab.import}** and set its type to **{ui.assetTypes.characterSprite}**.
 
 In the game, a video expression loops without sound, like an animated picture. In the editor, it shows its first picture.

@@ -51,7 +51,7 @@ You can describe a character before they exist in your game. Click {ui.world.add
 
 At the bottom of their sheet:
 
-- {ui.world.makeReal} adds them to your game's characters. Their sheet and links stay. NovelWorks then shows them in the {ui.leftPanel.characters} tab, where you can add their expressions. In the demo, the demo's number of characters applies: see [Demo and full edition](/novelworks-docs/getting-started/demo-edition/).
+- {ui.world.makeReal} adds them to your game's characters. Give them a name first: the button stays grey without one. Their sheet and links stay. NovelWorks then shows them in the {ui.leftPanel.characters} tab, where you can add their expressions. In the demo, the demo's number of characters applies: see [Demo and full edition](/novelworks-docs/getting-started/demo-edition/).
 - {ui.world.removeIdea} deletes the idea, with their links.
 
 If you close the sheet of a new idea without writing anything, it is not kept.
@@ -65,7 +65,7 @@ The {ui.world.tabRelations} tab draws a web of your characters, the characters y
 ### Link two people
 
 1. Click {ui.world.linkPeople}.
-2. Click the first person, then the second person. (Click the first person again to choose someone else.)
+2. Click the first person, then the second person. (Click the first person again to cancel, then click someone else.) A new link starts as {ui.world.kindFriendship}.
 3. The link appears, and its panel opens on the right.
 
 If the two people were already linked, NovelWorks opens their link instead of making a second one. To stop linking, click {ui.world.cancel}.

@@ -21,11 +21,11 @@ The Library needs Steam to be open. If it is closed, the Library says "{tx.works
 - **{ui.discover.newTemplates}**: ready-made looks for your game;
 - **{ui.discover.topRated}**: the stories with the most Steam votes, once there are at least 8 stories.
 
-![The Discover tab: genre chips at the top, then rows of story and template cards with their Add buttons.](/novelworks-docs/screenshots/library-discover.png)
+![The Discover tab: genre chips at the top, then rows of story and template cards. Here, the stories are already in the library (Read) and the template is already added.](/novelworks-docs/screenshots/library-discover.png)
 
 The genre chips at the top (**{ui.discover.allGenres}**, then one chip per genre) show only the stories of that genre.
 
-Each card shows the cover, the title, the genre and when it was published. Labels on the cover:
+Each card shows the cover, the title, the author, the genre and when it was published. Labels on the cover:
 
 - **{ui.discover.new}**: published less than 14 days ago;
 - **{ui.library.sensitivePill}**: the creator said the story has sensitive content;
@@ -66,7 +66,7 @@ Each card shows:
 - **{ui.library.sensitivePill}** when the story has sensitive content;
 - while Steam downloads it, a progress bar. "{tx.library.notInstalled}" when it has not started yet. The list looks again by itself every few seconds while something is downloading.
 
-**{ui.library.findStories}** (or **{ui.library.findTemplates}**) opens the Workshop in Steam. **{ui.library.refresh}** looks at the list again.
+**{ui.library.findStories}** (or **{ui.library.findTemplates}**) opens the Workshop in Steam. When your library is still empty, **{ui.library.findStories}** takes you to **{ui.discover.tab}** instead. **{ui.library.refresh}** looks at the list again.
 
 ### Read a story
 

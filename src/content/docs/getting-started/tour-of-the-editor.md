@@ -26,7 +26,7 @@ From left to right:
 - {ui.workshop.menu.button} opens a small menu. In the Steam versions (full version and demo), it starts with {ui.workshop.menu.publish} ({ui.workshop.menu.update} once the story is published; see [Publish on the Steam Workshop](/novelworks-docs/publish/steam-workshop/)). Then comes {ui.topBar.exportZip}, in every version (see [Web export](/novelworks-docs/publish/web-export/)).
 - **{ui.topBar.play}** plays from the title screen.
 
-On a narrow window the mode names and the "{tx.leftPanel.playFromHere}" and "{tx.workshop.menu.button}" labels shrink to icons. Point at an icon to see its name.
+On a narrow window the mode names and the "{tx.leftPanel.playFromHere}" and "{tx.workshop.menu.button}" labels shrink to icons. Point at an icon to see what it does.
 
 ## The left panel
 

@@ -14,7 +14,7 @@ On a screen this short (under 780 pixels high), the editor keeps room for the ga
 - the rows above the game screen (who is on stage, where this leads, the start banner) each stay on one line;
 - the line of hints under the screen in {ui.topBar.gameUI} and on the map is hidden.
 
-When the top bar is too narrow for every name, the mode buttons, **{ui.topBar.playFromHere}** and **{ui.workshop.menu.button}** show only their icon. Point at an icon to see its name. This depends on the width of the window and on the language, not on the Deck itself.
+When the top bar is too narrow for every name, the mode buttons, **{ui.topBar.playFromHere}** and **{ui.workshop.menu.button}** show only their icon. Point at an icon to see what it does. This depends on the width of the window and on the language, not on the Deck itself.
 
 ![The editor at the size of the Deck's screen: the top bar shows icons instead of names.](/novelworks-docs/screenshots/steam-deck-editor.png)
 

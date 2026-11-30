@@ -14,7 +14,7 @@ In the top bar, next to **{ui.topBar.play}**, click **{ui.workshop.menu.button}*
 - **{ui.workshop.menu.publish}** opens the publish window. Once your story is on the Workshop, this item reads **{ui.workshop.menu.update}**.
 - **{ui.topBar.exportZip}** makes the web version of your game. See [Web export](/novelworks-docs/publish/web-export/).
 
-![The Publish menu open under the Publish button of the top bar.](/novelworks-docs/screenshots/publish-menu.png)
+![The Publish menu open under the Publish button of the top bar. This story is already published, so the first item offers to update it.](/novelworks-docs/screenshots/publish-menu.png)
 
 The Workshop item is only in the Steam version. What the demo and the itch.io version show instead is explained at the end of this page.
 
@@ -61,14 +61,14 @@ Steam asks every creator to accept the Steam Workshop agreement. If you have not
 
 ## Update your story
 
-When you change your story, choose **{ui.workshop.menu.update}** in the Publish menu. The window is now called **{ui.workshop.publish.updateTitle}** and starts with what you published last time: title, description, genres, sensitive content answer and who can see it. Nothing is erased.
+When you change your story, choose **{ui.workshop.menu.update}** in the Publish menu. The window is now called **{ui.workshop.publish.updateTitle}** and starts with what you published last time: title, description, genres, sensitive content answer and who can see it. Nothing is erased. The cover is not remembered: check it before you click **{ui.workshop.publish.update}**, or your first background replaces the cover you chose before.
 
 - Write **{ui.workshop.publish.changeNote}** if you like (for example "{tx.workshop.publish.changeNotePlaceholder}").
 - Click **{ui.workshop.publish.update}**. Subscribers get the new version automatically.
 
 Good to know:
 
-- NovelWorks remembers on **this computer** which Workshop item a project was published as. On another computer, the menu shows **{ui.workshop.menu.publish}** again, and publishing makes a new story.
+- NovelWorks remembers on **this computer** which Workshop item a project was published as. On another computer, the menu shows **{ui.workshop.menu.publish}** again, and publishing makes a new story. To update the same story from another computer, use **{ui.myPublications.tab}** → **{ui.myPublications.edit}** and tick **{ui.myPublications.edit.sendGame}**.
 - Only the Steam account that published the story can update it. Signed in with another account, NovelWorks publishes a new story instead.
 - If NovelWorks does not know who could see the story last time, you must choose again: "{tx.workshop.publish.needVisibility}" It never becomes public by itself.
 - A story set to **unlisted** on Steam's own site shows as **{ui.workshop.visibility.private}** in NovelWorks. If you keep **{ui.workshop.visibility.private}**, it stays unlisted when you send a new version or change its details.
